@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 12:05 HKT",
+  "updated": "2026-11-29 12:06 HKT",
   "note": "90分大分，唔計點球。杯賽按規格只計規定時間。tickets.json 過大／不存在，上此 overlay。",
   "scores": [
     {"fb": "FB7521", "home": "費薩里FC", "away": "艾納斯", "score": "1-3", "status": "completed", "note": "90分"},
@@ -55,6 +55,21 @@
     {"fb": "FB9598", "home": "烏泰他尼", "away": "四色菊聯", "score": "2-2", "status": "completed", "note": "90分"},
     {"fb": "FB9610", "home": "艾科魯特", "away": "卡赫利", "score": "2-1", "status": "completed", "note": "90分"},
     {"fb": "FB9694", "home": "艾塞利亞", "away": "艾加拉法", "score": "0-2", "status": "completed", "note": "90分"},
-    {"fb": "FB9611", "home": "艾卡迪沙", "away": "艾費哈", "score": "2-0", "status": "completed", "note": "90分"}
+    {"fb": "FB9611", "home": "艾卡迪沙", "away": "艾費哈", "score": "2-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9648", "home": "馬拉加", "away": "畢爾包", "score": "3-4", "status": "completed", "note": "90分"},
+    {"fb": "FB9644", "home": "精英隊", "away": "泰斯達", "score": "1-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9656", "home": "摩里倫斯", "away": "辛達卡拉", "score": "0-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9835", "home": "克魯格聯", "away": "馬姆洛迪辛當斯", "score": "1-5", "status": "completed", "note": "90分"},
+    {"fb": "FB9639", "home": "昂熱", "away": "朗斯", "score": "2-5", "status": "completed", "note": "90分"},
+    {"fb": "FB9636", "home": "拖連奴", "away": "拉素", "score": "1-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9683", "home": "洛辛堡", "away": "莫迪", "score": "2-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9620", "home": "葉士域治", "away": "阿士東維拉", "score": "2-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9647", "home": "艾爾切", "away": "馬德里體育會", "score": "2-3", "status": "completed", "note": "90分"},
+    {"fb": "FB9627", "home": "史特加", "away": "法蘭克福", "score": "2-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9794", "home": "莫斯科中央陸軍", "away": "辛尼特", "score": "1-4", "status": "completed", "note": "90分"},
+    {"fb": "FB9632", "home": "費辛隆尼", "away": "帕爾馬", "score": "3-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9629", "home": "漢堡", "away": "拜仁慕尼黑", "score": "0-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9618", "home": "曼聯", "away": "賓福特", "score": "0-4", "status": "completed", "note": "90分"},
+    {"fb": "FB9619", "home": "列斯聯", "away": "高雲地利", "score": "3-0", "status": "completed", "note": "90分"}
   ]
 }
