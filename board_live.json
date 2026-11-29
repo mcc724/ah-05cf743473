@@ -1,1 +1,19 @@
-PLACEHOLDER
+{
+  "updated_at": "2026-11-29 13:10 HKT",
+  "upcoming": [
+    {
+      "fb": "FB9676",
+      "match": "川崎前鋒 vs 大阪飛腳",
+      "ko": "2026-11-29 14:00",
+      "line": "[-0.5/-1]",
+      "water_home": "2.16",
+      "water_away": "1.67",
+      "trend": "新上板",
+      "naruto": "【鳴人】出受 51% (U=-0.115)",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"
+    }
+  ],
+  "in_progress": [],
+  "finished": []
+}
