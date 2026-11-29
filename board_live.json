@@ -1,1 +1,31 @@
-PLACEHOLDER_BOARD
+{
+  "updated_at": "2026-11-29 15:09 HKT",
+  "upcoming": [
+    {
+      "fb": "FB9712",
+      "match": "仁川聯 vs FC江原",
+      "ko": "2026-11-29 15:30",
+      "line": "[0/-0.5]",
+      "water_home": "1.98",
+      "water_away": "1.79",
+      "trend": "降水 -0.05",
+      "naruto": "【鳴人】出受 40% (U=-0.060)",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"
+    },
+    {
+      "fb": "FB9821",
+      "match": "FC奧倫堡 vs 莫斯科路迪拿",
+      "ko": "2026-11-29 18:00",
+      "line": "[-0.5/-1]",
+      "water_home": "2.07",
+      "water_away": "1.74",
+      "trend": "KEEP",
+      "naruto": "【鳴人】出受 51% (U=-0.115)",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"
+    }
+  ],
+  "in_progress": [],
+  "finished": []
+}
