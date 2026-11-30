@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 12:06 HKT",
+  "updated": "2026-11-30 12:05 HKT",
   "note": "90分大分，唔計點球。杯賽按規格只計規定時間。tickets.json 過大／不存在，上此 overlay。",
   "scores": [
     {"fb": "FB7521", "home": "費薩里FC", "away": "艾納斯", "score": "1-3", "status": "completed", "note": "90分"},
@@ -70,6 +70,20 @@
     {"fb": "FB9632", "home": "費辛隆尼", "away": "帕爾馬", "score": "3-0", "status": "completed", "note": "90分"},
     {"fb": "FB9629", "home": "漢堡", "away": "拜仁慕尼黑", "score": "0-0", "status": "completed", "note": "90分"},
     {"fb": "FB9618", "home": "曼聯", "away": "賓福特", "score": "0-4", "status": "completed", "note": "90分"},
-    {"fb": "FB9619", "home": "列斯聯", "away": "高雲地利", "score": "3-0", "status": "completed", "note": "90分"}
+    {"fb": "FB9619", "home": "列斯聯", "away": "高雲地利", "score": "3-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9739", "home": "飛燕諾", "away": "阿積士", "score": "1-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9633", "home": "薩斯索羅", "away": "拿玻里", "score": "0-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9765", "home": "華斯特拉斯", "away": "哈馬比", "score": "1-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9716", "home": "白禮頓", "away": "紐卡素", "score": "0-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9719", "home": "水晶宮", "away": "侯城", "score": "2-3", "status": "completed", "note": "90分"},
+    {"fb": "FB9718", "home": "富咸", "away": "般尼茅夫", "score": "1-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9717", "home": "新特蘭", "away": "熱刺", "score": "0-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9850", "home": "弗賴堡", "away": "RB萊比錫", "score": "2-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9649", "home": "拉科魯尼亞", "away": "巴塞隆拿", "score": "1-5", "status": "completed", "note": "90分"},
+    {"fb": "FB9501", "home": "阿仙奴", "away": "曼城", "score": "2-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9637", "home": "羅馬", "away": "蒙沙", "score": "4-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9848", "home": "多蒙特", "away": "利華古遜", "score": "1-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9737", "home": "圖盧茲", "away": "雷恩", "score": "3-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9849", "home": "賀芬咸", "away": "奧格斯堡", "score": "0-4", "status": "completed", "note": "90分"}
   ]
 }
