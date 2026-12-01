@@ -1,1 +1,19 @@
-PLACEHOLDER_BOARD
+{
+  "updated_at": "2026-12-01 22:21 HKT",
+  "upcoming": [
+    {
+      "fb": "FB9943",
+      "match": "埃及國家銀行 vs 索莫哈",
+      "ko": "2026-12-01 23:00",
+      "line": "[0/-0.5]",
+      "water_home": "1.88",
+      "water_away": "1.88",
+      "trend": "降水 -0.05 (1.93→1.88)",
+      "naruto": "【鳴人】出讓 47% (U=+0.066) 主讓 0.25 1.81-1.88",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出讓"
+    }
+  ],
+  "in_progress": [],
+  "finished": []
+}
