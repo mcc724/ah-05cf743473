@@ -1,1 +1,19 @@
-PLACEHOLDER
+{
+  "updated_at": "2026-12-01 13:10 HKT",
+  "upcoming": [
+    {
+      "fb": "FB9947",
+      "match": "泰國女足 vs 馬拉維女足",
+      "ko": "2026-12-01 15:00",
+      "line": "[+1.5/+2]",
+      "water_home": "1.89",
+      "water_away": "1.83",
+      "trend": "新上板",
+      "naruto": "【鳴人】出受 44% (U=-0.221) 主受 1.75 1.81-1.88",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"
+    }
+  ],
+  "in_progress": [],
+  "finished": []
+}
