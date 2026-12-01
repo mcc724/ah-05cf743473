@@ -1,1 +1,33 @@
-PLACEHOLDER_BOARD
+{
+  "updated_at": "2026-12-01 23:20 HKT",
+  "upcoming": [
+    {
+      "fb": "FB9935",
+      "match": "斯洛文尼亞女足 vs 荷蘭女足",
+      "ko": "2026-12-02 00:00",
+      "line": "[+1.5/+2]",
+      "water_home": "1.99",
+      "water_away": "1.78",
+      "trend": "新上板",
+      "naruto": "【鳴人】出讓 61% (U=+0.057) 主受 1.75 1.89-2.00",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出讓"
+    }
+  ],
+  "in_progress": [
+    {
+      "fb": "FB9943",
+      "match": "埃及國家銀行 vs 索莫哈",
+      "ko": "2026-12-01 23:00",
+      "line": "[0/-0.5]",
+      "water_home": "---",
+      "water_away": "---",
+      "status": "in_progress",
+      "trend": "已開賽 暫停受注",
+      "naruto": "【鳴人】出讓 47% (U=+0.066) 主讓 0.25 1.81-1.88",
+      "deer": "【鹿丸】缺",
+      "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出讓"
+    }
+  ],
+  "finished": []
+}
