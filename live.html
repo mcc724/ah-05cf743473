@@ -1,1 +1,46 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: sans-serif; background:#111; color:#eee; padding:20px; }
+.card { border:1px solid #444; margin:10px 0; padding:12px; border-radius:8px; background:#222; }
+.time { color:#8af; }
+.trend { color:#fa0; }
+.naruto { color:#0f0; font-weight:bold; }
+.deer { color:#fc0; }
+.suggest { color:#0ff; }
+h1 { color:#fff; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 賽程／動向</h1>
+<p>更新：2026-12-02 18:10 HKT</p>
+<p>公開: <a href="https://mcc724.github.io/ah-05cf743473/live.html">live.html</a></p>
+<div id="upcoming"></div>
+<div id="in_progress"></div>
+<div id="finished"></div>
+<script>
+fetch('board_live.json').then(r=>r.json()).then(data=>{
+  function render(sec, title) {
+    const el = document.getElementById(sec);
+    el.innerHTML = `<h2>${title} (${data[sec].length})</h2>`;
+    data[sec].forEach(m => {
+      el.innerHTML += `<div class="card">
+        <div class="time">${m.ko} ${m.fb}</div>
+        <div><b>${m.match}</b> ${m.line} ${m.water_home}/${m.water_away}</div>
+        <div class="trend">動向: ${m.trend}</div>
+        <div class="naruto">${m.naruto}</div>
+        <div class="deer">${m.deer}</div>
+        <div class="suggest">${m.suggest}</div>
+      </div>`;
+    });
+  }
+  render('upcoming','即將');
+  render('in_progress','已開賽');
+  render('finished','已完結');
+});
+</script>
+</body>
+</html>
