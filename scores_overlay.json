@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 12:05 HKT",
+  "updated": "2026-12-03 12:10 HKT",
   "note": "90分大分，唔計點球。杯賽按規格只計規定時間。tickets.json 過大／不存在，上此 overlay。",
   "scores": [
     {"fb": "FB7521", "home": "費薩里FC", "away": "艾納斯", "score": "1-3", "status": "completed", "note": "90分"},
@@ -98,6 +98,24 @@
     {"fb": "FB9866", "home": "意大利女足U23", "away": "葡萄牙女足U23", "score": "4-0", "status": "completed", "note": "90分"},
     {"fb": "FB9862", "home": "浦項制鐵", "away": "上海海港", "score": "2-1", "status": "completed", "note": "90分"},
     {"fb": "FB9860", "home": "神戶勝利船", "away": "紐卡素噴射機", "score": "1-0", "status": "completed", "note": "90分"},
-    {"fb": "FB9859", "home": "柏雷素爾", "away": "河內公安", "score": "5-0", "status": "completed", "note": "90分"}
+    {"fb": "FB9859", "home": "柏雷素爾", "away": "河內公安", "score": "5-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9892", "home": "利華古遜", "away": "RB萊比錫", "score": "3-3", "status": "completed", "note": "90分（延長後4-5）"},
+    {"fb": "FB9898", "home": "凱沙羅頓", "away": "弗賴堡", "score": "1-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9929", "home": "施奧達", "away": "卡迪斯", "score": "1-1", "status": "completed", "note": "90分（延長後1-2）"},
+    {"fb": "FB9904", "home": "皇家蘇斯達", "away": "皇家馬德里", "score": "0-4", "status": "completed", "note": "90分"},
+    {"fb": "FB9957", "home": "哥本哈根", "away": "米迪蘭特", "score": "0-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9924", "home": "艾美利亞", "away": "CF格蘭納達", "score": "0-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9906", "home": "曼城", "away": "列斯聯", "score": "2-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9910", "home": "利物浦", "away": "新特蘭", "score": "2-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9908", "home": "車路士", "away": "水晶宮", "score": "2-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9911", "home": "侯城", "away": "諾定咸森林", "score": "1-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9895", "home": "法蘭克福", "away": "多蒙特", "score": "5-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9902", "home": "科木", "away": "克雷莫納", "score": "0-2", "status": "completed", "note": "90分"},
+    {"fb": "FB9907", "home": "賓福特", "away": "阿仙奴", "score": "1-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9915", "home": "紐卡素", "away": "曼聯", "score": "2-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9912", "home": "阿士東維拉", "away": "愛華頓", "score": "2-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9913", "home": "般尼茅夫", "away": "白禮頓", "score": "0-0", "status": "completed", "note": "90分"},
+    {"fb": "FB9905", "home": "巴塞隆拿", "away": "馬德里體育會", "score": "2-1", "status": "completed", "note": "90分"},
+    {"fb": "FB9971", "home": "艾古納", "away": "埃及石油", "score": "0-2", "status": "completed", "note": "90分"}
   ]
 }
