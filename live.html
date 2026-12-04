@@ -1,1 +1,46 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: Arial, sans-serif; background: #111; color: #eee; margin: 20px; }
+.section { margin-bottom: 30px; }
+.card { background: #222; border: 1px solid #444; padding: 12px; margin: 8px 0; border-radius: 6px; }
+.fb { color: #0af; font-weight: bold; }
+.trend { color: #fa0; }
+.naruto { color: #0f0; }
+.deer { color: #f80; }
+.suggest { color: #ff0; }
+h2 { border-bottom: 2px solid #555; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 即時賽程／動向</h1>
+<p>更新時間：<span id="updated"></span></p>
+<div id="content"></div>
+<script>
+fetch('board_live.json')
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById('updated').textContent = data.updated_at;
+    const content = document.getElementById('content');
+    ['upcoming', 'in_progress', 'finished'].forEach(sec => {
+      const title = sec === 'upcoming' ? '即將開賽' : sec === 'in_progress' ? '已開賽' : '已完結';
+      let html = `<div class="section"><h2>${title} (${data[sec].length})</h2>`;
+      data[sec].forEach(m => {
+        html += `<div class="card">
+          <div class="fb">${m.fb} ${m.match} <small>${m.ko}</small></div>
+          <div>盤口 ${m.line} 主水 ${m.water_home} 客水 ${m.water_away} <span class="trend">${m.trend}</span></div>
+          <div class="naruto">${m.naruto}</div>
+          <div class="deer">${m.deer}</div>
+          <div class="suggest">${m.suggest}</div>
+        </div>`;
+      });
+      html += '</div>';
+      content.innerHTML += html;
+    });
+  });
+</script>
+</body>
+</html>
