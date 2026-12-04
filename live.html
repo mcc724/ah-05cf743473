@@ -35,6 +35,7 @@ fetch('board_live.json')
           <div class="naruto">${m.naruto}</div>
           <div class="deer">${m.deer}</div>
           <div class="suggest">${m.suggest}</div>
+          ${m.ft ? '<div>完場分：' + m.ft + '</div>' : ''}
         </div>`;
       });
       html += '</div>';
