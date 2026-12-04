@@ -1,1 +1,9 @@
-PLACEHOLDER
+{
+  "updated_at": "2026-12-04 20:10 HKT",
+  "upcoming": [
+    {"fb": "FB0102", "match": "尼奧姆SC vs 艾科魯特", "ko": "2026-12-04 20:40", "line": "[-0.5/-1]", "water_home": "2.00", "water_away": "1.77", "trend": "升水 +0.14", "naruto": "【鳴人】出受 50% (U=-0.08) 主讓 0.75 ≥2.01", "deer": "【鹿丸】缺", "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"},
+    {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ko": "2026-12-04 20:45", "line": "[0/-0.5]", "water_home": "1.74", "water_away": "2.05", "trend": "KEEP", "naruto": "【鳴人】出讓 46% (U=0.072) 主讓 0.25 1.74", "deer": "【鹿丸】缺", "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出讓"}
+  ],
+  "in_progress": [],
+  "finished": []
+}
