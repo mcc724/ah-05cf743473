@@ -1,1 +1,9 @@
-PLACEHOLDER_JSON
+{
+  "updated_at": "2026-12-04 16:10 HKT",
+  "upcoming": [
+    {"fb": "FB9998", "match": "普雷斯頓雄獅 vs 悉尼聯", "ko": "2026-12-04 16:30", "line": "[0/-0.5]", "water_home": "1.71", "water_away": "2.08", "trend": "KEEP", "naruto": "【鳴人】出讓 46% (U=0.072) 主讓 0.25 1.71-1.80", "deer": "【鹿丸】缺", "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出讓"},
+    {"fb": "FB9987", "match": "FC東京 vs 川崎前鋒", "ko": "2026-12-04 17:30", "line": "[-0.5/-1]", "water_home": "1.79", "water_away": "2.00", "trend": "KEEP", "naruto": "【鳴人】出受 56% (U=-0.024) 主讓 0.75 1.71-1.80薄", "deer": "【鹿丸】缺", "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"}
+  ],
+  "in_progress": [],
+  "finished": []
+}
