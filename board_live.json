@@ -1,1 +1,9 @@
-PLACEHOLDER
+{
+  "updated_at": "2026-12-05 21:25 HKT",
+  "upcoming": [
+    {"fb": "FB0201", "match": "米爾福 vs 凱撒酋長", "ko": "2026-12-05 21:30", "line": "[0/+0.5]", "water_home": "2.12", "water_away": "1.68", "trend": "KEEP", "naruto": "【鳴人】出讓 48% (U=0.096) 主受 平半 ≥2.01", "deer": "【鹿丸】缺", "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出讓"},
+    {"fb": "FB0038", "match": "蒙沙 vs 科木", "ko": "2026-12-05 22:00", "line": "[+1/+1.5]", "water_home": "1.86", "water_away": "1.94", "trend": "KEEP", "naruto": "【鳴人】出受 44% (U=-0.017) 主受 1.25 中水 薄", "deer": "【鹿丸】缺", "suggest": "【跟盤建議】暫跟鳴人（鹿丸缺） 出受"}
+  ],
+  "in_progress": [],
+  "finished": []
+}
