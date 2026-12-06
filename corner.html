@@ -3348,7 +3348,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
   // 2026-10-21 即時比分（顯示向）：live_scores.json（titan007 bfdata；分支 live-scores）每 60 秒拉一次；分鐘由半場開波時間即時計
   var LIVE = null, LIVE_AT = 0;
   var LIVE_API = 'https://api.github.com/repos/mcc724/ah-05cf743473/contents/live_scores.json?ref=live-scores';
-  var LIVE_RAW = 'https://raw.githubusercontent.com/mcc724/ah-05cf743473/live-scores/live_scores.json';
+  var LIVE_RAW = 'https://cdn.jsdelivr.net/gh/mcc724/ah-05cf743473@live-scores/live_scores.json';
   var LIVE_SPECIAL = { '-1': '完', '-10': '取消', '-11': '待定', '-12': '腰斬', '-13': '中斷', '-14': '推遲' };
   function liveEntry(lk) {
     if (!LIVE || !lk) return null;
