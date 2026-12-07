@@ -1,1 +1,20 @@
-PLACEHOLDER_JSON
+{
+  "updated": "2026-12-07 22:17 HKT",
+  "upcoming": [
+    {
+      "fb": "FB0177",
+      "time": "07/12 23:15",
+      "home": "貝高斯",
+      "away": "卡迪斯",
+      "line": "[-0.5/-1]",
+      "home_w": "2.19",
+      "away_w": "1.66",
+      "move": "KEEP",
+      "naruto": "出受 51% (U=-0.12) 主讓 0.75 ≥2.01",
+      "deer": "缺",
+      "suggest": "暫跟鳴人（鹿丸缺） 出受"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
