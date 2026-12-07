@@ -1,1 +1,20 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "updated": "2026-12-07 17:10 HKT",
+  "upcoming": [
+    {
+      "fb": "FB0210",
+      "time": "07/12 20:00",
+      "home": "巴蜀",
+      "away": "巴吞聯",
+      "line": "[0/-0.5]",
+      "home_w": "1.93",
+      "away_w": "1.83",
+      "move": "降水 -0.04",
+      "naruto": "出受 39% (U=-0.06) 主讓 0.25 1.89-2.00",
+      "deer": "缺",
+      "suggest": "暫跟鳴人（鹿丸缺） 出受"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
