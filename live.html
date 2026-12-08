@@ -1,1 +1,55 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: system-ui, sans-serif; background:#111; color:#eee; margin:20px; }
+h1 { color:#0f0; }
+.section { margin:20px 0; }
+.card { background:#222; border:1px solid #444; border-radius:8px; padding:12px; margin:8px 0; }
+.fb { color:#0af; font-weight:bold; }
+.time { color:#aaa; }
+.teams { font-size:1.1em; margin:4px 0; }
+.line { color:#ff0; }
+.move { color:#f80; }
+.naruto { color:#0f0; font-weight:bold; }
+.deer { color:#fa0; }
+.suggest { color:#0af; }
+.updated { color:#888; font-size:0.9em; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 賽程／動向</h1>
+<div class="updated" id="updated"></div>
+<div class="section"><h2>即將</h2><div id="upcoming"></div></div>
+<div class="section"><h2>已開賽</h2><div id="live"></div></div>
+<div class="section"><h2>已完結</h2><div id="finished"></div></div>
+<script>
+fetch('board_live.json')
+  .then(r => r.json())
+  .then(data => {
+    document.getElementById('updated').textContent = '更新：' + data.updated;
+    function render(list, elId) {
+      const el = document.getElementById(elId);
+      if (!list || list.length === 0) { el.innerHTML = '<p>無</p>'; return; }
+      el.innerHTML = list.map(m => `
+        <div class="card">
+          <div><span class="fb">${m.fb}</span> <span class="time">${m.time}</span></div>
+          <div class="teams">${m.home} vs ${m.away}</div>
+          <div class="line">盤口 ${m.line} 主水 ${m.home_w} / 客水 ${m.away_w}</div>
+          <div class="move">動向：${m.move}</div>
+          <div class="naruto">【鳴人】${m.naruto}</div>
+          <div class="deer">【鹿丸】${m.deer}</div>
+          <div class="suggest">【跟盤建議】${m.suggest}</div>
+        </div>
+      `).join('');
+    }
+    render(data.upcoming, 'upcoming');
+    render(data.live, 'live');
+    render(data.finished, 'finished');
+  })
+  .catch(e => document.body.innerHTML += '<p>載入失敗</p>');
+</script>
+</body>
+</html>
