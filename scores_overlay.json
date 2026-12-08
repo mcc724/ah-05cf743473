@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:10 HKT",
+  "updated_at": "2026-12-08 12:10 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -20,7 +20,8 @@
     {"fb": "FB0097", "match": "禾夫斯堡 vs 馬格德堡", "ft": "0-3", "status": "finished"},
     {"fb": "FB0162", "match": "奧沙辛拿 vs 艾爾切", "ft": "2-0", "status": "finished"},
     {"fb": "FB0145", "match": "愛華頓 vs 富咸", "ft": "2-2", "status": "finished"},
-    {"fb": "FB0112", "match": "紐卡素 vs 新特蘭", "ft": "0-1", "status": "finished"}
+    {"fb": "FB0112", "match": "紐卡素 vs 新特蘭", "ft": "0-1", "status": "finished"},
+    {"fb": "FB0237", "match": "艾華斯爾 vs 伊蒂哈德", "ft": "4-2", "status": "finished"}
   ],
   "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則"
 }
