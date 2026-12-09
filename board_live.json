@@ -1,1 +1,19 @@
-PLACEHOLDER - will replace with actual
+{
+  "upcoming": [
+    {"fb":"FB0317","ko":"10/12 00:00","home":"艾卡列迪亞","away":"科威特SC","line":"[0/+0.5]","water":"2.03","trend":"新上板","naruto":"出讓 艾卡列迪亞","conf":48,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0321","ko":"10/12 00:00","home":"艾雷恩","away":"艾塔亞文","line":"[-0.5/-1]","water":"1.75","trend":"新上板","naruto":"出受 艾塔亞文","conf":56,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0282","ko":"10/12 01:00","home":"彭美拉斯","away":"托盧卡","line":"[-0.5/-1]","water":"2.23","trend":"新上板","naruto":"出受 托盧卡","conf":51,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0259","ko":"10/12 01:45","home":"貝迪斯","away":"科木","line":"[0]","water":"1.99","trend":"新上板","naruto":"出讓 貝迪斯","conf":52,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0258","ko":"10/12 01:45","home":"施洛雲","away":"薩克達","line":"[+0.5/+1]","water":"2.04","trend":"新上板","naruto":"出讓 施洛雲","conf":48,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0265","ko":"10/12 04:00","home":"阿仙奴","away":"皇家馬德里","line":"[0/-0.5]","water":"2.02","trend":"新上板","naruto":"出受 皇家馬德里","conf":54,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0264","ko":"10/12 04:00","home":"利物浦","away":"波圖","line":"[-1/-1.5]","water":"2.04","trend":"新上板","naruto":"出受 波圖","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0325","ko":"10/12 20:30","home":"艾伯哈FC","away":"艾利雅德","line":"[0]","water":"1.77","trend":"新上板","naruto":"出讓 艾伯哈FC","conf":55,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0306","ko":"11/12 01:45","home":"積基朗尼亞","away":"水晶宮","line":"[+0.5/+1]","water":"2.00","trend":"新上板","naruto":"出讓 積基朗尼亞","conf":49,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0307","ko":"11/12 04:00","home":"利華古遜","away":"比錫達斯","line":"[-1]","water":"1.77","trend":"新上板","naruto":"出讓 利華古遜","conf":58,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"}
+  ],
+  "live": [
+    {"fb":"FB0322","ko":"09/12 已開","home":"阿卡達","away":"艾查捷拉","score":"0-0 上半","line":"[0/+0.5]","water":"1.91","trend":"已開不改","naruto":"不改舊票","conf":"-","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0320","ko":"09/12 已開","home":"高爾高赫","away":"艾慕哈瑞克","score":"0-0 上半","line":"暫停","water":"","trend":"已開不改","naruto":"不改舊票","conf":"-","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"}
+  ],
+  "finished": []
+}
