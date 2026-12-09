@@ -1,1 +1,14 @@
-PLACEHOLDER
+{
+  "upcoming": [
+    {"fb":"FB0317","ko":"10/12 00:00","home":"艾卡列迪亞","away":"科威特SC","line":"[0]","water":"1.88","trend":"變盤","naruto":"出讓 艾卡列迪亞","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0321","ko":"10/12 00:00","home":"艾雷恩","away":"艾塔亞文","line":"[0/+0.5]","water":"1.76","trend":"變盤","naruto":"出受 艾雷恩","conf":38,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0282","ko":"10/12 01:00","home":"彭美拉斯","away":"托盧卡","line":"[-0.5/-1]","water":"2.17","trend":"降水-0.06","naruto":"出受 托盧卡","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0259","ko":"10/12 01:45","home":"貝迪斯","away":"科木","line":"[0]","water":"1.99","trend":"KEEP","naruto":"出讓 貝迪斯","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0258","ko":"10/12 01:45","home":"施洛雲","away":"薩克達","line":"[+0.5/+1]","water":"2.04","trend":"KEEP","naruto":"出受 施洛雲","conf":55,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）"}
+  ],
+  "live": [
+    {"fb":"FB0322","ko":"09/12 已開","home":"阿卡達","away":"艾查捷拉","score":"0-2 下半","line":"[+2/+2.5]","water":"1.51","trend":"已開不改","naruto":"不改舊票","conf":"-","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB0320","ko":"09/12 已開","home":"高爾高赫","away":"艾慕哈瑞克","score":"0-0 下半","line":"暫停","water":"","trend":"已開不改","naruto":"不改舊票","conf":"-","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"}
+  ],
+  "finished": []
+}
