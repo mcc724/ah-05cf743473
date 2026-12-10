@@ -1,1 +1,19 @@
-PLACEHOLDER
+{
+  "upcoming": [
+    {
+      "fb": "FB0358",
+      "ko": "10/12 19:30",
+      "home": "獅城水手",
+      "away": "萬隆",
+      "line": "[-0.5/-1]",
+      "water": "2.14",
+      "trend": "升盤+升水+0.35",
+      "naruto": "出受 萬隆",
+      "conf": 51,
+      "deer": "缺",
+      "follow": "暫跟鳴人（鹿丸缺）"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
