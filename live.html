@@ -13,7 +13,7 @@ h2 { color: #0af; }
 </style>
 </head>
 <body>
-<h1>鳴人專案 賽程／動向（暫代） 2026-12-10 21:15 HKT</h1>
+<h1>鳴人專案 賽程／動向（暫代） 2026-12-10 22:20 HKT</h1>
 <p>公開：<a href="https://mcc724.github.io/ah-05cf743473/live.html">https://mcc724.github.io/ah-05cf743473/live.html</a></p>
 <div id="content"></div>
 <script>
@@ -27,10 +27,11 @@ fetch('board_live.json')
     arr.forEach(m => {
       c.innerHTML += `<div class="card ${cls}">
         <b>${m.ko} ${m.home} vs ${m.away} [${m.fb}]</b><br>
-        盤口：${m.line} 水：${m.water} 動向：${m.trend}<br>
-        【鳴人】${m.naruto} (${m.conf}%)<br>
-        【鹿丸】${m.deer}<br>
-        【跟盤建議】${m.follow}
+        盤口：${m.line || '-'} 水：${m.water || '-'} 動向：${m.trend || '-'}<br>
+        【鳴人】${m.naruto} (${m.conf || '-'}%)<br>
+        【鹿丸】${m.deer || '缺'}<br>
+        【跟盤建議】${m.follow || '暫跟鳴人（鹿丸缺）'}
+        ${m.score ? '<br>完場：' + m.score : ''}
         ${m.note ? '<br><i>' + m.note + '</i>' : ''}
       </div>`;
     });
