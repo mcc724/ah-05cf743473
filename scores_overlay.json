@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:05 HKT",
+  "updated_at": "2026-12-11 12:05 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -37,14 +37,28 @@
     {"fb": "FB0251", "match": "阿士東維拉 vs 巴黎聖日耳門", "ft": "1-1", "status": "finished"},
     {"fb": "FB0248", "match": "AEK雅典 vs 加拉塔沙雷", "ft": "3-3", "status": "finished"},
     {"fb": "FB0250", "match": "拿玻里 vs 布魯日", "ft": "2-1", "status": "finished"},
-    {"fb": "FB0249", "match": "羅馬 vs 士硁亭", "ft": "0-0", "status": "finished"},
+    {"fb": "FB0249", "match": "羅馬 vs 士砱亭", "ft": "0-0", "status": "finished"},
     {"fb": "FB0322", "match": "阿卡達 vs 艾查捷拉", "ft": "1-2", "status": "finished"},
     {"fb": "FB0320", "match": "高爾高赫 vs 艾慕哈瑞克", "ft": "0-0", "status": "finished"},
     {"fb": "FB0317", "match": "艾卡列迪亞 vs 科威特SC", "ft": "0-0", "status": "finished"},
     {"fb": "FB0321", "match": "艾雷恩 vs 艾塔亞文", "ft": "1-3", "status": "finished"},
     {"fb": "FB0282", "match": "彭美拉斯 vs 托盧卡", "ft": "2-1", "status": "finished"},
     {"fb": "FB0259", "match": "貝迪斯 vs 科木", "ft": "0-0", "status": "finished"},
-    {"fb": "FB0258", "match": "施洛雲 vs 薩克達", "ft": "0-3", "status": "finished"}
+    {"fb": "FB0258", "match": "施洛雲 vs 薩克達", "ft": "0-3", "status": "finished"},
+    {"fb": "FB0343", "match": "卡拉特 vs CS卡拉奧華大學", "ft": "0-3", "status": "finished"},
+    {"fb": "FB0324", "match": "費薩里FC vs 卡赫利", "ft": "3-1", "status": "finished"},
+    {"fb": "FB0326", "match": "迪里耶會 vs 艾費哈", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0306", "match": "積基朗尼亞 vs 水晶宮", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0309", "match": "馬賽 vs 切爾達", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0305", "match": "比亞斯華夏普爾 vs 祖雲達斯", "ft": "1-5", "status": "finished"},
+    {"fb": "FB0313", "match": "奧摩尼亞 vs 些路迪", "ft": "2-3", "status": "finished"},
+    {"fb": "FB0310", "match": "雷恩 vs 薩格勒布戴拿模", "ft": "2-1", "status": "finished"},
+    {"fb": "FB0312", "match": "AC米蘭 vs 新特蘭", "ft": "3-0", "status": "finished"},
+    {"fb": "FB0303", "match": "安德列治 vs 賀芬咸", "ft": "1-4", "status": "finished"},
+    {"fb": "FB0342", "match": "白禮頓 vs 摩納哥", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0316", "match": "里昂 vs 聖基萊斯聯", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0315", "match": "般尼茅夫 vs 柏辛域陀尼亞", "ft": "2-3", "status": "finished"},
+    {"fb": "FB0355", "match": "艾斯尤特石油 vs ZED FC", "ft": "0-2", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-10 12:05 更新 7 場 FT（tickets.json 不存在，用 overlay）"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-11 12:05 更新 14 場 FT（tickets.json 不存在，用 overlay）"
 }
