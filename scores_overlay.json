@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 12:05 HKT",
+  "updated_at": "2026-12-12 12:05 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -58,7 +58,21 @@
     {"fb": "FB0342", "match": "白禮頓 vs 摩納哥", "ft": "2-2", "status": "finished"},
     {"fb": "FB0316", "match": "里昂 vs 聖基萊斯聯", "ft": "2-2", "status": "finished"},
     {"fb": "FB0315", "match": "般尼茅夫 vs 柏辛域陀尼亞", "ft": "2-3", "status": "finished"},
-    {"fb": "FB0355", "match": "艾斯尤特石油 vs ZED FC", "ft": "0-2", "status": "finished"}
+    {"fb": "FB0355", "match": "艾斯尤特石油 vs ZED FC", "ft": "0-2", "status": "finished"},
+    {"fb": "FB0383", "match": "比勒費爾德 vs 凱沙羅頓", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0382", "match": "馬格德堡 vs 紐倫堡", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0484", "match": "伊蒂哈德 vs 吉達艾阿里", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0360", "match": "奧地利路斯登洛 vs 哈特堡", "ft": "0-5", "status": "finished"},
+    {"fb": "FB0364", "match": "阿梅爾城 vs 芬洛", "ft": "6-2", "status": "finished"},
+    {"fb": "FB0367", "match": "荷華高斯 vs 禾寧丹", "ft": "4-0", "status": "finished"},
+    {"fb": "FB0379", "match": "南錫 vs 克萊蒙特", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0380", "match": "漢堡 vs 史浩克04", "ft": "1-3", "status": "finished"},
+    {"fb": "FB0373", "match": "烏甸尼斯 vs 費辛隆尼", "ft": "2-3", "status": "finished"},
+    {"fb": "FB0371", "match": "歐塞爾 vs 圖盧茲", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0372", "match": "艾爾切 vs 西維爾", "ft": "0-0", "status": "finished"},
+    {"fb": "FB0381", "match": "維塞烏 vs 阿洛卡", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0468", "match": "艾科魯特 vs 希拉爾", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0493", "match": "普馬斯女足 vs CF阿美利加女足", "ft": "2-2", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-11 12:05 更新 14 場 FT（tickets.json 不存在，用 overlay）"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-12 12:05 更新 14 場 FT（tickets.json 不存在，用 overlay）"
 }
