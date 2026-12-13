@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:05 HKT",
+  "updated_at": "2026-12-13 12:05 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -37,7 +37,7 @@
     {"fb": "FB0251", "match": "阿士東維拉 vs 巴黎聖日耳門", "ft": "1-1", "status": "finished"},
     {"fb": "FB0248", "match": "AEK雅典 vs 加拉塔沙雷", "ft": "3-3", "status": "finished"},
     {"fb": "FB0250", "match": "拿玻里 vs 布魯日", "ft": "2-1", "status": "finished"},
-    {"fb": "FB0249", "match": "羅馬 vs 士砱亭", "ft": "0-0", "status": "finished"},
+    {"fb": "FB0249", "match": "羅馬 vs 士砑亭", "ft": "0-0", "status": "finished"},
     {"fb": "FB0322", "match": "阿卡達 vs 艾查捷拉", "ft": "1-2", "status": "finished"},
     {"fb": "FB0320", "match": "高爾高赫 vs 艾慕哈瑞克", "ft": "0-0", "status": "finished"},
     {"fb": "FB0317", "match": "艾卡列迪亞 vs 科威特SC", "ft": "0-0", "status": "finished"},
@@ -72,7 +72,11 @@
     {"fb": "FB0372", "match": "艾爾切 vs 西維爾", "ft": "0-0", "status": "finished"},
     {"fb": "FB0381", "match": "維塞烏 vs 阿洛卡", "ft": "1-1", "status": "finished"},
     {"fb": "FB0468", "match": "艾科魯特 vs 希拉爾", "ft": "2-2", "status": "finished"},
-    {"fb": "FB0493", "match": "普馬斯女足 vs CF阿美利加女足", "ft": "2-2", "status": "finished"}
+    {"fb": "FB0493", "match": "普馬斯女足 vs CF阿美利加女足", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0396", "match": "維拉利爾 vs 華歷簡奴", "ft": "2-0", "status": "finished"},
+    {"fb": "FB0419", "match": "烏德勒支 vs 幸運薛達", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0452", "match": "艾斯杜尼 vs 辛達卡拉", "ft": "2-0", "status": "finished"},
+    {"fb": "FB0430", "match": "卡利亞里 vs 威尼斯", "ft": "0-0", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-12 12:05 更新 14 場 FT（tickets.json 不存在，用 overlay）"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-13 12:05 更新 4 場 FT（tickets.json 不存在，用 overlay）"
 }
