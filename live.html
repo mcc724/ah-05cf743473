@@ -1,1 +1,47 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: sans-serif; background:#111; color:#eee; padding:10px; }
+h1 { color:#0f0; }
+.section { margin:20px 0; }
+.card { border:1px solid #444; margin:8px 0; padding:8px; background:#222; border-radius:6px; }
+.fb { color:#ff0; font-weight:bold; }
+.naruto { color:#0f0; font-weight:bold; }
+.deer { color:#f80; }
+.follow { color:#0cf; }
+.trend { color:#aaa; font-size:0.9em; }
+.note { color:#f66; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 賽程／動向 (暫代)</h1>
+<div id="updated"></div>
+<div class="section"><h2>即將</h2><div id="upcoming"></div></div>
+<div class="section"><h2>已開賽</h2><div id="live"></div></div>
+<div class="section"><h2>已完結</h2><div id="finished"></div></div>
+<script>
+fetch('board_live.json').then(r=>r.json()).then(data=>{
+  document.getElementById('updated').innerText = '更新：' + data.updated;
+  function render(arr, id) {
+    const el = document.getElementById(id);
+    el.innerHTML = arr.map(m => `
+      <div class="card">
+        <span class="fb">${m.fb}</span> ${m.ko} ${m.home} vs ${m.away}<br>
+        盤口 ${m.line} 主水 ${m.water} <span class="trend">動向：${m.trend}</span><br>
+        <span class="naruto">【鳴人】${m.naruto} (${m.conf}%)</span><br>
+        <span class="deer">【鹿丸】${m.deer}</span><br>
+        <span class="follow">【跟盤建議】${m.follow}</span>
+        ${m.note ? '<br><span class="note">' + m.note + '</span>' : ''}
+      </div>
+    `).join('');
+  }
+  render(data.upcoming, 'upcoming');
+  render(data.live, 'live');
+  render(data.finished, 'finished');
+});
+</script>
+</body>
+</html>
