@@ -1,1 +1,33 @@
-PLACEHOLDER
+{
+  "updated": "2026-12-13 14:10 HKT",
+  "upcoming": [
+    {
+      "fb": "FB0387",
+      "ko": "13/12 16:00",
+      "home": "西悉尼流浪者",
+      "away": "威靈頓鳳凰",
+      "line": "[-0.5/-1]",
+      "water": "2.07",
+      "trend": "升水+0.02",
+      "conf": 51,
+      "deer": "缺",
+      "follow": "暫跟鳴人（鹿丸缺）",
+      "naruto": "出受 威靈頓鳳凰"
+    },
+    {
+      "fb": "FB0487",
+      "ko": "13/12 19:00",
+      "home": "曼谷聯",
+      "away": "春武里",
+      "line": "[-1]",
+      "water": "1.79",
+      "trend": "KEEP",
+      "conf": 54,
+      "deer": "缺",
+      "follow": "暫跟鳴人（鹿丸缺）",
+      "naruto": "出讓 曼谷聯"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
