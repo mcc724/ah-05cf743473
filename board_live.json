@@ -2,9 +2,11 @@
   "updated": "2026-12-13 16:10 HKT",
   "upcoming": [
     {"fb": "FB0487", "ko": "13/12 19:00", "home": "曼谷聯", "away": "春武里", "line": "[-1]", "water": "1.79", "trend": "KEEP", "naruto": "出讓 曼谷聯", "conf": 54, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": ""},
-    {"fb": "FB0461", "ko": "13/12 19:00", "home": "北大年", "away": "羅勇", "line": "[0/+0.5]", "water": "1.97", "trend": "KEEP", "naruto": "出讓 羅勇", "conf": 44, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "薄"}
+    {"fb": "FB0461", "ko": "13/12 19:00", "home": "北大年", "away": "羅勇", "line": "[0/+0.5]", "water": "1.97", "trend": "KEEP", "naruto": "出讓 羅勇", "conf": 44, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "薄"},
+    {"fb": "FB0417", "ko": "13/12 19:15", "home": "燕豪芬", "away": "泰斯達", "line": "[-2.5/-3]", "water": "2.16", "trend": "新上板", "naruto": "出受 泰斯達", "conf": 55, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "薄"}
   ],
   "live": [
+    {"fb": "FB0574", "ko": "13/12 14:00", "home": "RB大宮松鼠女足", "away": "東京綠茵女足", "line": "暫停", "water": "---", "trend": "已開不改舊票", "naruto": "出讓 主隊", "conf": 50, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "0-0 加時"},
     {"fb": "FB0387", "ko": "13/12 16:00", "home": "西悉尼流浪者", "away": "威靈頓鳳凰", "line": "[0/-0.5]", "water": "1.69", "trend": "已開不改舊票", "naruto": "出讓 西悉尼流浪者", "conf": 44, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "上半"}
   ],
   "finished": []
