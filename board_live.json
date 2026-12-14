@@ -1,1 +1,8 @@
-PLACEHOLDER_BOARD
+{
+  "updated": "2026-12-14 23:16 HKT",
+  "upcoming": [
+    {"fb": "FB0571", "ko": "15/12 00:00", "home": "艾薩德", "away": "艾雷恩", "line": "[0/+0.5]", "water": "1.76", "trend": "變盤 [0]→[0/+0.5] 降水-0.22 (暫停)", "naruto": "出受 艾薩德", "conf": 38, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主受平半低水薄"}
+  ],
+  "live": [],
+  "finished": []
+}
