@@ -1,1 +1,27 @@
-PLACEHOLDER
+{
+  "updated_at": "2026-12-14 12:05 HKT",
+  "updates": [
+    {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0422", "match": "格羅寧根 vs 飛燕諾", "ft": "6-5", "status": "finished"},
+    {"fb": "FB0376", "match": "阿仙奴 vs 般尼茅夫", "ft": "4-1", "status": "finished"},
+    {"fb": "FB0491", "match": "白禮頓 vs 愛華頓", "ft": "2-1", "status": "finished"},
+    {"fb": "FB0490", "match": "新特蘭 vs 諾定咸森林", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0432", "match": "國際米蘭 vs 拖連奴", "ft": "3-3", "status": "finished"},
+    {"fb": "FB0520", "match": "緬恩斯 vs 弗賴堡", "ft": "1-4", "status": "finished"},
+    {"fb": "FB0386", "match": "喜伯年 vs 格拉斯哥流浪", "ft": "1-3", "status": "finished"},
+    {"fb": "FB0425", "match": "拉科魯尼亞 vs 畢爾包", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0507", "match": "阿爾克馬爾 vs 奈梅亨", "ft": "0-1", "status": "finished"},
+    {"fb": "FB0480", "match": "維京 vs 咸卡", "ft": "3-0", "status": "finished"},
+    {"fb": "FB0516", "match": "雷恩 vs 摩納哥", "ft": "4-2", "status": "finished"},
+    {"fb": "FB0436", "match": "高雲地利 vs 阿士東維拉", "ft": "0-6", "status": "finished"},
+    {"fb": "FB0522", "match": "賀芬咸 vs 拜仁慕尼黑", "ft": "3-1", "status": "finished"},
+    {"fb": "FB0489", "match": "水晶宮 vs 曼聯", "ft": "2-1", "status": "finished"},
+    {"fb": "FB0513", "match": "拿玻里 vs AC米蘭", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0515", "match": "里昂 vs 馬賽", "ft": "1-2", "status": "finished"},
+    {"fb": "FB0426", "match": "皇家馬德里 vs 奧沙辛拿", "ft": "5-0", "status": "finished"},
+    {"fb": "FB0456", "match": "波圖 vs 艾馬多拉", "ft": "3-2", "status": "finished"},
+    {"fb": "FB0478", "match": "波杜基林特 vs 薩普斯堡", "ft": "1-0", "status": "finished"}
+  ],
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-14 12:05 更新約 20 場 FT（tickets.json 不存在，用 overlay）。順延未確認場。"
+}
