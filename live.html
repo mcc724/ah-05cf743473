@@ -2,40 +2,29 @@
 <html lang="zh-HK">
 <head>
 <meta charset="UTF-8">
-<title>鳴人專案 賽程／動向</title>
+<title>鳴人專案 賽程／動向 Live</title>
+<meta http-equiv="refresh" content="300">
 <style>
-body { font-family: sans-serif; background: #111; color: #eee; }
-.card { border: 1px solid #444; margin: 10px; padding: 10px; border-radius: 8px; }
-.upcoming { border-color: #0a0; }
-.live { border-color: #aa0; }
-.finished { border-color: #a00; }
+body { font-family: sans-serif; background:#111; color:#eee; padding:10px; }
+h1 { color:#0f0; }
+.col { display:inline-block; vertical-align:top; width:32%; margin:0.5%; }
+.card { background:#222; border:1px solid #444; margin:8px 0; padding:8px; border-radius:6px; font-size:13px; }
+.fb { color:#0af; font-weight:bold; }
+.naruto { color:#f80; font-weight:bold; }
+.follow { color:#0f0; }
+.trend { color:#ff0; }
+.score { color:#f00; font-weight:bold; }
 </style>
 </head>
 <body>
-<h1>鳴人專案 賽程／動向 2026-12-15 23:18 HKT</h1>
-<div id="upcoming"></div>
-<div id="live"></div>
-<div id="finished"></div>
-<script>
-fetch('board_live.json').then(r => r.json()).then(data => {
-  function render(section, title, cls) {
-    const el = document.getElementById(section);
-    el.innerHTML = `<h2>${title} (${data[section].length})</h2>`;
-    data[section].forEach(g => {
-      el.innerHTML += `<div class="card ${cls}">
-        <b>${g.ko} ${g.home} vs ${g.away}</b> (${g.fb})<br>
-        盤口 ${g.line} 水位 ${g.water} 動向 ${g.trend}<br>
-        【鳴人】${g.naruto} (${g.conf}%) ${g.note}<br>
-        【鹿丸】${g.deer}<br>
-        【跟盤建議】${g.follow}
-        ${g.score ? '<br>比分 ' + g.score : ''}
-      </div>`;
-    });
-  }
-  render('upcoming', '即將', 'upcoming');
-  render('live', '已開賽', 'live');
-  render('finished', '已完結', 'finished');
-});
-</script>
+<h1>鳴人專案 暫代 Live Board</h1>
+<p>更新：2026-12-15 23:25 HKT | 即將30 已開2 已完1</p>
+<div class="col"><h2>即將</h2>
+<div class="card"><span class="fb">FB0613</span> 16/12 01:00 吉達艾阿里 vs 伊蒂法克<br>盤口 [-1/-1.5] 水 1.90 <span class="trend">升水+0.19</span><br><span class="naruto">【鳴人】出受 吉達艾阿里</span> (39%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0620</span> 16/12 01:30 凱撒酋長 vs TS銀河<br>盤口 [-1] 水 1.95 <span class="trend">變盤 [-0.5/-1]→[-1] 升水+0.17</span><br><span class="naruto">【鳴人】出受 凱撒酋長</span> (43%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0617</span> 16/12 02:00 華迪戴加 vs 基利奧帕達陶瓷<br>盤口 [0] 水 1.99 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出讓 華迪戴加</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0609</span> 16/12 02:00 薩莫拉 vs 貝迪斯<br>盤口 [+1/+1.5] 水 2.02 <span class="trend">升水+0.03</span><br><span class="naruto">【鳴人】出讓 薩莫拉</span> (51%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0602</span> 16/12 03:45 班士利 vs 米爾頓凱恩斯<br>盤口 [0/+0.5] 水 1.93 <span class="trend">升水+0.05</span><br><span class="naruto">【鳴人】出受 班士利</span> (40%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0600</span> 16/12 03:45 唐卡士打 vs 牛津聯<br>盤口 [0/+0.5] 水 1.89 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出受 唐卡士打</span> (40%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0606</span> 16/12 04:00 曼城 vs 巴拉福特<br>盤口 [-2.5/-3] 水 2.15 <span class="trend">升水+0.22</span><br><span class="naruto">【鳴人】出受 曼城</span> (52%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0610</span> 16/12 04:00 卡達真拿 vs 西維爾<br>盤口 [+1] 水 1.88 <span class="trend">降水-0.07</span><br><span class="naruto">【鳴人】出讓 卡達真拿</span> (53%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0624</span> 16/12 04:00 薩拉戈薩 vs 巴塞隆拿<br>盤口 [+2.5/+3] 水 1.97 <span class="trend">升水+0.10</span><br><span class="naruto">【鳴人】出受 薩拉戈薩</span> (25%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0597</span> 16/12 04:00 博洛尼亞 vs 巴勒莫FC<br>盤口 [-0.5/-1] 水 1.70 <span class="trend">降水-0.27</span><br><span class="naruto">【鳴人】出讓 博洛尼亞</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div></div><div class="col"><h2>即將（續）</h2>
+<div class="card"><span class="fb">FB0603</span> 16/12 18:00 鹿島鹿角 vs 町田澤維亞<br>盤口 [0] 水 1.82 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出讓 鹿島鹿角</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0604</span> 16/12 18:00 大阪飛腳 vs 柏雷素爾<br>盤口 [+0.5/+1] 水 1.71 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出受 大阪飛腳</span> (45%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0621</span> 16/12 21:30 理查士灣 vs 奧蘭多海盜<br>盤口 [+1] 水 2.05 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出受 理查士灣</span> (44%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0643</span> 16/12 22:00 SC雲尼斯 vs 馬夫拉<br>盤口 [0] 水 2.02 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出讓 SC雲尼斯</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0650</span> 16/12 22:30 艾法特 vs 艾科魯特<br>盤口 [0] 水 2.05 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出讓 艾法特</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0638</span> 16/12 22:45 艾沙比 vs 尼奧姆SC<br>盤口 [0/-0.5] 水 1.85 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出讓 艾沙比</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0622</span> 16/12 23:00 阿拉伯建築 vs 現代體育<br>盤口 [0/-0.5] 水 2.02 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出受 阿拉伯建築</span> (36%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0596</span> 17/12 00:00 巴黎聖日耳門 vs 馬姆洛迪辛當斯<br>盤口 [-2/-2.5] 水 1.78 <span class="trend">降水-0.05</span><br><span class="naruto">【鳴人】出受 巴黎聖日耳門</span> (47%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0626</span> 17/12 00:00 艾費哈 vs 艾納斯<br>盤口 [+1.5/+2] 水 1.83 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出讓 艾費哈</span> (52%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0614</span> 17/12 00:00 波羅克瓦尼城 vs 金箭<br>盤口 [0] 水 1.88 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出讓 波羅克瓦尼城</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div></div><div class="col"><h2>即將（續2）</h2>
+<div class="card"><span class="fb">FB0634</span> 17/12 02:00 基羅納 vs 艾拉維斯<br>盤口 [0] 水 1.90 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出讓 基羅納</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0632</span> 17/12 02:00 卡斯迪隆 vs 阿爾巴塞特<br>盤口 [-1/-1.5] 水 1.95 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出受 卡斯迪隆</span> (39%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0608</span> 17/12 03:30 水晶宮 vs 新特蘭<br>盤口 [0/-0.5] 水 1.71 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出讓 水晶宮</span> (58%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0649</span> 17/12 04:00 拜仁慕尼黑女足 vs 巴塞隆拿女足<br>盤口 [+1/+1.5] 水 1.85 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出讓 拜仁慕尼黑女足</span> (53%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0639</span> 17/12 04:00 國際米蘭女足 vs 阿仙奴女足<br>盤口 [+1.5/+2] 水 1.70 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出讓 國際米蘭女足</span> (50%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0607</span> 17/12 04:00 利物浦 vs 般尼茅夫<br>盤口 [-0.5/-1] 水 2.07 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出受 利物浦</span> (40%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0633</span> 17/12 04:00 米蘭迪斯 vs 拉科魯尼亞<br>盤口 [+0.5/+1] 水 1.69 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出受 米蘭迪斯</span> (45%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0598</span> 17/12 04:00 拿玻里 vs 費倫天拿<br>盤口 [-0.5/-1] 水 1.90 <span class="trend">KEEP</span><br><span class="naruto">【鳴人】出受 拿玻里</span> (55%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0637</span> 17/12 04:45 士砵亭 vs 體育會<br>盤口 [-2.5/-3] 水 2.03 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出受 士砵亭</span> (52%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0660</span> 17/12 07:30 彭美拉斯女足 vs 費路維拉亞女足<br>盤口 [-0.5/-1] 水 1.98 <span class="trend">新上板</span><br><span class="naruto">【鳴人】出受 彭美拉斯女足</span> (40%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><h2>已開賽</h2>
+<div class="card"><span class="fb">FB0612</span> 15/12 22:50 艾哈森 vs 艾卡迪沙<br>盤口 [+2.5/+3] 水 1.83 <span class="trend">變盤 [+1.5/+2]→[+2.5/+3] 升水+0.11</span> <span class="score">0-2 上半</span><br><span class="naruto">【鳴人】出讓 艾哈森</span> (55%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><div class="card"><span class="fb">FB0615</span> 15/12 23:00 艾古納 vs 阿布基爾化工<br>盤口 [-0.5/-1] 水 1.76 <span class="trend">變盤 [0]→[-0.5/-1]</span> <span class="score">1-0 上半</span><br><span class="naruto">【鳴人】出讓 艾古納</span> (52%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div><h2>已完結</h2>
+<div class="card"><span class="fb">FB0571</span> 15/12 00:00 艾薩德 vs 艾雷恩<br>盤口 [0/+0.5] 水 1.76 <span class="trend">已完</span> <span class="score">2-0</span><br><span class="naruto">【鳴人】出受 艾薩德</span> (38%)<br>【鹿丸】缺<br><span class="follow">【跟盤建議】暫跟鳴人（鹿丸缺）</span></div></div>
+<p>公開：<a href="https://mcc724.github.io/ah-05cf743473/live.html">https://mcc724.github.io/ah-05cf743473/live.html</a></p>
 </body>
 </html>
