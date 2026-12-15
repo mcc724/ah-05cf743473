@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 12:05 HKT",
+  "updated_at": "2026-12-15 12:04 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -21,7 +21,14 @@
     {"fb": "FB0515", "match": "里昂 vs 馬賽", "ft": "1-2", "status": "finished"},
     {"fb": "FB0426", "match": "皇家馬德里 vs 奧沙辛拿", "ft": "5-0", "status": "finished"},
     {"fb": "FB0456", "match": "波圖 vs 艾馬多拉", "ft": "3-2", "status": "finished"},
-    {"fb": "FB0478", "match": "波杜基林特 vs 薩普斯堡", "ft": "1-0", "status": "finished"}
+    {"fb": "FB0478", "match": "波杜基林特 vs 薩普斯堡", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0571", "match": "艾薩德 vs 艾雷恩", "ft": "2-0", "status": "finished"},
+    {"fb": "FB0543", "match": "阿特蘭大 vs 熱拿亞", "ft": "3-0", "status": "finished"},
+    {"fb": "FB0512", "match": "祖雲達斯 vs 蒙沙", "ft": "1-2", "status": "finished"},
+    {"fb": "FB0467", "match": "侯城 vs 熱刺", "ft": "2-0", "status": "finished"},
+    {"fb": "FB0510", "match": "愛斯賓努 vs 切爾達", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0544", "match": "賓菲加 vs 布拉加", "ft": "3-2", "status": "finished"},
+    {"fb": "FB0582", "match": "禾寧丹 vs FC燕豪芬", "ft": "4-0", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-14 12:05 更新約 20 場 FT（tickets.json 不存在，用 overlay）。順延未確認場。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-15 12:04 更新 7 場 FT（tickets.json 不存在，用 overlay）。順延未確認場。"
 }
