@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:05 HKT",
+  "updated_at": "2026-12-17 12:05 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -34,7 +34,21 @@
     {"fb": "FB0609", "match": "薩莫拉 vs 貝迪斯", "ft": "0-3", "status": "finished"},
     {"fb": "FB0606", "match": "曼城 vs 巴拉福特", "ft": "5-0", "status": "finished"},
     {"fb": "FB0597", "match": "博洛尼亞 vs 巴勒莫FC", "ft": "1-1", "status": "finished"},
-    {"fb": "FB0615", "match": "艾古納 vs 阿布基爾化工", "ft": "1-1", "status": "finished"}
+    {"fb": "FB0615", "match": "艾古納 vs 阿布基爾化工", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0603", "match": "鹿島鹿角 vs 町田澤維亞", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0604", "match": "大阪飛腳 vs 柏雷素爾", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0665", "match": "馬尼拉淘金者 vs 武里南聯", "ft": "0-1", "status": "finished"},
+    {"fb": "FB0621", "match": "理查士灣 vs 奧蘭多海盜", "ft": "0-0", "status": "finished"},
+    {"fb": "FB0650", "match": "艾法特 vs 艾科魯特", "ft": "1-2", "status": "finished"},
+    {"fb": "FB0638", "match": "艾沙比 vs 尼奧姆SC", "ft": "4-2", "status": "finished"},
+    {"fb": "FB0622", "match": "阿拉伯建築 vs 現代體育", "ft": "1-3", "status": "finished"},
+    {"fb": "FB0596", "match": "巴黎聖日耳門 vs 馬姆洛迪辛當斯", "ft": "2-0", "status": "finished"},
+    {"fb": "FB0626", "match": "艾費哈 vs 艾納斯", "ft": "2-4", "status": "finished"},
+    {"fb": "FB0608", "match": "水晶宮 vs 新特蘭", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0607", "match": "利物浦 vs 般尼茅夫", "ft": "4-2", "status": "finished"},
+    {"fb": "FB0598", "match": "拿玻里 vs 費倫天拿", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0634", "match": "基羅納 vs 艾拉維斯", "ft": "0-3", "status": "finished"},
+    {"fb": "FB0632", "match": "卡斯迪隆 vs 阿爾巴塞特", "ft": "3-1", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-16 12:05 更新 6 場 FT（tickets.json 不存在，用 overlay）。順延未確認場。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-17 12:05 更新 14 場 FT（tickets.json 不存在，用 overlay）。90分大分嗟計點球。順延未確認場（如 SC雲尼斯 vs 馬夫拉）。"
 }
