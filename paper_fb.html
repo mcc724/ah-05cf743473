@@ -6005,7 +6005,10 @@ li.flip-live { background:rgba(255,77,79,.10); }
         try { if (!sessionStorage.getItem(rk)) { sessionStorage.setItem(rk, '1'); location.replace(location.pathname + '?cv=' + encodeURIComponent(v.code) + location.hash); return null; } } catch (eCv) {}
       }
       var newer = Date.parse(v.updated_at_iso || '') >= Date.parse(data.updated_at_iso || '') || isNaN(Date.parse(data.updated_at_iso || ''));
-      if ((v.fresh === curVer.fresh && v.hist === curVer.hist) || !newer) {
+      // 2026-12-19 hkj103: slim shell embeds empty lists; if version stamp is older than the shell
+      // stamp (older sidecar / shell republish skew) still hydrate while nothing is loaded yet.
+      var shellEmpty = !(upcoming && upcoming.length) && !(history && history.length);
+      if (!shellEmpty && ((v.fresh === curVer.fresh && v.hist === curVer.hist) || !newer)) {
         lastPollOk = Date.now(); pollErr = ''; if (newer && v.updated_at_iso) { data.updated_at_iso = v.updated_at_iso; } return null;
       }
       var needHist = v.hist !== curVer.hist;
