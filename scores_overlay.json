@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:05 HKT",
+  "updated_at": "2026-12-18 12:10 HKT",
   "updates": [
     {"fb": "FB0011", "match": "阿吉曼會 vs 杜拜聯FC", "ft": "1-1", "status": "finished"},
     {"fb": "FB0103", "match": "卡赫利 vs 伊蒂哈德", "ft": "2-2", "status": "finished"},
@@ -48,7 +48,9 @@
     {"fb": "FB0607", "match": "利物浦 vs 般尼茅夫", "ft": "4-2", "status": "finished"},
     {"fb": "FB0598", "match": "拿玻里 vs 費倫天拿", "ft": "1-1", "status": "finished"},
     {"fb": "FB0634", "match": "基羅納 vs 艾拉維斯", "ft": "0-3", "status": "finished"},
-    {"fb": "FB0632", "match": "卡斯迪隆 vs 阿爾巴塞特", "ft": "3-1", "status": "finished"}
+    {"fb": "FB0632", "match": "卡斯迪隆 vs 阿爾巴塞特", "ft": "3-1", "status": "finished"},
+    {"fb": "FB0678", "match": "艾利雅德 vs 伊蒂哈德", "ft": "0-2", "status": "finished"},
+    {"fb": "FB0700", "match": "萬隆 vs 柔佛DT", "ft": "0-0", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-17 12:05 更新 14 場 FT（tickets.json 不存在，用 overlay）。90分大分嗟計點球。順延未確認場（如 SC雲尼斯 vs 馬夫拉）。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-18 12:10 更新 2 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
 }
