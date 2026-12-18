@@ -5943,8 +5943,21 @@ li.flip-live { background:rgba(255,77,79,.10); }
     Object.keys(fresh).forEach(function (k) { nd[k] = fresh[k]; });
     // 2026-11-29: keep an already-loaded full hist; else use today's recent slice from board_fresh
     // so 分類卡 / 當日勝率 can list settled tickets before (or without) the large board_hist fetch.
-    nd.history = hist ? (hist.history || []) : (history && history.length ? history : (fresh.history_recent || []));
-    nd.street_history = hist ? (hist.street_history || []) : (streetHistory && streetHistory.length ? streetHistory : (fresh.street_history_recent || []));
+    // 2026-12-19 hkj103: board_hist can lag board_fresh (publish-only / lock-busy runs move kicked-off
+    // cards into history_recent without rewriting board_hist). Merge recent rows missing from the
+    // loaded hist so 開賽中 / 今日稍早 never lose a match that left 即將. Display-only.
+    function mergeRecentHist(base, recent) {
+      base = base || [];
+      if (!recent || !recent.length) return base;
+      var seen = {};
+      base.forEach(function (m) { if (m) seen[matchKeyOf(m)] = 1; });
+      var add = recent.filter(function (m) { return m && !seen[matchKeyOf(m)]; });
+      return add.length ? add.concat(base) : base;
+    }
+    var baseHist = hist ? (hist.history || []) : (history && history.length ? history : []);
+    var baseStreetHist = hist ? (hist.street_history || []) : (streetHistory && streetHistory.length ? streetHistory : []);
+    nd.history = mergeRecentHist(baseHist, fresh.history_recent || []);
+    nd.street_history = mergeRecentHist(baseStreetHist, fresh.street_history_recent || []);
     if (hist) histReady = true;
     var newKeys = boardKeyList(nd);
     var nowTs = Date.now();
