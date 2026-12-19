@@ -6099,14 +6099,19 @@ li.flip-live { background:rgba(255,77,79,.10); }
     if (r && r.books_open) tip += ' · 有開盤大莊：' + r.books_open.join('、');
     return '<div class="testver-row bai-row" data-bai="' + esc(mid) + '"><span class="' + cls + '" title="' + esc(tip) + '">' + esc(lab) + '</span></div>';
   }
+  function keyOf(c) {
+    var h = c.querySelector('.teams .home'), a = c.querySelector('.teams .away');
+    if (!h || !a) return '';
+    return h.textContent.trim() + '|' + a.textContent.trim();
+  }
   function summary() {
     var board = document.getElementById('board');
     if (!board || !BAI) return;
-    var cards = board.querySelectorAll('article.card[id^="hc-"]');
+    var cards = board.querySelectorAll('article.card.paper-pseudo');
     var seen = {}, n = 0, t = {'強':0,'中':0,'弱':0}, no = 0;
     cards.forEach(function (c) {
-      var mid = c.id.slice(3);
-      if (seen[mid]) return; seen[mid] = 1;
+      var mid = keyOf(c);
+      if (!mid || seen[mid]) return; seen[mid] = 1;
       var r = BAI.matches[mid];
       if (!r) return;
       if (r.ok) { n++; if (t[r.tier] != null) t[r.tier]++; } else no++;
@@ -6127,12 +6132,12 @@ li.flip-live { background:rgba(255,77,79,.10); }
   function apply() {
     pending = false;
     if (!BAI) return;
-    var cards = document.querySelectorAll('#board article.card[id^="hc-"]');
+    var cards = document.querySelectorAll('#board article.card.paper-pseudo');
     cards.forEach(function (c) {
       if (c.querySelector('.bai-row')) return;
-      var mid = c.id.slice(3);
-      var rows = c.querySelectorAll('.testver-row');
-      var anchor = rows.length ? rows[rows.length - 1] : null;
+      var mid = keyOf(c);
+      if (!mid) return;
+      var anchor = c.querySelector('.block') || c.querySelector('.teams');
       var tmp = document.createElement('div');
       tmp.innerHTML = rowHtml(mid);
       var node = tmp.firstChild;
