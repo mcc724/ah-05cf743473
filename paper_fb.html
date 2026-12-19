@@ -6082,5 +6082,81 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+<!-- BAI-COL-START -->
+<script>
+(function () {
+  if (!(document.body && document.body.getAttribute('data-page') === 'paper_fb')) return;
+  var BAI = null, pending = false;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function load() {
+    return fetch('paper_bai.json?t=' + Date.now(), {cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (j) { BAI = j; }).catch(function () {});
+  }
+  function rowHtml(mid) {
+    var r = BAI && BAI.matches ? BAI.matches[mid] : null;
+    var lab = r ? r.label : '白　未能計（未有資料）';
+    var cls = 'chip testver bai-chip' + (r && r.ok ? '' : ' testver-none');
+    var tip = '白：逐大莊規則庫定各大莊方向，再以多數決（TEAR）；只供測試，唔影響主方向';
+    if (r && r.books_open) tip += ' · 有開盤大莊：' + r.books_open.join('、');
+    return '<div class="testver-row bai-row" data-bai="' + esc(mid) + '"><span class="' + cls + '" title="' + esc(tip) + '">' + esc(lab) + '</span></div>';
+  }
+  function summary() {
+    var board = document.getElementById('board');
+    if (!board || !BAI) return;
+    var cards = board.querySelectorAll('article.card[id^="hc-"]');
+    var seen = {}, n = 0, t = {'強':0,'中':0,'弱':0}, no = 0;
+    cards.forEach(function (c) {
+      var mid = c.id.slice(3);
+      if (seen[mid]) return; seen[mid] = 1;
+      var r = BAI.matches[mid];
+      if (!r) return;
+      if (r.ok) { n++; if (t[r.tier] != null) t[r.tier]++; } else no++;
+    });
+    var el = document.getElementById('baiSummary');
+    if (!n && !no) { if (el) el.remove(); return; }
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'baiSummary';
+      el.className = 'sj-note';
+      el.style.cssText = 'padding:6px 4px;font-size:.8rem;';
+      board.parentNode.insertBefore(el, board);
+    }
+    var txt = '白（紙上）：有方向 ' + n + ' 場 · 強 ' + t['強'] + ' · 中 ' + t['中'] + ' · 弱 ' + t['弱'] + (no ? ' · 未能計 ' + no : '');
+    if (el.textContent !== txt) el.textContent = txt;
+    el.title = '白：六大莊邊間有開就用嗰間規則庫定方向，再多數決。本機逐莊快取只有利記、平博、Bet365 三間大莊；12BET、盈禾、易勝博冇資料。';
+  }
+  function apply() {
+    pending = false;
+    if (!BAI) return;
+    var cards = document.querySelectorAll('#board article.card[id^="hc-"]');
+    cards.forEach(function (c) {
+      if (c.querySelector('.bai-row')) return;
+      var mid = c.id.slice(3);
+      var rows = c.querySelectorAll('.testver-row');
+      var anchor = rows.length ? rows[rows.length - 1] : null;
+      var tmp = document.createElement('div');
+      tmp.innerHTML = rowHtml(mid);
+      var node = tmp.firstChild;
+      if (anchor && anchor.nextSibling) c.insertBefore(node, anchor.nextSibling);
+      else if (anchor) c.appendChild(node);
+      else {
+        var tm = c.querySelector('.teams, .teams-row');
+        if (tm && tm.nextSibling) c.insertBefore(node, tm.nextSibling); else c.appendChild(node);
+      }
+    });
+    summary();
+  }
+  function schedule() { if (pending) return; pending = true; setTimeout(apply, 60); }
+  function start() {
+    load().then(function () {
+      apply();
+      var board = document.getElementById('board');
+      if (board) new MutationObserver(schedule).observe(board, {childList: true, subtree: true});
+      setInterval(function () { load().then(apply); }, 120000);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!-- BAI-COL-END -->
 </body>
 </html>
