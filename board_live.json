@@ -1,1 +1,9 @@
-PLACEHOLDER
+{
+  "updated": "2026-12-19 21:15 HKT",
+  "upcoming": [
+    {"fb": "FB0835", "ko": "19/12 21:30", "home": "馬魯莫勇士", "away": "凱撒酋長", "line": "[0/+0.5]", "water": "1.92", "trend": "KEEP", "naruto": "出讓 凱撒酋長", "conf": 44, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主受平半高水"},
+    {"fb": "FB0716", "ko": "19/12 22:00", "home": "薩斯索羅", "away": "帕爾馬", "line": "[-0.5/-1]", "water": "1.97", "trend": "KEEP", "naruto": "出受 帕爾馬", "conf": 53, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓半一高水"}
+  ],
+  "live": [],
+  "finished": []
+}
