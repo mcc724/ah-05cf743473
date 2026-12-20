@@ -1,1 +1,9 @@
-PLACEHOLDER_JSON
+{
+  "updated": "2026-12-20 21:13 HKT",
+  "upcoming": [
+    {"fb": "FB0795", "ko": "20/12 21:30", "home": "飛燕諾", "away": "川迪", "line": "[0/-0.5]", "water": "1.75", "trend": "降水 -0.07", "naruto": "出讓 飛燕諾", "conf": 60, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓平半低水"},
+    {"fb": "FB0742", "ko": "20/12 21:30", "home": "甘堡爾", "away": "格羅寧根", "line": "[0]", "water": "1.97", "trend": "升水 +0.02", "naruto": "出讓 甘堡爾", "conf": 45, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "平手中水薄"}
+  ],
+  "live": [],
+  "finished": []
+}
