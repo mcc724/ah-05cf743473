@@ -1,1 +1,9 @@
-PLACEHOLDER
+{
+  "updated": "2026-12-20 13:10 HKT",
+  "upcoming": [
+    {"fb": "FB0739", "ko": "20/12 14:00", "home": "FC悉尼女足", "away": "中岸水手女足", "line": "[0/+0.5]", "water": "1.78", "trend": "新上板", "naruto": "出受 FC悉尼女足", "conf": 38, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主受 KEEP 0.25 1.71-1.80"},
+    {"fb": "FB0670", "ko": "20/12 19:00", "home": "武里南聯", "away": "南奔勇士", "line": "[-1.5/-2]", "water": "1.87", "trend": "升水 +0.03", "naruto": "出讓 武里南聯", "conf": 63, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓 KEEP 1.75 1.81-1.88"}
+  ],
+  "live": [],
+  "finished": []
+}
