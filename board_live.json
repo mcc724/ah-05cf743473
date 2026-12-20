@@ -1,16 +1,1 @@
-{
-  "updated": "2026-12-19 21:15 HKT",
-  "upcoming": [
-    {"fb": "FB0835", "ko": "19/12 21:30", "home": "馬魯莫勇士", "away": "凱撒酋長", "line": "[0/+0.5]", "water": "1.92", "trend": "KEEP", "naruto": "出讓 凱撒酋長", "conf": 44, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主受平半高水"},
-    {"fb": "FB0716", "ko": "19/12 22:00", "home": "薩斯索羅", "away": "帕爾馬", "line": "[-0.5/-1]", "water": "1.97", "trend": "KEEP", "naruto": "出受 帕爾馬", "conf": 53, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓半一高水"},
-    {"fb": "FB0753", "ko": "19/12 22:30", "home": "利華古遜", "away": "法蘭克福", "line": "[-1/-1.5]", "water": "1.74", "trend": "KEEP", "naruto": "出讓 利華古遜", "conf": 46, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓1.25低水"},
-    {"fb": "FB0820", "ko": "19/12 23:00", "home": "修咸頓", "away": "布力般流浪", "line": "[-0.5/-1]", "water": "1.67", "trend": "新上板", "naruto": "出讓 修咸頓", "conf": 64, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓半一低水"},
-    {"fb": "FB0727", "ko": "20/12 01:30", "home": "利物浦", "away": "熱刺", "line": "[-0.5/-1]", "water": "2.06", "trend": "KEEP", "naruto": "出受 熱刺", "conf": 51, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓半一高水"},
-    {"fb": "FB0670", "ko": "20/12 19:00", "home": "武里南聯", "away": "南奔勇士", "line": "[-1.5/-2]", "water": "1.84", "trend": "KEEP", "naruto": "出讓 武里南聯", "conf": 63, "deer": "缺", "follow": "暫跟鳴人（鹿丸缺）", "note": "主讓1.75中水"}
-  ],
-  "live": [
-    {"fb": "FB0667", "ko": "19/12 19:30", "home": "清萊聯", "away": "拉西薩萊聯", "score": "0-1 下半", "naruto": "已開不改舊票", "deer": "缺", "follow": "已開不改"},
-    {"fb": "FB0715", "ko": "19/12 21:00", "home": "西維爾", "away": "桑坦德", "score": "0-0 上半", "naruto": "已開不改舊票", "deer": "缺", "follow": "已開不改"}
-  ],
-  "finished": []
-}
+PLACEHOLDER
