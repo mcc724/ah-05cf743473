@@ -1,1 +1,45 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: Arial, sans-serif; background:#111; color:#eee; padding:10px; }
+h2 { color:#0af; }
+.card { border:1px solid #444; margin:8px; padding:10px; border-radius:6px; background:#222; }
+.card b { color:#ff0; }
+.upcoming { border-left:4px solid #0f0; }
+.live { border-left:4px solid #f80; }
+.finished { border-left:4px solid #888; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 即時賽程／動向 <span id="updated"></span></h1>
+<p>公開: <a href="https://mcc724.github.io/ah-05cf743473/live.html">live.html</a> | 實盤只跟【鳴人】 鹿丸全缺暫跟鳴人</p>
+<div id="upcoming"></div>
+<div id="live"></div>
+<div id="finished"></div>
+<script>
+fetch('board_live.json').then(r=>r.json()).then(data=>{
+  document.getElementById('updated').textContent = data.updated;
+  function render(id, list, cls){
+    const div = document.getElementById(id);
+    div.innerHTML = `<h2>${id} (${list.length})</h2>`;
+    list.forEach(m=>{
+      div.innerHTML += `<div class="card ${cls}">
+        <b>${m.fb}</b> ${m.ko} ${m.home} vs ${m.away}<br>
+        盤口 ${m.line} 水位 ${m.water} 動向: ${m.trend}<br>
+        【鳴人】${m.naruto} ${m.conf? 'conf '+m.conf+'%':''}<br>
+        【鹿丸】${m.deer}<br>
+        【跟盤建議】${m.follow}<br>
+        ${m.note? '備注: '+m.note:''} ${m.score? '<br>比分: '+m.score:''}
+      </div>`;
+    });
+  }
+  render('upcoming', data.upcoming||[], 'upcoming');
+  render('live', data.live||[], 'live');
+  render('finished', data.finished||[], 'finished');
+});
+</script>
+</body>
+</html>
