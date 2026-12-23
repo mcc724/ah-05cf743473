@@ -6165,7 +6165,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
       var stats = document.querySelector('.stats');
       if (stats && DATA && !document.getElementById('subdirWinRateWrap')) {
-        var dayRows = (DATA.rows || []).filter(function(r){ return r.finished && String(r.kickoff_hkt || '').indexOf('2026-12-23') === 0; });
+        var dayRows = (DATA.rows || []).filter(function(r){ return r.finished; });
         var trig = dayRows.filter(function(r){ return r.status === '觸發'; });
         var settled = trig.filter(function(r){ return r.settle && r.settle.result && r.settle.result !== 'push'; });
         var wins = 0, pnl = 0, pn = 0;
@@ -6183,7 +6183,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
           var roi = pn ? (' · ROI ' + (pnl >= 0 ? '+' : '') + Math.round(pnl * 100 / pn) + '%') : '';
           body = wins + '/' + settled.length + '（' + pct + '%）' + roi;
         }
-        box.innerHTML = '<span class="lab">馬會讓球副方向當日勝率</span><b>' + body + '</b><span class="sub">研究暫用，未驗證</span>';
+        box.innerHTML = '<span class="lab">馬會讓球副方向已完場勝率</span><b>' + body + '</b><span class="sub">研究暫用，未驗證</span>';
         stats.appendChild(box);
       }
     } finally { busy = false; }
