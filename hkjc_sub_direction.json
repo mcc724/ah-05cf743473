@@ -4,8 +4,8 @@
  "research": true,
  "rule": "原本鹿丸鳴人做底；3,605個三條件組合（每組至少300注）有方向就按組合調整，冇就跟原本鹿丸鳴人",
  "hist": "原本鹿丸鳴人 26,625 場，勝率 53.35%，ROI -1.19%；加上3,605組後勝率 53.43%，ROI -1.05%（封盤，未驗證）",
- "board_updated_at_hkt": "2026-12-23 20:38:00 HKT",
- "computed_at_hkt": "2026-12-23 12:40:44 HKT",
+ "board_updated_at_hkt": "2026-12-23 20:44:02 HKT",
+ "computed_at_hkt": "2026-12-23 12:45:41 HKT",
  "rows": [
   {
    "match_key": "20261223_2050|卡爾巴FC|賓尼耶斯",
@@ -743,7 +743,7 @@
     "open_line": 0.25,
     "open_rw": 2.0,
     "open_gw": 1.77,
-    "讓方強度": "強",
+    "讓方強度": "中",
     "受方強度": "中",
     "強度差": "讓方大強"
    },
@@ -752,7 +752,7 @@
    "base_src": "鳴人",
    "matched_combos": 163,
    "skipped_strength_combos": 0,
-   "score": 544.3318,
+   "score": 441.4825,
    "status": "觸發",
    "pick": "下盤 FC橫濱 +0.25",
    "pick_side": "recv",
