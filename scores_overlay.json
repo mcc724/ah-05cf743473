@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:04 HKT",
+  "updated_at": "2026-12-23 12:04 HKT",
   "updates": [
     {"fb": "FB0883", "match": "盧沙爾SC vs 艾加拉法", "ft": "6-2", "status": "finished"},
     {"fb": "FB0884", "match": "梅沙美 vs 多哈艾阿拉比", "ft": "2-3", "status": "finished"},
@@ -12,7 +12,14 @@
     {"fb": "FB0806", "match": "畢爾包 vs 貝迪斯", "ft": "2-1", "status": "finished"},
     {"fb": "FB0843", "match": "法馬利卡奧 vs 波圖", "ft": "3-4", "status": "finished"},
     {"fb": "FB0885", "match": "烏姆沙拉爾 vs 艾沙瑪", "ft": "0-0", "status": "finished"},
-    {"fb": "FB0865", "match": "艾利雅德 vs 希拉爾", "ft": "0-4", "status": "finished"}
+    {"fb": "FB0865", "match": "艾利雅德 vs 希拉爾", "ft": "0-4", "status": "finished"},
+    {"fb": "FB0869", "match": "阿布基爾化工 vs 華迪戴加", "ft": "0-0", "status": "finished"},
+    {"fb": "FB0871", "match": "艾斯尤特石油 vs 埃及石油", "ft": "1-2", "status": "finished"},
+    {"fb": "FB0886", "match": "曼谷聯 vs 清萊聯", "ft": "0-1", "status": "finished"},
+    {"fb": "FB0879", "match": "羅勇 vs 四色菊聯", "ft": "4-1", "status": "finished"},
+    {"fb": "FB0873", "match": "加斯馬哈拉 vs 阿拉伯建築", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0872", "match": "埃及國家銀行 vs 阿爾卡納", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0894", "match": "布拉加 vs 維塞烏", "ft": "3-2", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-22 12:04 更新 12 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-23 12:04 更新 7 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
 }
