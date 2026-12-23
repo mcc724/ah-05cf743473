@@ -6142,6 +6142,24 @@ li.flip-live { background:rgba(255,77,79,.10); }
         if (!r) return;
         a.appendChild(mk(r, true));
       });
+      var ov = document.getElementById('sjOverlay');
+      if (ov && ov.classList.contains('on')) {
+        var ttl = ov.querySelector('.sj-ttl');
+        var title = ttl ? ttl.textContent : '';
+        if (title.indexOf('馬會主方向') >= 0) {
+          ov.querySelectorAll('table.sj-t tbody tr').forEach(function(tr){
+            if (tr.classList.contains('sj-sec') || tr.querySelector('[data-subdir]')) return;
+            var cells = tr.children;
+            if (!cells || cells.length < 3) return;
+            var r = findRow(cells[2].textContent);
+            if (!r) return;
+            var el = mk(r, true);
+            el.style.color = r.status === '觸發' ? '#7dffa3' : '#d5deea';
+            el.style.whiteSpace = 'normal';
+            cells[2].appendChild(el);
+          });
+        }
+      }
     } finally { busy = false; }
   }
   function load(){
