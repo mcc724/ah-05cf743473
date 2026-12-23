@@ -4,8 +4,8 @@
  "research": true,
  "rule": "原本鹿丸鳴人做底；3,605個三條件組合（每組至少300注）有方向就按組合調整，冇就跟原本鹿丸鳴人",
  "hist": "原本鹿丸鳴人 26,625 場，勝率 53.35%，ROI -1.19%；加上3,605組後勝率 53.43%，ROI -1.05%（封盤，未驗證）",
- "board_updated_at_hkt": "2026-12-23 22:48:00 HKT",
- "computed_at_hkt": "2026-12-23 14:49:51 HKT",
+ "board_updated_at_hkt": "2026-12-23 22:54:32 HKT",
+ "computed_at_hkt": "2026-12-23 15:01:19 HKT",
  "rows": [
   {
    "match_key": "20261223_2300|馬斯里|艾古納",
@@ -630,21 +630,27 @@
     "open_rw": 1.9,
     "open_gw": 1.86,
     "讓方強度": "強",
-    "受方強度": "弱",
-    "強度差": "讓方大強"
+    "受方強度": "中",
+    "強度差": "讓方略強"
    },
    "strength_ok": true,
    "base_side": "recv",
    "base_src": "鹿丸",
    "matched_combos": 155,
    "skipped_strength_combos": 0,
-   "score": 1403.7385,
+   "score": 1345.231,
    "status": "觸發",
    "pick": "下盤 烏泰他尼 +1.25",
    "pick_side": "recv",
    "used": "組合維持原本鹿丸",
-   "text": "馬會讓球副方向：下盤 烏泰他尼 +1.25（組合維持原本鹿丸）",
-   "finished": true
+   "text": "馬會讓球副方向：下盤 烏泰他尼 +1.25（組合維持原本鹿丸） · 全贏",
+   "finished": true,
+   "settle": {
+    "result": "win",
+    "result_zh": "全贏",
+    "profit": 0.75,
+    "score": "1-1"
+   }
   },
   {
    "match_key": "20261223_1930|素可泰|巴吞聯",
