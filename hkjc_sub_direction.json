@@ -4,8 +4,8 @@
  "research": true,
  "rule": "原本鹿丸鳴人做底；3,605個三條件組合（每組至少300注）有方向就按組合調整，冇就跟原本鹿丸鳴人",
  "hist": "原本鹿丸鳴人 26,625 場，勝率 53.35%，ROI -1.19%；加上3,605組後勝率 53.43%，ROI -1.05%（封盤，未驗證）",
- "board_updated_at_hkt": "2026-12-24 23:24:00 HKT",
- "computed_at_hkt": "2026-12-24 15:47:41 HKT",
+ "board_updated_at_hkt": "2026-12-24 23:48:00 HKT",
+ "computed_at_hkt": "2026-12-24 15:48:17 HKT",
  "rows": [
   {
    "match_key": "20261224_2335|FC沙迦|艾阿恩",
@@ -14,11 +14,11 @@
    "home": "FC沙迦",
    "away": "艾阿恩",
    "line": 0.75,
-   "home_w": 1.75,
-   "away_w": 2.03,
+   "home_w": 1.76,
+   "away_w": 2.02,
    "src": "盤口變化",
-   "give_w": 2.03,
-   "recv_w": 1.75,
+   "give_w": 2.02,
+   "recv_w": 1.76,
    "recv_team": "FC沙迦",
    "give_team": "艾阿恩",
    "features": {
