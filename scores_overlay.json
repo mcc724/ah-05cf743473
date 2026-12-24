@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:30 HKT",
+  "updated_at": "2026-12-24 12:05 HKT",
   "updates": [
     {"fb": "FB0883", "match": "盧沙爾SC vs 艾加拉法", "ft": "6-2", "status": "finished"},
     {"fb": "FB0884", "match": "梅沙美 vs 多哈艾阿拉比", "ft": "2-3", "status": "finished"},
@@ -24,7 +24,12 @@
     {"fb": "FB0889", "match": "諾士郡 vs 黑池", "ft": "2-2", "status": "finished"},
     {"fb": "FB0887", "match": "曼斯菲 vs 奧連特", "ft": "1-1", "status": "finished"},
     {"fb": "FB0868", "match": "國際米蘭 vs 拉素", "ft": "1-2", "status": "finished"},
-    {"fb": "FB0895", "match": "士砲亭 vs 艾斯杜尼", "ft": "3-1", "status": "finished"}
+    {"fb": "FB0895", "match": "士砲亭 vs 艾斯杜尼", "ft": "3-1", "status": "finished"},
+    {"fb": "FB0892", "match": "阿吉曼會 vs 艾華斯爾", "ft": "2-2", "status": "finished"},
+    {"fb": "FB0908", "match": "吉達艾阿里 vs 艾納斯", "ft": "1-3", "status": "finished"},
+    {"fb": "FB0870", "match": "索莫哈 vs 金字塔FC", "ft": "0-0", "status": "finished"},
+    {"fb": "FB0875", "match": "扎馬雷克 vs 塔拉雅", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0874", "match": "馬斯里 vs 艾古納", "ft": "5-2", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-23 12:30 更新 5 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場（含 FB0899 女足等）。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-24 12:05 更新 5 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
 }
