@@ -1,1 +1,11 @@
-PLACEHOLDER_WILL_FAIL
+{
+  "updated": "2026-12-25 15:09 HKT",
+  "upcoming": [
+    {"fb":"FB1100","ko":"25/12 20:50","home":"艾查捷拉","away":"艾迪哈夫拉","line":"[-2]","water":"1.84","trend":"KEEP","naruto":"出受 艾迪哈夫拉","conf":41,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓 2.0 KEEP 1.81-1.88 U-0.119"},
+    {"fb":"FB0907","ko":"25/12 23:35","home":"沙比阿爾阿里","away":"阿爾華達","line":"[0/-0.5]","water":"1.69","trend":"KEEP","naruto":"出讓 沙比阿爾阿里","conf":49,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓 0.25 KEEP ≤1.70 U+0.122"}
+  ],
+  "live": [],
+  "finished": [
+    {"fb":"FB0876","ko":"24/12 23:00","home":"亞歷山大港聯","away":"ZED FC","line":"[0/+0.5]","water":"暫停","trend":"已完","naruto":"出受 亞歷山大港聯","conf":38,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"FT","score":"2-0"}
+  ]
+}
