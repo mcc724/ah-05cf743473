@@ -1,1 +1,44 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>HKJC 讓球賽程／動向 live</title>
+<style>
+body { font-family: sans-serif; background:#111; color:#eee; padding:10px; }
+h2 { color:#4af; }
+.card { border:1px solid #444; margin:8px 0; padding:8px; background:#222; border-radius:6px; }
+.fb { color:#fa0; font-weight:bold; }
+.naruto { color:#0f0; }
+.follow { color:#ff0; }
+.trend { color:#0af; }
+</style>
+</head>
+<body>
+<h1>HKJC 讓球 live 更新 2026-12-26 14:10 HKT</h1>
+<p>即將＝未開賽 | 已開賽＝進行中 | 已完結＝有FT。實盤跟鳴人。鹿丸全缺暫跟鳴人。</p>
+<div id="upcoming"><h2>即將</h2></div>
+<div id="live"><h2>已開賽</h2></div>
+<div id="finished"><h2>已完結</h2></div>
+<script>
+fetch('board_live.json').then(r=>r.json()).then(data=>{
+  function render(id, arr){
+    const div=document.getElementById(id);
+    arr.forEach(m=>{
+      const c=document.createElement('div');
+      c.className='card';
+      c.innerHTML=`<span class="fb">${m.fb}</span> ${m.ko} ${m.home} vs ${m.away}<br>
+      盤口 ${m.line} 水位 ${m.water} <span class="trend">${m.trend}</span><br>
+      <span class="naruto">【鳴人】${m.naruto} (${m.conf}%)</span><br>
+      【鹿丸】${m.deer}<br>
+      <span class="follow">【跟盤建議】${m.follow}</span><br>
+      ${m.note||''} ${m.score?' '+m.score:''}`;
+      div.appendChild(c);
+    });
+  }
+  render('upcoming', data.upcoming||[]);
+  render('live', data.live||[]);
+  render('finished', data.finished||[]);
+});
+</script>
+</body>
+</html>
