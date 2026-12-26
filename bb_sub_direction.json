@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有加分則疊加調整，否則跟現行；現行無方向則副方向無方向；強弱＝分數差距試算分檔",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-26T15:18:38+08:00",
- "computed_at_hkt": "2026-12-26 07:19:22 HKT",
+ "board_updated_at": "2026-12-26T15:22:50+08:00",
+ "computed_at_hkt": "2026-12-26 07:24:49 HKT",
  "rows": [
   {
    "id": "731997",
@@ -16,23 +16,6 @@
    "away": "富山松雞",
    "model": "現行籃球讓分支線",
    "line": -7.5,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底"
-  },
-  {
-   "id": "732000",
-   "kickoff_hkt": "2026-12-26 13:05",
-   "league": "B1",
-   "home": "滋賀湖",
-   "away": "廣島蜻蜓",
-   "model": "現行籃球讓分支線",
-   "line": -9.5,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
@@ -1860,6 +1843,24 @@
    "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
    "action": "無底"
+  },
+  {
+   "id": "732000",
+   "kickoff_hkt": "2026-12-26 13:05",
+   "league": "B1",
+   "home": "滋賀湖",
+   "away": "廣島蜻蜓",
+   "model": "現行籃球讓分支線",
+   "line": -9.5,
+   "book": "crown",
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "731999",
@@ -7144,24 +7145,6 @@
     "profit": -1.0,
     "score": "108-105"
    }
-  },
-  {
-   "id": "733785",
-   "kickoff_hkt": "2026-12-19 03:00",
-   "league": "BBL",
-   "home": "漢堡",
-   "away": "路德維希堡",
-   "model": "現行籃球讓分支線",
-   "line": -1.5,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
   }
  ]
 }
