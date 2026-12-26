@@ -6123,5 +6123,87 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+<!-- BB-SUBDIR-START -->
+
+<script>
+(function(){
+  var PAGE = document.body.getAttribute('data-page') || '';
+  var GRP = document.body.getAttribute('data-grp') || '';
+  if (GRP !== 'bb' && PAGE.indexOf('bb') < 0) return;
+  var DATA = null, busy = false;
+  function norm(s){ return String(s || '').replace(/\s+/g, ' ').trim(); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function shortText(r){
+    var tail = (r.settle && r.settle.result_zh) ? (' · ' + r.settle.result_zh) : '';
+    var sig = r.strength ? (' · ' + r.strength) : '';
+    if (r.status === '觸發') return '籃球讓分副方向：' + r.pick + sig + tail;
+    if (r.status === '未有方向') return '籃球讓分副方向：未有方向';
+    return '籃球讓分副方向：' + (r.pick || r.status || '—');
+  }
+  function findRow(txt){
+    if (!DATA) return null;
+    txt = norm(txt);
+    var t2 = txt.replace(/\s+/g, '');
+    for (var i = 0; i < DATA.rows.length; i++){
+      var r = DATA.rows[i];
+      if (r.home && r.away && t2.indexOf(norm(r.home).replace(/\s+/g,'') ) >= 0 && t2.indexOf(norm(r.away).replace(/\s+/g,'')) >= 0) return r;
+    }
+    return null;
+  }
+  function mk(r, quick){
+    var el = document.createElement('div');
+    el.className = 'bb-subdir' + (r.status === '觸發' ? ' on' : '');
+    el.setAttribute('data-bbsubdir', '1');
+    el.style.cssText = 'font-size:' + (quick ? '11px' : '12px') + ';line-height:1.3;margin:2px 0;' +
+      (r.status === '觸發' ? 'color:#7dffa3;font-weight:600;' : 'color:#d5deea;');
+    el.innerHTML = shortText(r);
+    return el;
+  }
+  function apply(){
+    if (!DATA || busy) return;
+    busy = true;
+    try {
+      document.querySelectorAll('.bb-card').forEach(function(card){
+        var old = card.querySelector('[data-bbsubdir]');
+        if (old) old.remove();
+        var r = findRow(card.textContent);
+        if (!r) return;
+        var anchor = card.querySelector('.bb-t') || card.querySelector('.bb-h');
+        var el = mk(r, false);
+        if (anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+      });
+      document.querySelectorAll('table.sj-t tbody tr, table.bb-qt tbody tr').forEach(function(tr){
+        if (tr.classList.contains('sj-sec')) return;
+        var old = tr.querySelector('[data-bbsubdir]');
+        if (old) old.remove();
+        var cells = tr.children;
+        if (!cells || cells.length < 3) return;
+        var r = findRow(cells[2].textContent || tr.textContent);
+        if (!r) return;
+        var el = mk(r, true);
+        el.style.whiteSpace = 'normal';
+        cells[2].appendChild(el);
+      });
+    } finally { busy = false; }
+  }
+  function load(){
+    fetch('bb_sub_direction.json?t=' + Date.now(), {cache: 'no-store'}).then(function(x){ return x.json(); }).then(function(j){ DATA = j; apply(); }).catch(function(){});
+  }
+  function start(){
+    load();
+    var mo = new MutationObserver(function(){
+      if (busy) return;
+      mo.disconnect();
+      try { apply(); }
+      finally { mo.observe(document.body, {childList: true, subtree: true}); }
+    });
+    mo.observe(document.body, {childList: true, subtree: true});
+    setInterval(load, 60000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+<!-- BB-SUBDIR-END -->
 </body>
 </html>
