@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:05 HKT",
+  "updated_at": "2026-12-26 12:05 HKT",
   "updates": [
     {"fb": "FB0883", "match": "盧沙爾SC vs 艾加拉法", "ft": "6-2", "status": "finished"},
     {"fb": "FB0884", "match": "梅沙美 vs 多哈艾阿拉比", "ft": "2-3", "status": "finished"},
@@ -36,7 +36,9 @@
     {"fb": "FB0877", "match": "基利奧帕達陶瓷 vs 艾阿里", "ft": "2-2", "status": "finished"},
     {"fb": "FB0903", "match": "北大年 vs 春武里", "ft": "1-1", "status": "finished"},
     {"fb": "FB0904", "match": "南奔勇士 vs 拉查布里", "ft": "2-3", "status": "finished"},
-    {"fb": "FB0905", "match": "阿爾納沙 vs 科爾法簡", "ft": "3-1", "status": "finished"}
+    {"fb": "FB0905", "match": "阿爾納沙 vs 科爾法簡", "ft": "3-1", "status": "finished"},
+    {"fb": "FB0907", "match": "沙比阿爾阿里 vs 阿爾華達", "ft": "1-2", "status": "finished"},
+    {"fb": "FB1100", "match": "艾查捷拉 vs 艾迪哈夫拉", "ft": "2-0", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-25 12:05 更新 7 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-26 12:05 更新 2 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
 }
