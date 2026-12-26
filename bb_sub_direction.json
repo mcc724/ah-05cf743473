@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有加分則疊加調整，否則跟現行；現行無方向則副方向無方向；強弱＝分數差距試算分檔",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-26T13:38:20+08:00",
- "computed_at_hkt": "2026-12-26 05:40:17 HKT",
+ "board_updated_at": "2026-12-26T13:42:33+08:00",
+ "computed_at_hkt": "2026-12-26 05:44:15 HKT",
  "rows": [
   {
    "id": "729055",
@@ -355,7 +355,7 @@
    "home": "吉林長白山恩都裏",
    "away": "北京控股",
    "model": "現行籃球讓分支線",
-   "line": -6.5,
+   "line": -5.5,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
@@ -389,7 +389,7 @@
    "home": "北京首鋼",
    "away": "廣東東陽光",
    "model": "現行籃球讓分支線",
-   "line": 12.5,
+   "line": 14.5,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
