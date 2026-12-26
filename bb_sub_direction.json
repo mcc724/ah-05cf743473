@@ -5,26 +5,9 @@
  "rule": "現行籃球 live 讓分做底；有加分則疊加調整，否則跟現行；現行無方向則副方向無方向；強弱＝分數差距試算分檔",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-26T17:24:38+08:00",
- "computed_at_hkt": "2026-12-26 09:25:31 HKT",
+ "board_updated_at": "2026-12-26T17:29:11+08:00",
+ "computed_at_hkt": "2026-12-26 09:30:12 HKT",
  "rows": [
-  {
-   "id": "730688",
-   "kickoff_hkt": "2026-12-26 15:30",
-   "league": "KBL",
-   "home": "水原音速彈",
-   "away": "釜山宙斯盾",
-   "model": "現行籃球讓分支線",
-   "line": 5.5,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底"
-  },
   {
    "id": "732004",
    "kickoff_hkt": "2026-12-26 16:05",
@@ -100,7 +83,7 @@
    "home": "德尼茲利",
    "away": "費內巴切",
    "model": "現行籃球讓分支線",
-   "line": -13.5,
+   "line": -12.5,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
@@ -1826,6 +1809,24 @@
    "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
    "action": "無底"
+  },
+  {
+   "id": "730688",
+   "kickoff_hkt": "2026-12-26 15:30",
+   "league": "KBL",
+   "home": "水原音速彈",
+   "away": "釜山宙斯盾",
+   "model": "現行籃球讓分支線",
+   "line": 5.5,
+   "book": "crown",
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732003",
@@ -7018,47 +7019,6 @@
    "why": "現行規則未出方向",
    "action": "無底",
    "finished": true
-  },
-  {
-   "id": "728434",
-   "kickoff_hkt": "2026-12-19 08:30",
-   "league": "NBA",
-   "home": "底特律活塞",
-   "away": "克裏夫蘭騎士",
-   "model": "現行籃球讓分支線",
-   "line": 1.5,
-   "book": "crown",
-   "base_ud": "下盤",
-   "base_side": -1,
-   "features": {
-    "讓受": "主讓",
-    "盤深": "≤2",
-    "升降盤": "UP0.5",
-    "初水讓": "0.90",
-    "初水受": "0.90",
-    "尾水讓": "1.00",
-    "尾水受": "0.80",
-    "水位變動": "up_l",
-    "聯賽": "NBA"
-   },
-   "net_up": 0.0,
-   "net_dn": 0.0,
-   "hit_add_n": 0,
-   "status": "觸發",
-   "pick": "下盤 克裏夫蘭騎士 +1.5",
-   "pick_ud": "下盤",
-   "action": "未命中加分，跟現行方向",
-   "strength": "弱",
-   "strength_margin": 0.0,
-   "text": "籃球讓分副方向：下盤 克裏夫蘭騎士 +1.5（未命中加分，跟現行方向·弱） · 全輸",
-   "why": "未命中加分，跟現行方向",
-   "finished": true,
-   "settle": {
-    "result": "loss",
-    "result_zh": "全輸",
-    "profit": -1.0,
-    "score": "118-109"
-   }
   }
  ]
 }
