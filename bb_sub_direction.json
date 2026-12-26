@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有加分則疊加調整，否則跟現行；現行無方向則副方向無方向；強弱＝分數差距試算分檔",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-26T18:09:25+08:00",
- "computed_at_hkt": "2026-12-26 10:10:18 HKT",
+ "board_updated_at": "2026-12-26T18:11:28+08:00",
+ "computed_at_hkt": "2026-12-26 10:12:17 HKT",
  "rows": [
   {
    "id": "732004",
@@ -16,23 +16,6 @@
    "away": "千葉噴射機",
    "model": "現行籃球讓分支線",
    "line": 1.5,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底"
-  },
-  {
-   "id": "732005",
-   "kickoff_hkt": "2026-12-26 16:05",
-   "league": "B1",
-   "home": "三河海馬",
-   "away": "三遠新鳳凰",
-   "model": "現行籃球讓分支線",
-   "line": 4.5,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
@@ -1826,6 +1809,24 @@
    "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
    "action": "無底"
+  },
+  {
+   "id": "732005",
+   "kickoff_hkt": "2026-12-26 16:05",
+   "league": "B1",
+   "home": "三河海馬",
+   "away": "三遠新鳳凰",
+   "model": "現行籃球讓分支線",
+   "line": 4.5,
+   "book": "crown",
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730688",
@@ -7018,24 +7019,6 @@
     "profit": 1.04,
     "score": "97-101"
    }
-  },
-  {
-   "id": "728435",
-   "kickoff_hkt": "2026-12-19 08:30",
-   "league": "NBA",
-   "home": "波士頓凱爾特人",
-   "away": "猶他爵士",
-   "model": "現行籃球讓分支線",
-   "line": 12.5,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
   }
  ]
 }
