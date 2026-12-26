@@ -987,7 +987,8 @@ li.flip-live { background:rgba(255,77,79,.10); }
   <div class="tabs tabs-main" role="tablist">
     <div class="nav-markets" aria-label="盤口"><div class="nav-cluster nav-hkjc" aria-label="馬會"><a class="tab" data-grp="fb" data-tab="upcoming" href="ah.html">馬會讓球</a>
       <a class="tab" data-grp="fb" data-tab="upcoming" href="ou.html">馬會大小球</a>
-      <a class="tab" data-grp="fb" data-tab="upcoming" href="corner.html">馬會角球</a></div><div class="nav-cluster nav-street" aria-label="全莊家"><a class="tab active" data-grp="fb" data-tab="street" href="street.html">全莊家讓球</a>
+      <a class="tab" data-grp="fb" data-tab="upcoming" href="corner.html">馬會角球</a>
+      <a class="tab" data-grp="fb" data-tab="kakashi" href="kakashi.html">卡卡西</a></div><div class="nav-cluster nav-street" aria-label="全莊家"><a class="tab active" data-grp="fb" data-tab="street" href="street.html">全莊家讓球</a>
       <a class="tab" data-grp="fb" data-tab="street" href="street-ou.html">全莊家大小</a>
       <a class="tab" data-grp="fb" data-tab="street" href="street-corner.html">全莊家角球</a></div></div><div class="nav-rest" aria-label="其他"><a class="tab tab-fl" data-grp="fb" data-tab="final_live" href="final.html">最終版</a>
       <a class="tab tab-fp" data-grp="fb" data-tab="final_pick" href="final_pick.html">最終揀·紙上</a>
@@ -6122,5 +6123,55 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+
+<!-- LIVE-BAI-START -->
+
+<style>
+.live-bai-chip { color:#f4f7fb !important; border-color:rgba(180,200,230,.7) !important; font-weight:700; }
+.live-bai-row { margin-top:4px; }
+</style>
+<script>
+(function () {
+  var page = document.body && document.body.getAttribute('data-page');
+  if (page !== 'street' && page !== 'paper_fb') return;
+  var DATA = null, pending = false;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function keyOf(c) {
+    var h = c.querySelector('.teams .home'), a = c.querySelector('.teams .away');
+    if (!h || !a) return '';
+    return h.textContent.trim() + '|' + a.textContent.trim();
+  }
+  function apply() {
+    pending = false;
+    if (!DATA) return;
+    var cards = document.querySelectorAll('#board article.card');
+    cards.forEach(function (c) {
+      if (c.querySelector('.live-bai-row')) return;
+      var mid = keyOf(c);
+      if (!mid) return;
+      var r = DATA.matches ? DATA.matches[mid] : null;
+      if (!r) return;
+      var lab = String(r.label || '白　未能計');
+      if (lab.indexOf('白') === 0 && lab.indexOf('白（live）') !== 0) lab = '白（live）' + lab.slice(1);
+      var books = (r.books_open || []).join('、');
+      var tip = 'live 白：六莊各自規則庫定方向，再多數決。有開盤：' + books;
+      var row = document.createElement('div');
+      row.className = 'live-bai-row';
+      row.innerHTML = '<span class="chip live-bai-chip" title="' + esc(tip) + '">' + esc(lab) + '</span>';
+      var anchor = c.querySelector('.block') || c.querySelector('.teams');
+      if (anchor && anchor.nextSibling) c.insertBefore(row, anchor.nextSibling);
+      else if (anchor) c.appendChild(row);
+      else c.appendChild(row);
+    });
+  }
+  function schedule() { if (pending) return; pending = true; setTimeout(apply, 80); }
+  fetch('live_bai.json?t=' + Date.now(), {cache:'no-store'}).then(function (r) { return r.json(); }).then(function (j) {
+    DATA = j; apply();
+    var board = document.getElementById('board');
+    if (board) new MutationObserver(schedule).observe(board, {childList:true, subtree:true});
+  }).catch(function () {});
+})();
+</script>
+<!-- LIVE-BAI-END -->
 </body>
 </html>
