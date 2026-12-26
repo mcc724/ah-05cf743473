@@ -1,1 +1,53 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: Arial, sans-serif; background:#f5f5f5; margin:20px; }
+h1 { color:#333; }
+.section { margin:20px 0; }
+.card { background:white; border:1px solid #ddd; border-radius:8px; padding:12px; margin:8px 0; box-shadow:0 1px 3px rgba(0,0,0,0.1); }
+.fb { font-weight:bold; color:#0066cc; }
+.naruto { color:#d32f2f; font-weight:bold; }
+.follow { color:#388e3c; }
+.note { font-size:0.9em; color:#666; }
+.trend { color:#f57c00; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 賽程／動向（Live）</h1>
+<p>更新時間載入中... | <a href="board_live.json">JSON</a></p>
+<div id="content"></div>
+<script>
+fetch('board_live.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    document.querySelector('p').innerHTML = '更新：' + data.updated + ' | <a href="board_live.json">JSON</a>';
+    const sections = [
+      {key:'upcoming', title:'即將開賽'},
+      {key:'live', title:'已開賽'},
+      {key:'finished', title:'已完結'}
+    ];
+    let html = '';
+    sections.forEach(sec => {
+      const items = data[sec.key] || [];
+      html += `<div class="section"><h2>${sec.title} (${items.length})</h2>`;
+      items.forEach(m => {
+        html += `<div class="card">
+          <div class="fb">${m.fb} ${m.ko} ${m.home} vs ${m.away}</div>
+          <div>盤口 ${m.line} 水位 ${m.water} <span class="trend">${m.trend}</span></div>
+          <div class="naruto">【鳴人】${m.naruto} (${m.conf}%)</div>
+          <div>【鹿丸】${m.deer}</div>
+          <div class="follow">【跟盤建議】${m.follow}</div>
+          <div class="note">${m.note || ''} ${m.score ? '比分:'+m.score : ''}</div>
+        </div>`;
+      });
+      html += '</div>';
+    });
+    document.getElementById('content').innerHTML = html;
+  })
+  .catch(e => document.getElementById('content').innerHTML = '載入失敗: ' + e);
+</script>
+</body>
+</html>
