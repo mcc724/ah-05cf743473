@@ -515,8 +515,8 @@
    "kickoff_hkt": "2026-12-28 02:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 科英布拉大学 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 科英布拉大学 +0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -524,9 +524,9 @@
    "home": "金字塔FC",
    "away": "扎馬雷克",
    "kickoff_hkt": "2026-12-28 02:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 金字塔FC -0.75（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -612,10 +612,10 @@
    "home": "马兰",
    "away": "培斯塔坦格朗",
    "kickoff_hkt": "2026-12-28 16:30 HKT",
-   "base_ud": "上盤",
+   "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 128,
- "diff_base": 28
+ "same_base": 130,
+ "diff_base": 27
 }
