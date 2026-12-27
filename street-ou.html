@@ -6127,6 +6127,17 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 <!-- OU-CORNER-SUBDIR-START -->
 
 <script>
@@ -6198,11 +6209,11 @@ li.flip-live { background:rgba(255,77,79,.10); }
       if (/大小\s*[強中弱]/.test(tx) || /^(大小)?[強中弱]$/.test(tx.trim())) hasTier = true;
       if (tx.indexOf('訊號暫無') >= 0) na.push(badges[b]);
     }
-    if (hasTier) return;
+    if (hasTier && !na.length) return;
     var badge = strengthBadge(r);
     if (na.length){
       na[0].replaceWith(badge);
-      for (var k = 1; k < na.length; k++) na[k].style.display = 'none';
+      for (var k = 1; k < na.length; k++) na[k].replaceWith(strengthBadge(r));
     } else {
       var row = card.querySelector('.row1') || card;
       row.insertBefore(badge, row.firstChild);

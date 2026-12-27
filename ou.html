@@ -1251,6 +1251,17 @@ li.flip-live { background:rgba(255,77,79,.10); }
     return false;
   }
 
+  function hasHkjcOu(m) {
+    if (!m) return false;
+    if (isOuOnlyMain(m)) return true;
+    var t = m.ticket || m.latest || m;
+    if (m.has_hkjc_ou || (t && t.has_hkjc_ou)) return true;
+    var ou = (t && (t['九尾'] || t.ou_display || t.ou_side)) || m['九尾'] || '';
+    var s = String(ou || '').trim();
+    if (!s || /欠|無盤|待出/.test(s)) return false;
+    return true;
+  }
+
   // 【測試版】display-only chip (HKJC 初→尾；獨立於主方向／快速一覽／馬會勝率)
   function testVerHtml(m) {
     var tv = m && m['測試版'];
@@ -2766,7 +2777,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
   // 2026-11-28: main 即將 page 快速一覽 must keep 開賽中 / 今日稍早 locked rows
   // (history tab already has them; after KO they leave `upcoming` and used to vanish here).
   function hkjcModeKeep(m) {
-    if (PAGE_MODE === 'ou') return isOuOnlyMain(m);
+    if (PAGE_MODE === 'ou') return hasHkjcOu(m);
     if (PAGE_MODE === 'corner') return hasHkjcCorner(m);
     return !isOuOnlyMain(m);
   }
@@ -5482,7 +5493,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
       // 2026-11-06: 馬會讓球 AH-only；ou.html (PAGE_MODE=ou) 只顯示 ou_only／九尾主軸
       var upBase = filterByDay(upcoming, upDateSel);
       if (PAGE_MODE === 'ou') {
-        upBase = upBase.filter(function (m) { return isOuOnlyMain(m); });
+        upBase = upBase.filter(function (m) { return hasHkjcOu(m); });
       } else if (PAGE_MODE === 'corner') {
         upBase = upBase.filter(function (m) { return hasHkjcCorner(m); });
       } else {
@@ -5544,7 +5555,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
         histDateSel = pickDefaultDay(daysH);
       }
       var histDayAll = filterByDay(history, histDateSel);
-      var histDay = histDayAll.filter(function (m) { return !isOuOnlyMain(m); });  // 2026-11-06 AH-only cards
+      var histDay = histDayAll.filter(function (m) { return PAGE_MODE === 'ou' ? hasHkjcOu(m) : !isOuOnlyMain(m); });  // 2026-11-06 AH-only cards
       var wrH = clientWinRate(histDayAll, 'main');  // clientWinRate itself skips ou_only
       var ouH = clientWinRate(histDayAll, 'ou');  // 大小率 keeps ou_only / 九尾
       var crH = clientCornersRate(histDayAll);
@@ -6127,6 +6138,17 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 
 
+
+
+
+
+
+
+
+
+
+
+
 <!-- OU-CORNER-SUBDIR-START -->
 
 <script>
@@ -6198,11 +6220,11 @@ li.flip-live { background:rgba(255,77,79,.10); }
       if (/大小\s*[強中弱]/.test(tx) || /^(大小)?[強中弱]$/.test(tx.trim())) hasTier = true;
       if (tx.indexOf('訊號暫無') >= 0) na.push(badges[b]);
     }
-    if (hasTier) return;
+    if (hasTier && !na.length) return;
     var badge = strengthBadge(r);
     if (na.length){
       na[0].replaceWith(badge);
-      for (var k = 1; k < na.length; k++) na[k].style.display = 'none';
+      for (var k = 1; k < na.length; k++) na[k].replaceWith(strengthBadge(r));
     } else {
       var row = card.querySelector('.row1') || card;
       row.insertBefore(badge, row.firstChild);
