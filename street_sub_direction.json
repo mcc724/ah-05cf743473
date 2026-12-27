@@ -348,7 +348,7 @@
    "home": "亨克",
    "away": "隆梅爾",
    "kickoff_hkt": "2026-12-27 23:00 HKT",
-   "base_ud": null,
+   "base_ud": "上盤",
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 隆梅爾 +1.5（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -480,9 +480,9 @@
    "home": "卡萨布兰卡维达德",
    "away": "哈斯沙尼亚",
    "kickoff_hkt": "2026-12-28 02:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 卡萨布兰卡维达德 -0.5（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -612,7 +612,7 @@
    "home": "马兰",
    "away": "培斯塔坦格朗",
    "kickoff_hkt": "2026-12-28 16:30 HKT",
-   "base_ud": "上盤",
+   "base_ud": null,
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 126,
+ "same_base": 125,
  "diff_base": 30
 }
