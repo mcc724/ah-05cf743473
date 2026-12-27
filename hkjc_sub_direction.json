@@ -6,7 +6,7 @@
  "hist": "全期試算有方向 26,565；勝率 55.06%；ROI +0.86%（研究水位）",
  "strength_def": "試算分檔：強 差距>0.20；中 0.05<差距≤0.20；弱 差距≤0.05。唔係用戶已批准門檻。",
  "board_updated_at_hkt": "2026-12-27 18:48:00 HKT",
- "computed_at_hkt": "2026-12-27 11:14:46 HKT",
+ "computed_at_hkt": "2026-12-27 11:18:34 HKT",
  "rows": [
   {
    "match_key": "20261227_1900|春武里|素可泰",
@@ -115,7 +115,7 @@
    "line": -1.0,
    "home_w": 1.89,
    "away_w": 1.87,
-   "src": "board_line",
+   "src": "T-15票",
    "model": "鹿鳴支線+v5",
    "base_side": "recv",
    "base_src": "鹿丸",

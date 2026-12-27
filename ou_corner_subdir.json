@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 19:15:52 HKT",
+ "computed_at_hkt": "2026-12-27 19:19:10 HKT",
  "board_updated_at_hkt": "2026-12-27 18:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -79,7 +79,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.106 → 強（顯示向；唔改方向）",
      "u_over": -0.106,
-     "snapshot": "_t30_1930_四色菊聯_1900_bijuu.json"
+     "snapshot": "_t15_1930_四色菊聯_1916_bijuu.json"
     },
     {
      "match_key": "20261227_2000|赫斯|喜伯年",
@@ -102,7 +102,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.121 → 強（顯示向；唔改方向）",
      "u_over": -0.121,
-     "snapshot": "_t2h_2000_赫斯_1755_bijuu.json"
+     "snapshot": "_t45_2000_赫斯_1917_bijuu.json"
     },
     {
      "match_key": "20261227_2000|巴吞聯|南奔勇士",
@@ -125,7 +125,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.003<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": 0.003,
-     "snapshot": "_t2h_2000_巴吞聯_1755_bijuu.json"
+     "snapshot": "_t45_2000_巴吞聯_1916_bijuu.json"
     },
     {
      "match_key": "20261227_2030|安德列治|聖圖爾登",
