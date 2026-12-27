@@ -902,6 +902,22 @@ li.flip-live { background:rgba(255,77,79,.10); }
 </head>
 <body data-tab="bb_ip" data-page="bb_ip" data-page-file="bb-ip.html" data-grp="bb">
 <div class="wrap">
+<!-- HKJ160-1900-START -->
+<section id="hkj160-1900" style="margin:12px 0;padding:12px 14px;border:1px solid #34d399;border-radius:10px;background:#06210f;color:#e8fff3;font-size:14px;line-height:1.55">
+<div style="font-weight:800;margin-bottom:6px">籃球 19:00 HKT T-15 分析 <span class="lock-badge">已鎖定</span></div>
+<div><b>奧林匹亞科斯 vs 米科諾斯</b></div>
+<div>現行籃球讓分：下盤 米科諾斯 +22</div>
+<div>籃球副方向：下盤 米科諾斯 +22，試算中，同向</div>
+<div style="margin-top:8px"><b>珀裏斯特拉 vs 阿里斯</b></div>
+<div>現行籃球讓分：下盤 珀裏斯特拉 +2.5</div>
+<div>籃球副方向：下盤 珀裏斯特拉 +2.5，試算弱，同向</div>
+<div style="margin-top:8px"><b>沙薩基 vs 布雷奧幹</b>：現行方向未有；籃球副方向：未有方向，跨聯賽補方向冇命中</div>
+<div><b>約文圖特 vs 曼雷薩</b>：現行方向未有；籃球副方向：未有方向，跨聯賽補方向冇命中</div>
+<div><b>羅馬SPQR vs 卡圖</b>：現行方向未有；籃球副方向：未有方向，跨聯賽補方向冇命中</div>
+<div><b>斯奈德羅 vs 格維那不勒斯</b>：現行方向未有；籃球副方向：未有方向，跨聯賽補方向冇命中</div>
+</section>
+<!-- HKJ160-1900-END -->
+
   <div class="tabs grp" id="grpTabs" role="tablist" aria-label="分類">
     <a class="gtab" data-grp="fb" href="final_pick.html">⚽足球</a>
     <a class="gtab" data-grp="paper_fb" href="paper_fb.html">測試版足球</a>
@@ -6137,5 +6153,88 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+
+<!-- BB-SUBDIR-START -->
+
+<script>
+(function(){
+  var PAGE = document.body.getAttribute('data-page') || '';
+  var GRP = document.body.getAttribute('data-grp') || '';
+  if (GRP !== 'bb' && PAGE.indexOf('bb') < 0) return;
+  var DATA = null, busy = false;
+  function norm(s){ return String(s || '').replace(/\s+/g, ' ').trim(); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function shortText(r){
+    var tail = (r.settle && r.settle.result_zh) ? (' · ' + r.settle.result_zh) : '';
+    var sig = r.strength ? (' · ' + r.strength) : '';
+    if (r.status === '觸發') return '籃球讓分副方向：' + r.pick + sig + tail;
+    if (r.status === '未有方向') return '籃球讓分副方向：未有方向';
+    return '籃球讓分副方向：' + (r.pick || r.status || '—');
+  }
+  function findRow(txt){
+    if (!DATA) return null;
+    txt = norm(txt);
+    var t2 = txt.replace(/\s+/g, '');
+    for (var i = 0; i < DATA.rows.length; i++){
+      var r = DATA.rows[i];
+      if (r.home && r.away && t2.indexOf(norm(r.home).replace(/\s+/g,'') ) >= 0 && t2.indexOf(norm(r.away).replace(/\s+/g,'')) >= 0) return r;
+    }
+    return null;
+  }
+  function mk(r, quick){
+    var el = document.createElement('div');
+    el.className = 'bb-subdir' + (r.status === '觸發' ? ' on' : '');
+    el.setAttribute('data-bbsubdir', '1');
+    el.style.cssText = 'font-size:' + (quick ? '11px' : '12px') + ';line-height:1.3;margin:2px 0;' +
+      (r.status === '觸發' ? 'color:#7dffa3;font-weight:600;' : 'color:#d5deea;');
+    el.innerHTML = shortText(r);
+    return el;
+  }
+  function apply(){
+    if (!DATA || busy) return;
+    busy = true;
+    try {
+      document.querySelectorAll('.bb-card').forEach(function(card){
+        var old = card.querySelector('[data-bbsubdir]');
+        if (old) old.remove();
+        var r = findRow(card.textContent);
+        if (!r) return;
+        var anchor = card.querySelector('.bb-t') || card.querySelector('.bb-h');
+        var el = mk(r, false);
+        if (anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+      });
+      document.querySelectorAll('table.sj-t tbody tr, table.bb-qt tbody tr').forEach(function(tr){
+        if (tr.classList.contains('sj-sec')) return;
+        var old = tr.querySelector('[data-bbsubdir]');
+        if (old) old.remove();
+        var cells = tr.children;
+        if (!cells || cells.length < 3) return;
+        var r = findRow(cells[2].textContent || tr.textContent);
+        if (!r) return;
+        var el = mk(r, true);
+        el.style.whiteSpace = 'normal';
+        cells[2].appendChild(el);
+      });
+    } finally { busy = false; }
+  }
+  function load(){
+    fetch('bb_sub_direction.json?t=' + Date.now(), {cache: 'no-store'}).then(function(x){ return x.json(); }).then(function(j){ DATA = j; apply(); }).catch(function(){});
+  }
+  function start(){
+    load();
+    var mo = new MutationObserver(function(){
+      if (busy) return;
+      mo.disconnect();
+      try { apply(); }
+      finally { mo.observe(document.body, {childList: true, subtree: true}); }
+    });
+    mo.observe(document.body, {childList: true, subtree: true});
+    setInterval(load, 60000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+<!-- BB-SUBDIR-END -->
 </body>
 </html>

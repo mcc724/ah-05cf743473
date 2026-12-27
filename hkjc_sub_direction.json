@@ -5,8 +5,8 @@
  "rule": "鹿鳴做底（鳴人>58%跟鳴人，否則跟鹿丸）；v5 加分122／減分60 做支線；條件同向維持、反向翻邊、無方向跟底；強弱＝分數差距試算分檔",
  "hist": "全期試算有方向 26,565；勝率 55.06%；ROI +0.86%（研究水位）",
  "strength_def": "試算分檔：強 差距>0.20；中 0.05<差距≤0.20；弱 差距≤0.05。唔係用戶已批准門檻。",
- "board_updated_at_hkt": "2026-12-27 19:18:58 HKT",
- "computed_at_hkt": "2026-12-27 11:20:51 HKT",
+ "board_updated_at_hkt": "2026-12-27 19:21:58 HKT",
+ "computed_at_hkt": "2026-12-27 11:25:21 HKT",
  "rows": [
   {
    "match_key": "20261227_1900|春武里|素可泰",
@@ -55,7 +55,17 @@
    "strength_margin": 0.012,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 春武里 -0.75（條件無方向，跟原本鹿丸·弱）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_1900|拉查布里|拉西薩萊聯",
@@ -104,7 +114,17 @@
    "strength_margin": 0.0371,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 拉查布里 -2.75（條件翻原本鹿丸·弱）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "兩球半三球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_1930|四色菊聯|北大年",
@@ -153,7 +173,17 @@
    "strength_margin": 0.101,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 北大年 +1（條件維持原本鹿丸·中）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2000|赫斯|喜伯年",
@@ -195,14 +225,24 @@
    "status": "觸發",
    "pick": "下盤 喜伯年 +1",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.0,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 喜伯年 +1（條件無方向，跟原本鹿丸·弱）",
-   "why": "無命中規則→跟底"
+   "text": "馬會讓球副方向：下盤 喜伯年 +1（紙上規則·命中3）",
+   "why": "無命中規則→跟底",
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 3,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.3011
   },
   {
    "match_key": "20261227_2000|巴吞聯|南奔勇士",
@@ -251,7 +291,17 @@
    "strength_margin": -0.094,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 巴吞聯 -0.75（條件無方向，跟原本鹿丸·弱）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2030|安德列治|聖圖爾登",
@@ -291,16 +341,26 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 安德列治 -0.25",
+   "pick": "下盤 聖圖爾登 +0.25",
    "pick_side": "give",
-   "used": "條件維持原本鳴人",
-   "action": "條件維持",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.084,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 安德列治 -0.25（條件維持原本鳴人·中）",
-   "why": "加分規則支持"
+   "text": "馬會讓球副方向：下盤 聖圖爾登 +0.25（紙上規則·命中2）",
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "上盤"
+   },
+   "paper_hits": 2,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.0899
   },
   {
    "match_key": "20261227_2100|艾加拉法|多哈艾阿里",
@@ -349,7 +409,17 @@
    "strength_margin": 0.282,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 艾加拉法 +1.25（條件維持原本鹿丸·強）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2200|高雲地利|車路士",
@@ -398,7 +468,17 @@
    "strength_margin": 0.015,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 車路士 -0.75（條件無方向，跟原本鹿丸·弱）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2300|亨克|隆梅爾",
@@ -447,7 +527,17 @@
    "strength_margin": 0.071,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 隆梅爾 +1.25（條件翻原本鳴人·中）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2300|埃及石油|埃及國家銀行",
@@ -489,14 +579,24 @@
    "status": "觸發",
    "pick": "下盤 埃及石油 +0.25",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "強",
    "strength_margin": 0.302,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 埃及石油 +0.25（條件維持原本鹿丸·強）",
-   "why": "加分規則支持"
+   "text": "馬會讓球副方向：下盤 埃及石油 +0.25（紙上規則·命中1）",
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1516
   },
   {
    "match_key": "20261227_2330|辛達卡拉|艾馬多拉",
@@ -536,16 +636,26 @@
    "hit_sub_n": 4,
    "c01": false,
    "status": "觸發",
-   "pick": "下盤 艾馬多拉 +0.75",
+   "pick": "上盤 辛達卡拉 -0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
-   "pick_ud": "下盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "上盤",
    "strength": "中",
    "strength_margin": 0.164,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 艾馬多拉 +0.75（條件無方向，跟原本鳴人·中）",
-   "why": "建議邊淨分仍然係負，而且冇加分規則支持→跟底"
+   "text": "馬會讓球副方向：上盤 辛達卡拉 -0.75（紙上規則·命中1）",
+   "why": "建議邊淨分仍然係負，而且冇加分規則支持→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0801,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2330|卡塔爾SC|烏姆沙拉爾",
@@ -594,7 +704,17 @@
    "strength_margin": 0.0402,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 烏姆沙拉爾 -1.25（條件維持原本鹿丸·弱）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_2330|艾塞利亞|穆艾塔羅",
@@ -643,7 +763,17 @@
    "strength_margin": 0.238,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 穆艾塔羅 -1（條件翻原本鳴人·強）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_0000|艾納斯|艾華斯爾",
@@ -683,16 +813,26 @@
    "hit_sub_n": 0,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 艾華斯爾 -0.25",
+   "pick": "下盤 艾納斯 +0.25",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.0,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 艾華斯爾 -0.25（條件無方向，跟原本鳴人·弱）",
-   "why": "無命中規則→跟底"
+   "text": "馬會讓球副方向：下盤 艾納斯 +0.25（紙上規則·命中2）",
+   "why": "無命中規則→跟底",
+   "features_overlay": {
+    "盤路標籤": "一球球半降平半·讓受互換",
+    "升降步數": "降>0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 2,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.2818
   },
   {
    "match_key": "20261228_0030|曼聯|諾定咸森林",
@@ -741,7 +881,17 @@
    "strength_margin": 0.057,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 曼聯 -0.25（條件無方向，跟原本鳴人·中）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_0130|真特|安特衛普",
@@ -790,7 +940,17 @@
    "strength_margin": -0.17,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 真特 -0.75（條件無方向，跟原本鹿丸·弱）",
-   "why": "建議邊淨分仍然係負，而且冇加分規則支持→跟底"
+   "why": "建議邊淨分仍然係負，而且冇加分規則支持→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_0200|金字塔FC|扎馬雷克",
@@ -832,14 +992,24 @@
    "status": "觸發",
    "pick": "下盤 扎馬雷克 +0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.003,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 扎馬雷克 +0.75（條件無方向，跟原本鳴人·弱）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "text": "馬會讓球副方向：下盤 扎馬雷克 +0.75（紙上規則·命中3）",
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 3,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.3239
   },
   {
    "match_key": "20261228_0215|梅赫倫|華雷根",
@@ -888,7 +1058,17 @@
    "strength_margin": 0.248,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 梅赫倫 +0.25（條件無方向，跟原本鹿丸·強）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_0300|水晶宮|阿仙奴",
@@ -937,7 +1117,17 @@
    "strength_margin": 0.352,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 水晶宮 +1.25（條件維持原本鹿丸·強）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_1400|西悉尼流浪者女足|坎培拉聯女足",
@@ -979,14 +1169,24 @@
    "status": "觸發",
    "pick": "下盤 西悉尼流浪者女足 +0.75",
    "pick_side": "recv",
-   "used": "條件維持原本鳴人",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.088,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 西悉尼流浪者女足 +0.75（條件維持原本鳴人·中）",
-   "why": "條件定方向分支持"
+   "text": "馬會讓球副方向：下盤 西悉尼流浪者女足 +0.75（紙上規則·命中1）",
+   "why": "條件定方向分支持",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0806
   },
   {
    "match_key": "20261228_1600|FC悉尼|FC麥克阿瑟",
@@ -1035,7 +1235,17 @@
    "strength_margin": 0.088,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 FC麥克阿瑟 +0.75（條件維持原本鳴人·中）",
-   "why": "條件定方向分支持"
+   "why": "條件定方向分支持",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_2300|艾古納|加斯馬哈拉",
@@ -1062,7 +1272,17 @@
    "net_up": 0.0,
    "net_dn": 0.0,
    "text": "馬會讓球副方向：受／加斯馬哈拉 +0（跟底·鳴人·弱）",
-   "why": "平手盤跟鹿鳴底"
+   "why": "平手盤跟鹿鳴底",
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261228_2300|阿拉伯建築|阿布基爾化工",
@@ -1111,7 +1331,17 @@
    "strength_margin": 0.057,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 阿拉伯建築 -0.25（條件無方向，跟原本鳴人·中）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261229_0200|馬里迪莫|布拉加",
@@ -1160,7 +1390,17 @@
    "strength_margin": -0.17,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 布拉加 -0.75（條件無方向，跟原本鹿丸·弱）",
-   "why": "建議邊淨分仍然係負，而且冇加分規則支持→跟底"
+   "why": "建議邊淨分仍然係負，而且冇加分規則支持→跟底",
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261229_0200|奧林比亞艾卡納|佩特捷德",
@@ -1187,7 +1427,17 @@
    "net_up": 0.0,
    "net_dn": 0.0,
    "text": "馬會讓球副方向：受／佩特捷德 +0（跟底·鳴人·弱）",
-   "why": "平手盤跟鹿鳴底"
+   "why": "平手盤跟鹿鳴底",
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261229_0200|艾阿里|亞歷山大港聯",
@@ -1236,7 +1486,17 @@
    "strength_margin": 0.531,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 亞歷山大港聯 +1.25（條件維持原本鹿丸·強）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261229_0245|基維辛迪|阿洛卡",
@@ -1285,7 +1545,17 @@
    "strength_margin": 0.057,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：上盤 基維辛迪 -0.25（條件無方向，跟原本鳴人·中）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261229_0445|波圖|國民隊",
@@ -1334,7 +1604,17 @@
    "strength_margin": 0.282,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "text": "馬會讓球副方向：下盤 國民隊 +2.25（條件維持原本鹿丸·強）",
-   "why": "加分規則支持"
+   "why": "加分規則支持",
+   "features_overlay": {
+    "盤路標籤": "兩球兩球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261229_1645|墨爾本勝利|威靈頓鳳凰",
@@ -1374,16 +1654,26 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 墨爾本勝利 -0.25",
+   "pick": "下盤 威靈頓鳳凰 +0.25",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.094,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 墨爾本勝利 -0.25（條件無方向，跟原本鳴人·弱）",
-   "why": "只有減分或衝突，未形成條件方向→跟底"
+   "text": "馬會讓球副方向：下盤 威靈頓鳳凰 +0.25（紙上規則·命中1）",
+   "why": "只有減分或衝突，未形成條件方向→跟底",
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1135
   },
   {
    "match_key": "20261227_1700|阿德萊德聯|中岸水手",
@@ -1439,7 +1729,17 @@
     "result_zh": "全贏",
     "profit": 0.8899999999999999,
     "score": "3-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261227_1500|墨爾本城|奧克蘭FC",
@@ -1495,7 +1795,17 @@
     "result_zh": "全贏",
     "profit": 0.95,
     "score": "3-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_1405|鹿島鹿角|FC橫濱",
@@ -1537,13 +1847,13 @@
    "status": "觸發",
    "pick": "上盤 鹿島鹿角 -0.75",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "上盤",
    "strength": "弱",
    "strength_margin": -0.085,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 鹿島鹿角 -0.75（條件無方向，跟原本鹿丸·弱） · 半贏",
+   "text": "馬會讓球副方向：上盤 鹿島鹿角 -0.75（紙上規則·命中3）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -1551,7 +1861,17 @@
     "result_zh": "半贏",
     "profit": 0.43999999999999995,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "上盤"
+   },
+   "paper_hits": 3,
+   "mid_return": true,
+   "paper_net_up": 0.2624,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_1350|阿德萊德聯女足|中岸水手女足",
@@ -1607,7 +1927,17 @@
     "result_zh": "全贏",
     "profit": 0.8500000000000001,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_1215|墨爾本城女足|FC悉尼女足",
@@ -1663,7 +1993,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "5-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_1210|柏雷素爾|大阪飛腳",
@@ -1719,7 +2059,17 @@
     "result_zh": "全贏",
     "profit": 0.8899999999999999,
     "score": "1-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_0400|紐卡素|曼城",
@@ -1759,15 +2109,15 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "下盤 紐卡素 +0.75",
+   "pick": "上盤 曼城 -0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
-   "pick_ud": "下盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "上盤",
    "strength": "弱",
    "strength_margin": 0.003,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 紐卡素 +0.75（條件無方向，跟原本鳴人·弱） · 半輸",
+   "text": "馬會讓球副方向：上盤 曼城 -0.75（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -1775,7 +2125,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_0345|拉路維爾|華斯蘭比華倫",
@@ -1817,13 +2177,13 @@
    "status": "觸發",
    "pick": "下盤 拉路維爾 +0.25",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "強",
    "strength_margin": 0.387,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 拉路維爾 +0.25（條件維持原本鹿丸·強） · 全輸",
+   "text": "馬會讓球副方向：下盤 拉路維爾 +0.25（紙上規則·命中2）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -1831,7 +2191,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 2,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.2997
   },
   {
    "match_key": "20261227_0345|標準列治|聖基萊斯聯",
@@ -1887,7 +2257,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_0145|基爾馬諾克|格拉斯哥流浪",
@@ -1943,7 +2323,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_0130|侯城|利物浦",
@@ -1983,15 +2373,15 @@
    "hit_sub_n": 4,
    "c01": false,
    "status": "觸發",
-   "pick": "下盤 侯城 +1",
+   "pick": "上盤 利物浦 -1",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
-   "pick_ud": "下盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "上盤",
    "strength": "強",
    "strength_margin": 0.285,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 侯城 +1（條件維持原本鹿丸·強） · 全贏",
+   "text": "馬會讓球副方向：上盤 利物浦 -1（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -1999,7 +2389,17 @@
     "result_zh": "全贏",
     "profit": 0.78,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261227_0115|奧特海維利|韋斯達路",
@@ -2055,7 +2455,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|些路迪|馬瑟韋爾",
@@ -2111,7 +2521,17 @@
     "result_zh": "全贏",
     "profit": 0.76,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球兩球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|卡迪夫城|米禾爾",
@@ -2167,7 +2587,17 @@
     "result_zh": "全贏",
     "profit": 0.72,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|史篤城|域斯咸",
@@ -2223,7 +2653,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|富咸|白禮頓",
@@ -2279,7 +2719,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|布力般流浪|伯明翰",
@@ -2335,7 +2785,17 @@
     "result_zh": "全贏",
     "profit": 0.79,
     "score": "0-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|愛華頓|新特蘭",
@@ -2391,7 +2851,17 @@
     "result_zh": "全贏",
     "profit": 0.8,
     "score": "0-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|林肯城|西布朗",
@@ -2447,7 +2917,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|查爾頓|修咸頓",
@@ -2489,13 +2969,13 @@
    "status": "觸發",
    "pick": "下盤 查爾頓 +0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.003,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 查爾頓 +0.75（條件無方向，跟原本鳴人·弱） · 全贏",
+   "text": "馬會讓球副方向：下盤 查爾頓 +0.75（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -2503,7 +2983,17 @@
     "result_zh": "全贏",
     "profit": 0.71,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1347
   },
   {
    "match_key": "20261226_2300|熱刺|般尼茅夫",
@@ -2559,7 +3049,17 @@
     "result_zh": "全贏",
     "profit": 0.8,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|狼隊|史雲斯",
@@ -2615,7 +3115,17 @@
     "result_zh": "全贏",
     "profit": 0.8300000000000001,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|葉士域治|賓福特",
@@ -2671,7 +3181,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2300|韋斯咸|諾域治",
@@ -2713,13 +3233,13 @@
    "status": "觸發",
    "pick": "下盤 諾域治 +0.75",
    "pick_side": "recv",
-   "used": "條件翻原本鹿丸",
-   "action": "條件翻邊",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.066,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 諾域治 +0.75（條件翻原本鹿丸·中） · 全贏",
+   "text": "馬會讓球副方向：下盤 諾域治 +0.75（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -2727,7 +3247,17 @@
     "result_zh": "全贏",
     "profit": 0.8300000000000001,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0806
   },
   {
    "match_key": "20261226_2100|艾科爾|艾雷恩",
@@ -2783,7 +3313,17 @@
     "result_zh": "半贏",
     "profit": 0.345,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2030|保頓|般尼",
@@ -2839,7 +3379,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2030|布魯日|查內爾",
@@ -2895,7 +3445,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半升球半兩球",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2030|清萊聯|羅勇",
@@ -2951,7 +3511,17 @@
     "result_zh": "半贏",
     "profit": 0.495,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2030|錫菲聯|米杜士堡",
@@ -3007,7 +3577,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2030|阿士東維拉|列斯聯",
@@ -3063,7 +3643,17 @@
     "result_zh": "全贏",
     "profit": 0.8300000000000001,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_2000|泰港|烏泰他尼",
@@ -3119,7 +3709,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半升球半兩球",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_1930|巴蜀|大城聯",
@@ -3161,13 +3761,13 @@
    "status": "觸發",
    "pick": "上盤 巴蜀 -0.75",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "上盤",
    "strength": "弱",
    "strength_margin": -0.094,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 巴蜀 -0.75（條件無方向，跟原本鹿丸·弱） · 全贏",
+   "text": "馬會讓球副方向：上盤 巴蜀 -0.75（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -3175,7 +3775,17 @@
     "result_zh": "全贏",
     "profit": 0.77,
     "score": "3-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_1900|武里南聯|曼谷聯",
@@ -3231,7 +3841,17 @@
     "result_zh": "全贏",
     "profit": 0.8200000000000001,
     "score": "3-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261226_1640|西悉尼流浪者|紐卡素噴射機",
@@ -3287,7 +3907,17 @@
     "result_zh": "全贏",
     "profit": 0.8,
     "score": "4-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261225_2340|沙比阿爾阿里|阿爾華達",
@@ -3343,7 +3973,17 @@
     "result_zh": "全贏",
     "profit": 0.8,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261225_2050|艾查捷拉|艾迪哈夫拉",
@@ -3399,7 +4039,17 @@
     "result_zh": "半贏",
     "profit": 0.41000000000000003,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球升兩球兩球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261225_0200|佩特捷德|現代體育",
@@ -3455,7 +4105,17 @@
     "result_zh": "全贏",
     "profit": 0.77,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261225_0200|切拉米卡克里奧帕特拉|艾阿里",
@@ -3497,13 +4157,13 @@
    "status": "觸發",
    "pick": "下盤 切拉米卡克里奧帕特拉 +0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.003,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 切拉米卡克里奧帕特拉 +0.75（條件無方向，跟原本鳴人·弱） · 全贏",
+   "text": "馬會讓球副方向：下盤 切拉米卡克里奧帕特拉 +0.75（紙上規則·命中2）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -3511,7 +4171,17 @@
     "result_zh": "全贏",
     "profit": 0.8400000000000001,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 2,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.1411
   },
   {
    "match_key": "20261224_2335|FC沙迦|艾阿恩",
@@ -3567,7 +4237,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261224_2300|亞歷山大港聯|ZED FC",
@@ -3609,13 +4289,13 @@
    "status": "觸發",
    "pick": "下盤 亞歷山大港聯 +0.25",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.094,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 亞歷山大港聯 +0.25（條件無方向，跟原本鹿丸·中） · 全贏",
+   "text": "馬會讓球副方向：下盤 亞歷山大港聯 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -3623,7 +4303,17 @@
     "result_zh": "全贏",
     "profit": 0.75,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1516
   },
   {
    "match_key": "20261224_2050|阿爾納沙|科爾法簡",
@@ -3679,7 +4369,17 @@
     "result_zh": "全贏",
     "profit": 0.8400000000000001,
     "score": "3-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261224_2000|南奔勇士|拉查布里",
@@ -3735,7 +4435,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "2-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261224_1900|北大年|春武里",
@@ -3791,7 +4501,17 @@
     "result_zh": "全贏",
     "profit": 0.8700000000000001,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261224_0200|扎馬雷克|塔拉雅",
@@ -3833,13 +4553,13 @@
    "status": "觸發",
    "pick": "下盤 塔拉雅 +0.75",
    "pick_side": "recv",
-   "used": "條件翻原本鹿丸",
-   "action": "條件翻邊",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.113,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 塔拉雅 +0.75（條件翻原本鹿丸·中） · 半輸",
+   "text": "馬會讓球副方向：下盤 塔拉雅 +0.75（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -3847,7 +4567,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0899
   },
   {
    "match_key": "20261224_0200|索莫哈|金字塔FC",
@@ -3887,15 +4617,15 @@
    "hit_sub_n": 0,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 金字塔FC -1",
+   "pick": "下盤 索莫哈 +1",
    "pick_side": "give",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.033,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 金字塔FC -1（條件維持原本鹿丸·弱） · 全輸",
+   "text": "馬會讓球副方向：下盤 索莫哈 +1（紙上規則·命中6）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -3903,7 +4633,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "上盤"
+   },
+   "paper_hits": 6,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.6654
   },
   {
    "match_key": "20261224_0000|吉達艾阿里|艾納斯",
@@ -3959,7 +4699,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一降平半",
+    "升降步數": "降0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261223_2335|阿吉曼會|艾華斯爾",
@@ -4015,7 +4765,17 @@
     "result_zh": "全贏",
     "profit": 0.9299999999999999,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_2300|馬斯里|艾古納",
@@ -4057,13 +4817,13 @@
    "status": "觸發",
    "pick": "下盤 艾古納 +1",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.099,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 艾古納 +1（條件維持原本鹿丸·中） · 全輸",
+   "text": "馬會讓球副方向：下盤 艾古納 +1（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -4071,7 +4831,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "5-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1518
   },
   {
    "match_key": "20261223_2050|卡爾巴FC|賓尼耶斯",
@@ -4105,7 +4875,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261223_2050|哈塔會|杜拜聯FC",
@@ -4161,7 +4941,17 @@
     "result_zh": "全贏",
     "profit": 0.9199999999999999,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": -0.2431,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_2000|烏泰他尼|武里南聯",
@@ -4217,7 +5007,17 @@
     "result_zh": "全贏",
     "profit": 0.75,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_1930|素可泰|巴吞聯",
@@ -4273,7 +5073,17 @@
     "result_zh": "全贏",
     "profit": 0.75,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_1900|拉西薩萊聯|巴蜀",
@@ -4315,13 +5125,13 @@
    "status": "觸發",
    "pick": "下盤 拉西薩萊聯 +1",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.0021,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 拉西薩萊聯 +1（條件維持原本鹿丸·弱） · 全贏",
+   "text": "馬會讓球副方向：下盤 拉西薩萊聯 +1（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -4329,7 +5139,17 @@
     "result_zh": "全贏",
     "profit": 0.79,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半降一球",
+    "升降步數": "降0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1518
   },
   {
    "match_key": "20261223_1800|FC橫濱|橫濱水手",
@@ -4385,7 +5205,17 @@
     "result_zh": "全贏",
     "profit": 0.8200000000000001,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_1800|清水心跳|鹿島鹿角",
@@ -4441,7 +5271,17 @@
     "result_zh": "全贏",
     "profit": 0.8799999999999999,
     "score": "0-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_1730|廣島三箭|大阪飛腳",
@@ -4497,7 +5337,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一升一球",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_1730|町田澤維亞|柏雷素爾",
@@ -4514,16 +5364,16 @@
    "base_src": "鳴人",
    "base_ud": "下盤",
    "status": "觸發",
-   "pick": "受／柏雷素爾 +0",
+   "pick": "上盤 柏雷素爾 -0",
    "pick_side": "away",
-   "used": "跟底",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "strength": "弱",
    "strength_margin": 0.0,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
    "net_up": 0.0,
    "net_dn": 0.0,
-   "text": "馬會讓球副方向：受／柏雷素爾 +0（跟底·鳴人·弱） · 全贏",
+   "text": "馬會讓球副方向：上盤 柏雷素爾 -0（紙上規則·命中1）",
    "why": "平手盤跟鹿鳴底",
    "finished": true,
    "settle": {
@@ -4531,7 +5381,18 @@
     "result_zh": "全贏",
     "profit": 0.8200000000000001,
     "score": "1-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.0,
+   "pick_ud": "上盤"
   },
   {
    "match_key": "20261223_1000|CF阿美利加女足|蒙特雷女足",
@@ -4587,7 +5448,17 @@
     "result_zh": "全贏",
     "profit": 0.8200000000000001,
     "score": "3-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_0445|士砵亭|艾斯杜尼",
@@ -4627,15 +5498,15 @@
    "hit_sub_n": 0,
    "c01": false,
    "status": "觸發",
-   "pick": "下盤 艾斯杜尼 +2.25",
+   "pick": "上盤 士砵亭 -2.25",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
-   "pick_ud": "下盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "上盤",
    "strength": "強",
    "strength_margin": 0.297,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 艾斯杜尼 +2.25（條件維持原本鹿丸·強） · 半贏",
+   "text": "馬會讓球副方向：上盤 士砵亭 -2.25（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -4643,7 +5514,17 @@
     "result_zh": "半贏",
     "profit": 0.37,
     "score": "3-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球兩球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_0400|國際米蘭|拉素",
@@ -4699,7 +5580,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_0300|班列特|李斯特城",
@@ -4741,13 +5632,13 @@
    "status": "觸發",
    "pick": "上盤 李斯特城 -0.75",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "上盤",
    "strength": "弱",
    "strength_margin": -0.006,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 李斯特城 -0.75（條件無方向，跟原本鹿丸·弱） · 全贏",
+   "text": "馬會讓球副方向：上盤 李斯特城 -0.75（紙上規則·命中2）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -4755,7 +5646,17 @@
     "result_zh": "全贏",
     "profit": 0.78,
     "score": "1-5"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "上盤"
+   },
+   "paper_hits": 2,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261223_0300|諾士郡|黑池",
@@ -4811,7 +5712,17 @@
     "result_zh": "半贏",
     "profit": 0.45499999999999996,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一降平半",
+    "升降步數": "降0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_0245|布拉加|維塞烏",
@@ -4867,7 +5778,17 @@
     "result_zh": "半贏",
     "profit": 0.43000000000000005,
     "score": "3-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_0200|加斯馬哈拉|阿拉伯建築",
@@ -4923,7 +5844,17 @@
     "result_zh": "半贏",
     "profit": 0.41000000000000003,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261223_0200|埃及國家銀行|奧林比亞艾卡納",
@@ -4979,7 +5910,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_2300|艾斯尤特石油|埃及石油",
@@ -5035,7 +5976,17 @@
     "result_zh": "半贏",
     "profit": 0.39,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_2300|艾柏卡爾瑟梅德|華迪戴加",
@@ -5077,13 +6028,13 @@
    "status": "觸發",
    "pick": "下盤 艾柏卡爾瑟梅德 +0.25",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.04,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 艾柏卡爾瑟梅德 +0.25（條件無方向，跟原本鹿丸·弱） · 半贏",
+   "text": "馬會讓球副方向：下盤 艾柏卡爾瑟梅德 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -5091,7 +6042,17 @@
     "result_zh": "半贏",
     "profit": 0.45499999999999996,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1135
   },
   {
    "match_key": "20261222_2000|曼谷聯|清萊聯",
@@ -5131,15 +6092,15 @@
    "hit_sub_n": 4,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 曼谷聯 -1",
+   "pick": "下盤 清萊聯 +1",
    "pick_side": "give",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.0873,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 曼谷聯 -1（條件維持原本鹿丸·中） · 全輸",
+   "text": "馬會讓球副方向：下盤 清萊聯 +1（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -5147,7 +6108,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半降一球",
+    "升降步數": "降0.25",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1518
   },
   {
    "match_key": "20261222_1900|羅勇|四色菊聯",
@@ -5203,7 +6174,17 @@
     "result_zh": "全贏",
     "profit": 0.8,
     "score": "4-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_0445|法馬利卡奧|波圖",
@@ -5259,7 +6240,17 @@
     "result_zh": "半贏",
     "profit": 0.54,
     "score": "3-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_0400|畢爾包|貝迪斯",
@@ -5301,13 +6292,13 @@
    "status": "觸發",
    "pick": "下盤 貝迪斯 +0.75",
    "pick_side": "recv",
-   "used": "條件維持原本鳴人",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.007,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 貝迪斯 +0.75（條件維持原本鳴人·弱） · 半輸",
+   "text": "馬會讓球副方向：下盤 貝迪斯 +0.75（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -5315,7 +6306,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1169
   },
   {
    "match_key": "20261222_0400|車路士|阿士東維拉",
@@ -5371,7 +6372,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_0330|幸運切爾達|CD艾丹斯",
@@ -5413,13 +6424,13 @@
    "status": "觸發",
    "pick": "下盤 幸運切爾達 +0.25",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.133,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 幸運切爾達 +0.25（條件無方向，跟原本鹿丸·中） · 全輸",
+   "text": "馬會讓球副方向：下盤 幸運切爾達 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -5427,7 +6438,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1411
   },
   {
    "match_key": "20261222_0245|里奧艾維|賓菲加",
@@ -5483,7 +6504,17 @@
     "result_zh": "半贏",
     "profit": 0.42000000000000004,
     "score": "2-5"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球半三球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_0100|伊蒂哈德|艾沙比",
@@ -5539,7 +6570,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "4-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_0100|咸卡|干斯雲加",
@@ -5595,7 +6636,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一升一球",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261222_0100|禾夫斯堡女足|柏林聯女足",
@@ -5651,7 +6702,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "4-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球升兩球兩球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_2330|盧沙爾SC|艾加拉法",
@@ -5707,7 +6768,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "6-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球升兩球兩球半",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261221_2330|艾梅西美|多哈艾阿拉比",
@@ -5763,7 +6834,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "2-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升一球球半",
+    "升降步數": "升>0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_2245|艾利雅德|希拉爾",
@@ -5805,13 +6886,13 @@
    "status": "觸發",
    "pick": "下盤 艾利雅德 +2.75",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.06,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 艾利雅德 +2.75（條件維持原本鹿丸·中） · 全輸",
+   "text": "馬會讓球副方向：下盤 艾利雅德 +2.75（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -5819,7 +6900,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球半三球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.12
   },
   {
    "match_key": "20261221_2100|烏姆沙拉爾|艾沙瑪",
@@ -5875,7 +6966,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升半一",
+    "升降步數": "升>0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_1600|FC麥克阿瑟|中岸水手",
@@ -5915,15 +7016,15 @@
    "hit_sub_n": 4,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 FC麥克阿瑟 -0.75",
+   "pick": "下盤 中岸水手 +0.75",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.097,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 FC麥克阿瑟 -0.75（條件無方向，跟原本鹿丸·弱） · 全輸",
+   "text": "馬會讓球副方向：下盤 中岸水手 +0.75（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -5931,7 +7032,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1411
   },
   {
    "match_key": "20261221_0430|辛達卡拉|甘馬雷斯",
@@ -5965,7 +7076,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0400|拉科魯尼亞|皇家馬德里",
@@ -6005,15 +7126,15 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 皇家馬德里 -2.25",
+   "pick": "下盤 拉科魯尼亞 +2.25",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.0074,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 皇家馬德里 -2.25（條件無方向，跟原本鹿丸·弱） · 全贏",
+   "text": "馬會讓球副方向：下盤 拉科魯尼亞 +2.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -6021,7 +7142,17 @@
     "result_zh": "全贏",
     "profit": 1.04,
     "score": "0-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球升兩球兩球半",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1157
   },
   {
    "match_key": "20261221_0345|阿特蘭大|拿玻里",
@@ -6055,7 +7186,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0300|燕豪芬|施禾利",
@@ -6111,7 +7252,17 @@
     "result_zh": "全贏",
     "profit": 0.9299999999999999,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球半三球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0230|史浩克04|慕遜加柏",
@@ -6167,7 +7318,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0200|艾馬多拉|馬里迪莫",
@@ -6207,15 +7368,15 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 艾馬多拉 -0.25",
+   "pick": "下盤 馬里迪莫 +0.25",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.094,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 艾馬多拉 -0.25（條件無方向，跟原本鳴人·弱） · 半輸",
+   "text": "馬會讓球副方向：下盤 馬里迪莫 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -6223,7 +7384,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1135
   },
   {
    "match_key": "20261221_0130|基達菲|利雲特",
@@ -6279,7 +7450,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0130|艾拉維斯|艾爾切",
@@ -6335,7 +7516,17 @@
     "result_zh": "全贏",
     "profit": 0.94,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0100|熱拿亞|烏甸尼斯",
@@ -6391,7 +7582,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0030|柏林聯|賀芬咸",
@@ -6447,7 +7648,17 @@
     "result_zh": "全贏",
     "profit": 0.81,
     "score": "1-5"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261221_0030|阿仙奴|曼聯",
@@ -6503,7 +7714,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "3-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2345|伊高斯|阿積士",
@@ -6543,15 +7764,15 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 阿積士 -1",
+   "pick": "下盤 伊高斯 +1",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.036,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 阿積士 -1（條件無方向，跟原本鹿丸·弱） · 全輸",
+   "text": "馬會讓球副方向：下盤 伊高斯 +1（紙上規則·命中2）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -6559,7 +7780,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "上盤"
+   },
+   "paper_hits": 2,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.1518
   },
   {
    "match_key": "20261220_2330|國民隊|摩里倫斯",
@@ -6601,13 +7832,13 @@
    "status": "觸發",
    "pick": "下盤 摩里倫斯 +0.25",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.162,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 摩里倫斯 +0.25（條件無方向，跟原本鹿丸·中） · 半贏",
+   "text": "馬會讓球副方向：下盤 摩里倫斯 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -6615,7 +7846,17 @@
     "result_zh": "半贏",
     "profit": 0.395,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1516
   },
   {
    "match_key": "20261220_2315|切爾達|馬德里體育會",
@@ -6657,13 +7898,13 @@
    "status": "觸發",
    "pick": "下盤 切爾達 +0.75",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.007,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 切爾達 +0.75（條件維持原本鹿丸·弱） · 全輸",
+   "text": "馬會讓球副方向：下盤 切爾達 +0.75（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -6671,7 +7912,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1169
   },
   {
    "match_key": "20261220_2300|聖圖爾登|哥治",
@@ -6713,13 +7964,13 @@
    "status": "觸發",
    "pick": "下盤 哥治 +1.25",
    "pick_side": "recv",
-   "used": "條件翻原本鳴人",
-   "action": "條件翻邊",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "強",
    "strength_margin": 0.519,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 哥治 +1.25（條件翻原本鳴人·強） · 全輸",
+   "text": "馬會讓球副方向：下盤 哥治 +1.25（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -6727,7 +7978,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "5-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1475
   },
   {
    "match_key": "20261220_2230|弗賴堡|史特加",
@@ -6769,13 +8030,13 @@
    "status": "觸發",
    "pick": "下盤 史特加 +0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.079,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 史特加 +0.75（條件無方向，跟原本鳴人·中） · 半輸",
+   "text": "馬會讓球副方向：下盤 史特加 +0.75（紙上規則·命中3）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -6783,7 +8044,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": true,
+    "底方向": "下盤"
+   },
+   "paper_hits": 3,
+   "mid_return": true,
+   "paper_net_up": 0.0289,
+   "paper_net_dn": 0.1838
   },
   {
    "match_key": "20261220_2230|格拉斯哥流浪|赫斯",
@@ -6825,13 +8096,13 @@
    "status": "觸發",
    "pick": "下盤 赫斯 +1",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.049,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 赫斯 +1（條件無方向，跟原本鹿丸·弱） · 全輸",
+   "text": "馬會讓球副方向：下盤 赫斯 +1（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -6839,7 +8110,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "4-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1518
   },
   {
    "match_key": "20261220_2200|威尼斯|蒙沙",
@@ -6895,7 +8176,17 @@
     "result_zh": "全贏",
     "profit": 0.76,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2200|拖連奴|卡利亞里",
@@ -6951,7 +8242,17 @@
     "result_zh": "全贏",
     "profit": 0.69,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一降平半",
+    "升降步數": "降0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2200|新特蘭|水晶宮",
@@ -6985,7 +8286,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2200|白禮頓|葉士域治",
@@ -7041,7 +8352,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "4-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261220_2200|諾定咸森林|愛華頓",
@@ -7097,7 +8418,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2145|里昂|南錫",
@@ -7153,7 +8484,17 @@
     "result_zh": "全贏",
     "profit": 0.8700000000000001,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2130|甘堡爾|格羅寧根",
@@ -7187,7 +8528,17 @@
     "result_zh": "全贏",
     "profit": 0.8200000000000001,
     "score": "1-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2130|飛燕諾|川迪",
@@ -7243,7 +8594,17 @@
     "result_zh": "全贏",
     "profit": 1.0499999999999998,
     "score": "1-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2100|華杜茲|盧加諾",
@@ -7285,13 +8646,13 @@
    "status": "觸發",
    "pick": "下盤 華杜茲 +0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": 0.0,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 華杜茲 +0.75（條件無方向，跟原本鳴人·弱） · 全贏",
+   "text": "馬會讓球副方向：下盤 華杜茲 +0.75（紙上規則·命中2）",
    "why": "無命中規則→跟底",
    "finished": true,
    "settle": {
@@ -7299,7 +8660,17 @@
     "result_zh": "全贏",
     "profit": 0.7,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 2,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.2809
   },
   {
    "match_key": "20261220_2100|華歷簡奴|馬拉加",
@@ -7355,7 +8726,17 @@
     "result_zh": "半贏",
     "profit": 0.4,
     "score": "3-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2030|海登咸|布倫瑞克",
@@ -7411,7 +8792,17 @@
     "result_zh": "半贏",
     "profit": 0.45499999999999996,
     "score": "3-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2030|漢諾威|凱沙羅頓",
@@ -7451,15 +8842,15 @@
    "hit_sub_n": 2,
    "c01": false,
    "status": "觸發",
-   "pick": "上盤 漢諾威 -0.25",
+   "pick": "下盤 凱沙羅頓 +0.25",
    "pick_side": "give",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
-   "pick_ud": "上盤",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
+   "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.094,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：上盤 漢諾威 -0.25（條件無方向，跟原本鳴人·弱） · 全贏",
+   "text": "馬會讓球副方向：下盤 凱沙羅頓 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -7467,7 +8858,17 @@
     "result_zh": "全贏",
     "profit": 0.8700000000000001,
     "score": "3-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1135
   },
   {
    "match_key": "20261220_2030|達斯泰特|格雷特霍夫",
@@ -7523,7 +8924,17 @@
     "result_zh": "全贏",
     "profit": 0.8,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_2000|曼城女足|愛華頓女足",
@@ -7565,13 +8976,13 @@
    "status": "觸發",
    "pick": "下盤 愛華頓女足 +2.25",
    "pick_side": "recv",
-   "used": "條件維持原本鹿丸",
-   "action": "條件維持",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "強",
    "strength_margin": 0.217,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 愛華頓女足 +2.25（條件維持原本鹿丸·強） · 全輸",
+   "text": "馬會讓球副方向：下盤 愛華頓女足 +2.25（紙上規則·命中1）",
    "why": "加分規則支持",
    "finished": true,
    "settle": {
@@ -7579,7 +8990,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "5-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球升兩球兩球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1809
   },
   {
    "match_key": "20261220_2000|鴨巴甸|些路迪",
@@ -7635,7 +9056,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": -0.2431,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1930|拉查布里|北大年",
@@ -7691,7 +9122,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1930|費倫天拿|博洛尼亞",
@@ -7747,7 +9188,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1915|奈梅亨|海牙",
@@ -7803,7 +9254,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "3-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球球半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1900|春武里|大城聯",
@@ -7859,7 +9320,17 @@
     "result_zh": "全贏",
     "profit": 0.7,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1900|武里南聯|南奔勇士",
@@ -7915,7 +9386,17 @@
     "result_zh": "全贏",
     "profit": 0.8600000000000001,
     "score": "5-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1600|阿德萊德聯|紐卡素噴射機",
@@ -7971,7 +9452,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": -0.2247,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1400|FC悉尼女足|中岸水手女足",
@@ -8027,7 +9518,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": -0.2431,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1400|新潟天鵝女足|相模原野島斯特拉女足",
@@ -8061,7 +9562,17 @@
     "result_zh": "全贏",
     "profit": 0.9099999999999999,
     "score": "1-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1030|仙台邁那比女足|RB大宮松鼠女足",
@@ -8095,7 +9606,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "3-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_1000|威靈頓鳳凰女足|布里斯班獅吼女足",
@@ -8137,13 +9658,13 @@
    "status": "觸發",
    "pick": "下盤 布里斯班獅吼女足 +1.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "弱",
    "strength_margin": -0.009,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 布里斯班獅吼女足 +1.75（條件無方向，跟原本鳴人·弱） · 全輸",
+   "text": "馬會讓球副方向：下盤 布里斯班獅吼女足 +1.75（紙上規則·命中2）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -8151,7 +9672,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "4-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "球半兩球不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 2,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.2433
   },
   {
    "match_key": "20261220_0630|貝格拉諾|河床",
@@ -8207,7 +9738,17 @@
     "result_zh": "全贏",
     "profit": 0.8200000000000001,
     "score": "0-4"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0430|阿洛卡|AC卡薩比亞",
@@ -8263,7 +9804,17 @@
     "result_zh": "半贏",
     "profit": 0.495,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一降平半",
+    "升降步數": "降0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0400|巴塞隆拿|皇家蘇斯達",
@@ -8319,7 +9870,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "3-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "兩球兩球半升兩球半三球",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0400|烏德勒支|海倫芬",
@@ -8375,7 +9936,17 @@
     "result_zh": "半贏",
     "profit": 0.41500000000000004,
     "score": "0-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0345|羅馬|祖雲達斯",
@@ -8431,7 +10002,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "0-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一降平半",
+    "升降步數": "降0.50",
+    "中途變盤再返回": false,
+    "底方向": "上盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": -0.2187
   },
   {
    "match_key": "20261220_0330|波琴|馬格德堡",
@@ -8487,7 +10068,17 @@
     "result_zh": "全贏",
     "profit": 0.81,
     "score": "2-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0300|阿梅爾城|維迪斯",
@@ -8543,7 +10134,17 @@
     "result_zh": "全贏",
     "profit": 0.81,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "一球升一球球半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0200|艾華卡|基維辛迪",
@@ -8585,13 +10186,13 @@
    "status": "觸發",
    "pick": "下盤 基維辛迪 +0.25",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鹿丸",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "強",
    "strength_margin": 0.248,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 基維辛迪 +0.25（條件無方向，跟原本鹿丸·強） · 全贏",
+   "text": "馬會讓球副方向：下盤 基維辛迪 +0.25（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -8599,7 +10200,17 @@
     "result_zh": "全贏",
     "profit": 0.76,
     "score": "0-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平手升平半",
+    "升降步數": "升0.25",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.1809
   },
   {
    "match_key": "20261220_0130|RB萊比錫|多蒙特",
@@ -8655,7 +10266,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "2-0"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半升半一",
+    "升降步數": "升0.50",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0130|利物浦|熱刺",
@@ -8697,13 +10318,13 @@
    "status": "觸發",
    "pick": "下盤 熱刺 +0.75",
    "pick_side": "recv",
-   "used": "條件無方向，跟原本鳴人",
-   "action": "跟底",
+   "used": "紙上規則",
+   "action": "紙上規則形成方向",
    "pick_ud": "下盤",
    "strength": "中",
    "strength_margin": 0.085,
    "strength_note": "分數差距試算分檔（非已批准門檻）",
-   "text": "馬會讓球副方向：下盤 熱刺 +0.75（條件無方向，跟原本鳴人·中） · 半輸",
+   "text": "馬會讓球副方向：下盤 熱刺 +0.75（紙上規則·命中1）",
    "why": "只有減分或衝突，未形成條件方向→跟底",
    "finished": true,
    "settle": {
@@ -8711,7 +10332,17 @@
     "result_zh": "半輸",
     "profit": -0.5,
     "score": "2-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "半一不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 1,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0806
   },
   {
    "match_key": "20261220_0130|奧沙辛拿|維拉利爾",
@@ -8767,7 +10398,17 @@
     "result_zh": "全輸",
     "profit": -1.0,
     "score": "1-3"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0100|AC米蘭|科木",
@@ -8801,7 +10442,17 @@
     "result_zh": "走水",
     "profit": 0.0,
     "score": "1-1"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": null,
+    "升降步數": null,
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   },
   {
    "match_key": "20261220_0100|洛桑|聖加倫",
@@ -8857,7 +10508,17 @@
     "result_zh": "半贏",
     "profit": 0.45999999999999996,
     "score": "2-2"
-   }
+   },
+   "features_overlay": {
+    "盤路標籤": "平半不變",
+    "升降步數": "不變",
+    "中途變盤再返回": false,
+    "底方向": "下盤"
+   },
+   "paper_hits": 0,
+   "mid_return": false,
+   "paper_net_up": 0.0,
+   "paper_net_dn": 0.0
   }
  ]
 }
