@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 21:48:56 HKT",
- "board_updated_at_hkt": "2026-12-27 20:48:36 HKT",
+ "computed_at_hkt": "2026-12-27 21:58:26 HKT",
+ "board_updated_at_hkt": "2026-12-27 21:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -323,16 +323,16 @@
      "sub": "細",
      "action": "條件維持",
      "cond_dir": "細",
-     "gap": -3.6154,
+     "gap": -3.4347,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "馬會大小球副方向（測試版）：細 3.5 · 條件維持 · 強弱試算強",
      "settle": null,
-     "ou_strength": "大小中",
-     "ou_strength_why": "0.05≤|U_over|=0.061<0.08 → 中（有正式九尾；顯示向）",
-     "u_over": -0.0607,
-     "snapshot": "_12h_艾納斯_艾華斯爾_bijuu.json"
+     "ou_strength": "大小強",
+     "ou_strength_why": "|U_over|=0.168 → 強（顯示向；唔改方向）",
+     "u_over": -0.1678,
+     "snapshot": "_t2h_0000_艾納斯_2155_bijuu.json"
     },
     {
      "match_key": "20261228_0030|曼聯|諾定咸森林",
@@ -3408,15 +3408,15 @@
      "base_line": 3.25,
      "base_text": "大 3.25",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.6797,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件維持 · 強弱試算中",
+     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中3",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 3
     },
     {
      "match_key": "2026-12-28 00:00 HKT|慕哈瑞克|艾希迪",
@@ -3467,16 +3467,16 @@
      "base_side": "細",
      "base_line": 2.0,
      "base_text": "細 2",
-     "sub": "細",
-     "action": "正式規則形成方向",
+     "sub": "大",
+     "action": "條件翻邊",
      "cond_dir": "大",
      "gap": 0.6183,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算中",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 00:15 HKT|切塞纳|比萨",
