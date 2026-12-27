@@ -354,13 +354,13 @@
    "base_ud": "下盤",
    "pick_ud": "下盤",
    "pick": "下盤 梅赫倫 +0.25",
-   "source": "鹿鳴底",
+   "source": "融合規則",
    "mid_return": false,
-   "paper_hits": 0,
-   "net_up": 0.0,
-   "net_dn": 0.0,
+   "paper_hits": 2,
+   "net_up": -0.2247,
+   "net_dn": 0.1114,
    "independent": true,
-   "text": "最終讓球版：下盤 梅赫倫 +0.25（鹿鳴底）",
+   "text": "最終讓球版：下盤 梅赫倫 +0.25（融合規則）",
    "status": "觸發"
   },
   {
