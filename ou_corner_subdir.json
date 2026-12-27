@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 18:14:23 HKT",
+ "computed_at_hkt": "2026-12-27 18:19:17 HKT",
  "board_updated_at_hkt": "2026-12-27 17:31:30 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -33,7 +33,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.003<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": 0.003,
-     "snapshot": "_t2h_1900_春武里_1656_bijuu.json"
+     "snapshot": "_t45_1900_春武里_1815_bijuu.json"
     },
     {
      "match_key": "20261227_1900|拉查布里|拉西薩萊聯",
