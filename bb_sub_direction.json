@@ -5,26 +5,9 @@
  "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-28T01:37:23+08:00",
- "computed_at_hkt": "2026-12-27 17:39:28 HKT",
+ "board_updated_at": "2026-12-28T01:46:09+08:00",
+ "computed_at_hkt": "2026-12-27 17:46:30 HKT",
  "rows": [
-  {
-   "id": "733801",
-   "kickoff_hkt": "2026-12-27 23:30",
-   "league": "BBL",
-   "home": "耶拿",
-   "away": "EWE奧爾登堡",
-   "model": "現行籃球讓分支線",
-   "line": -4.0,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底"
-  },
   {
    "id": "740313",
    "kickoff_hkt": "2026-12-27 23:30",
@@ -220,16 +203,15 @@
    "home": "奧林比查",
    "away": "斯洛基",
    "model": "現行籃球讓分支線",
-   "line": 5.5,
+   "line": 6.0,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "pick_ud": "上盤"
+   "action": "無底"
   },
   {
    "id": "739852",
@@ -299,22 +281,22 @@
     "升降盤": "UP2+",
     "初水讓": "0.95",
     "初水受": "0.90",
-    "尾水讓": "1.00",
-    "尾水受": "0.80",
-    "水位變動": "up_l",
+    "尾水讓": "0.95",
+    "尾水受": "0.85",
+    "水位變動": "up_s",
     "聯賽": "NBA"
    },
-   "net_up": 0.0765,
+   "net_up": 0.0,
    "net_dn": 0.0,
-   "hit_add_n": 1,
+   "hit_add_n": 0,
    "status": "觸發",
    "pick": "上盤 休斯頓火箭 -17.5",
    "pick_ud": "上盤",
-   "action": "加分維持現行上盤",
-   "strength": "中",
-   "strength_margin": 0.0765,
-   "text": "籃球讓分副方向：上盤 休斯頓火箭 -17.5（加分維持現行上盤·中）",
-   "why": "加分維持現行上盤"
+   "action": "未命中加分，跟現行方向",
+   "strength": "弱",
+   "strength_margin": 0.0,
+   "text": "籃球讓分副方向：上盤 休斯頓火箭 -17.5（未命中加分，跟現行方向·弱）",
+   "why": "未命中加分，跟現行方向"
   },
   {
    "id": "728469",
@@ -947,6 +929,23 @@
    "action": "無底"
   },
   {
+   "id": "733804",
+   "kickoff_hkt": "2026-12-30 01:30",
+   "league": "BBL",
+   "home": "特裏爾角鬥士",
+   "away": "中央德國",
+   "model": "現行籃球讓分支線",
+   "line": null,
+   "book": null,
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底"
+  },
+  {
    "id": "739563",
    "kickoff_hkt": "2026-12-27 23:30",
    "league": "LNB",
@@ -991,6 +990,24 @@
    "away": "烏尼卡哈",
    "model": "現行籃球讓分支線",
    "line": -7.0,
+   "book": "crown",
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
+  },
+  {
+   "id": "733801",
+   "kickoff_hkt": "2026-12-27 23:30",
+   "league": "BBL",
+   "home": "耶拿",
+   "away": "EWE奧爾登堡",
+   "model": "現行籃球讓分支線",
+   "line": -4.0,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
@@ -5999,24 +6016,6 @@
    "why": "現行規則未出方向",
    "action": "無底",
    "finished": true
-  },
-  {
-   "id": "729659",
-   "kickoff_hkt": "2026-12-20 19:30",
-   "league": "ACB",
-   "home": "沙薩基",
-   "away": "安道爾河畔",
-   "model": "現行籃球讓分支線",
-   "line": 15.0,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
   }
  ],
  "crossleague_overlay": {
@@ -6027,7 +6026,7 @@
   "rule_batch": "籃球無底跨聯賽補方向"
  },
  "formal_overlay": {
-  "old_crossleague_filled_no_base": 19,
+  "old_crossleague_filled_no_base": 18,
   "old_crossleague_rules": 27
  }
 }

@@ -480,10 +480,10 @@
    "home": "卡萨布兰卡维达德",
    "away": "哈斯沙尼亚",
    "kickoff_hkt": "2026-12-28 02:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 哈斯沙尼亚 +0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -503,9 +503,9 @@
    "away": "特拉维夫马卡比",
    "kickoff_hkt": "2026-12-28 02:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 特拉维夫马卡比 -0.25（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 特拉维夫工人(中) +0.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -524,9 +524,9 @@
    "home": "金字塔FC",
    "away": "扎馬雷克",
    "kickoff_hkt": "2026-12-28 02:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 扎馬雷克 +1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -546,9 +546,9 @@
    "home": "桑普多利亚",
    "away": "维罗纳",
    "kickoff_hkt": "2026-12-28 02:30 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 桑普多利亚 +0（跟原本全莊家方向）",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 维罗纳 -0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 129,
- "diff_base": 26
+ "same_base": 132,
+ "diff_base": 25
 }
