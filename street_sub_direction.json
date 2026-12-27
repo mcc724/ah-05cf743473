@@ -581,8 +581,8 @@
    "kickoff_hkt": "2026-12-28 04:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 朴迪莫伦斯 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 朴迪莫伦斯 +0.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -603,8 +603,8 @@
    "kickoff_hkt": "2026-12-28 16:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 FC悉尼 -0.5（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：上盤 FC悉尼 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
