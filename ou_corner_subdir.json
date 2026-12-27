@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 02:02:45 HKT",
- "board_updated_at_hkt": "2026-12-28 01:48:00 HKT",
+ "computed_at_hkt": "2026-12-28 02:20:01 HKT",
+ "board_updated_at_hkt": "2026-12-28 02:03:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -438,16 +438,16 @@
      "sub": "細",
      "action": "條件翻邊",
      "cond_dir": "細",
-     "gap": -3.157,
-     "sub_strength": "強",
+     "gap": -1.6811,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "馬會大小球副方向（測試版）：細 3.25 · 條件翻邊 · 強弱試算強",
+     "text": "馬會大小球副方向（測試版）：細 3.25 · 條件翻邊 · 強弱試算中",
      "settle": null,
-     "ou_strength": "大小弱",
-     "ou_strength_why": "|U_over|=0.049<0.05 → 弱（顯示向；唔隱藏）",
-     "u_over": -0.0487,
-     "snapshot": "_t2h_0300_水晶宮_0055_bijuu.json"
+     "ou_strength": "大小中",
+     "ou_strength_why": "0.05≤|U_over|=0.075<0.08 → 中（有正式九尾；顯示向）",
+     "u_over": -0.0753,
+     "snapshot": "_t45_0300_水晶宮_0215_bijuu.json"
     },
     {
      "match_key": "20261228_1400|西悉尼流浪者女足|坎培拉聯女足",
@@ -470,7 +470,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.095 → 強（顯示向；唔改方向）",
      "u_over": -0.095,
-     "snapshot": "_48h_西悉尼流浪者女足_坎培拉聯女足_bijuu.json"
+     "snapshot": "_12h_西悉尼流浪者女足_坎培拉聯女足_bijuu.json"
     },
     {
      "match_key": "20261228_1600|FC悉尼|FC麥克阿瑟",
@@ -3647,14 +3647,14 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "細",
+     "sub": "大",
      "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
      "settle": null,
      "formal_hits": 1
     },
