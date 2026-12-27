@@ -183,9 +183,9 @@
    "home": "ES扎兹斯",
    "away": "沙希尔",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 ES扎兹斯 +0（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -194,7 +194,7 @@
    "home": "斯法克斯",
    "away": "迈特莱维",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
-   "base_ud": null,
+   "base_ud": "上盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 斯法克斯 -1.25（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -205,9 +205,9 @@
    "home": "蒙纳斯堤",
    "away": "奥林比亚贝尔",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 蒙纳斯堤 -1（副方向正式規則·命中1）",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 奥林比亚贝尔 +1（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -217,9 +217,9 @@
    "away": "马六甲FC",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 吉兰丹红战士 +1.25（跟原本全莊家方向）",
-   "paper_hits": 2,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 马六甲FC -1.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -262,8 +262,8 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 波尔图B队 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 波尔图B队 +0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -284,8 +284,8 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 南蒂罗尔 +0（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：下盤 南蒂罗尔 +0（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -295,7 +295,7 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 恩波利 +0.5（跟原本全莊家方向）",
+   "text": "全莊家副方向：下盤 恩波利 +0.75（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -316,9 +316,9 @@
    "away": "帕多瓦",
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 曼托瓦 -1.25（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 帕多瓦 +1.25（跟原本全莊家方向）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -458,9 +458,9 @@
    "home": "曼聯",
    "away": "諾定咸森林",
    "kickoff_hkt": "2026-12-28 00:30 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 曼聯 -0.25（跟原本全莊家方向）",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 諾定咸森林 +0.25（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -623,9 +623,9 @@
    "home": "婆罗洲FC",
    "away": "马都拉联",
    "kickoff_hkt": "2026-12-28 20:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 婆罗洲FC -0.75（跟原本全莊家方向）",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 马都拉联 +0.75（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
