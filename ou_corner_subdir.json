@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 18:24:10 HKT",
- "board_updated_at_hkt": "2026-12-27 18:00:11 HKT",
+ "computed_at_hkt": "2026-12-27 18:27:51 HKT",
+ "board_updated_at_hkt": "2026-12-27 18:25:34 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -139,16 +139,16 @@
      "sub": "細",
      "action": "條件維持",
      "cond_dir": "細",
-     "gap": -3.588,
+     "gap": -4.1001,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "馬會大小球副方向（測試版）：細 3.25 · 條件維持 · 強弱試算強",
      "settle": null,
      "ou_strength": "大小強",
-     "ou_strength_why": "|U_over|=0.165 → 強（顯示向；唔改方向）",
-     "u_over": -0.1652,
-     "snapshot": "_12h_安德列治_聖圖爾登_bijuu.json"
+     "ou_strength_why": "|U_over|=0.153 → 強（顯示向；唔改方向）",
+     "u_over": -0.153,
+     "snapshot": "_t2h_2030_安德列治_1825_bijuu.json"
     },
     {
      "match_key": "20261227_2100|艾加拉法|多哈艾阿里",
@@ -2839,14 +2839,14 @@
      "base_side": "細",
      "base_line": 3.0,
      "base_text": "細 3",
-     "sub": "細",
-     "action": "條件維持",
-     "cond_dir": "細",
-     "gap": -0.1642,
+     "sub": "大",
+     "action": "條件翻邊",
+     "cond_dir": "大",
+     "gap": -0.3647,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算弱",
+     "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算弱",
      "settle": null
     },
     {
@@ -2937,11 +2937,11 @@
      "sub": "細",
      "action": "條件維持",
      "cond_dir": "細",
-     "gap": -0.3816,
-     "sub_strength": "中",
+     "gap": -1.1625,
+     "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算中",
+     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算強",
      "settle": null
     },
     {
@@ -2994,7 +2994,7 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": -0.1779,
+     "gap": -0.0057,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
