@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 19:12:49 HKT",
+ "computed_at_hkt": "2026-12-27 19:15:52 HKT",
  "board_updated_at_hkt": "2026-12-27 18:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -3222,7 +3222,7 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": 0.4651,
+     "gap": 0.4267,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
