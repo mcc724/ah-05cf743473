@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 21:29:45 HKT",
+ "computed_at_hkt": "2026-12-27 21:40:56 HKT",
  "board_updated_at_hkt": "2026-12-27 20:48:36 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -3268,15 +3268,15 @@
      "base_line": 2.25,
      "base_text": "細 2.25",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.6608,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算中",
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 22:00 HKT|高雲地利|車路士",
@@ -3287,16 +3287,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "大",
-     "action": "條件翻邊",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 2.087,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算強",
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 23:00 HKT|亨克|隆梅爾",

@@ -154,13 +154,13 @@
    "base_ud": "上盤",
    "pick_ud": "上盤",
    "pick": "上盤 車路士 -0.75",
-   "source": "鹿鳴底",
-   "mid_return": false,
-   "paper_hits": 0,
-   "net_up": 0.0,
+   "source": "融合規則",
+   "mid_return": true,
+   "paper_hits": 1,
+   "net_up": 0.0289,
    "net_dn": 0.0,
    "independent": true,
-   "text": "最終讓球版：上盤 車路士 -0.75（鹿鳴底）",
+   "text": "最終讓球版：上盤 車路士 -0.75（融合規則）",
    "status": "觸發"
   },
   {
