@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 16:46:33 HKT",
- "board_updated_at_hkt": "2026-12-27 16:11:19 HKT",
+ "computed_at_hkt": "2026-12-27 16:48:52 HKT",
+ "board_updated_at_hkt": "2026-12-27 16:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -33,7 +33,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.099 → 強（顯示向；唔改方向）",
      "u_over": -0.099,
-     "snapshot": "_t2h_1700_阿德萊德聯_1455_bijuu.json"
+     "snapshot": "_t15_1700_阿德萊德聯_1645_bijuu.json"
     },
     {
      "match_key": "20261227_1900|春武里|素可泰",
