@@ -645,10 +645,10 @@
    "home": "卡素爾",
    "away": "哈特爾浦",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 哈特爾浦 +1.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "base_ud": null,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 卡素爾 -1.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 132,
+ "same_base": 131,
  "diff_base": 24
 }
