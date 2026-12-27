@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-27T20:17:11+08:00",
- "computed_at_hkt": "2026-12-27 12:18:14 HKT",
+ "board_updated_at": "2026-12-27T20:29:44+08:00",
+ "computed_at_hkt": "2026-12-27 12:31:14 HKT",
  "rows": [
   {
    "id": "740308",
@@ -821,11 +821,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底"
+   "action": "無底跨聯賽正式規則補方向",
+   "pick_ud": "上盤"
   },
   {
    "id": "728471",
@@ -1424,12 +1425,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "下盤"
   },
   {
    "id": "732013",
@@ -1667,12 +1669,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "729058",
@@ -2320,12 +2323,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "743798",
@@ -2412,12 +2416,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "下盤"
   },
   {
    "id": "732005",
@@ -3192,12 +3197,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "下盤"
   },
   {
    "id": "730686",
@@ -3210,12 +3216,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "下盤"
   },
   {
    "id": "730685",
@@ -3228,12 +3235,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "730684",
@@ -3564,12 +3572,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "728461",
@@ -3623,12 +3632,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "下盤"
   },
   {
    "id": "728459",
@@ -3920,12 +3930,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "743787",
@@ -4290,12 +4301,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "730680",
@@ -4708,12 +4720,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "743779",
@@ -4857,12 +4870,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "729039",
@@ -5241,12 +5255,13 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
+   "action": "無底跨聯賽正式規則補方向",
+   "finished": true,
+   "pick_ud": "上盤"
   },
   {
    "id": "734485",
@@ -6543,5 +6558,9 @@
   "still_none": 164,
   "rules": 24,
   "rule_batch": "籃球無底跨聯賽補方向"
+ },
+ "formal_overlay": {
+  "old_crossleague_filled_no_base": 15,
+  "old_crossleague_rules": 27
  }
 }

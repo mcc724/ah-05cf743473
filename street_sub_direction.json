@@ -163,8 +163,8 @@
    "kickoff_hkt": "2026-12-27 20:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 聖圖爾登 +0.5（跟原本全莊家方向）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 聖圖爾登 +0.5（副方向正式規則·命中4）",
+   "paper_hits": 4,
    "section": "street"
   },
   {
@@ -195,8 +195,8 @@
    "away": "迈特莱维",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 迈特莱维 +1.25（副方向正式規則·命中1）",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 斯法克斯 -1.25（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -238,9 +238,9 @@
    "home": "迪高特城",
    "away": "泰晤士联盟",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 迪高特城 -0.25（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 125,
+ "same_base": 124,
  "diff_base": 32
 }

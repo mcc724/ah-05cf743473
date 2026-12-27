@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 20:18:13 HKT",
- "board_updated_at_hkt": "2026-12-27 19:48:18 HKT",
+ "computed_at_hkt": "2026-12-27 20:31:13 HKT",
+ "board_updated_at_hkt": "2026-12-27 20:18:19 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -2687,15 +2687,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.4737,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "2026-12-27 17:00 HKT|阿德萊德聯|中岸水手",
@@ -2714,7 +2715,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:00 HKT|拉查布里|拉西薩萊聯",
@@ -2733,7 +2735,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 4.25 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:00 HKT|春武里|素可泰",
@@ -2752,7 +2755,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:00 HKT|查维斯|杜连斯",
@@ -2771,7 +2775,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.25 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:00 HKT|毗沙卡FC|内政部",
@@ -2790,7 +2795,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:00 HKT|西哈努克活力|拿加科普",
@@ -2809,7 +2815,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:00 HKT|金边皇冠|吴哥老虎",
@@ -2828,7 +2835,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 19:30 HKT|四色菊聯|北大年",
@@ -2839,15 +2847,16 @@
      "base_side": "細",
      "base_line": 3.0,
      "base_text": "細 3",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.1919,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 19:30 HKT|摩德纳|巴勒莫",
@@ -2866,7 +2875,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 20:00 HKT|万隆|永亚卡达",
@@ -2878,14 +2888,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -2.3008,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 3 · 正式規則·命中4",
+     "settle": null,
+     "formal_hits": 4
     },
     {
      "match_key": "2026-12-27 20:00 HKT|巴吞聯|南奔勇士",
@@ -2897,14 +2908,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.4328,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 20:00 HKT|赫斯|喜伯年",
@@ -2923,7 +2935,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 20:15 HKT|古晋足协|马来星城",
@@ -2942,7 +2955,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 20:30 HKT|安德列治|聖圖爾登",
@@ -2961,7 +2975,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 20:45 HKT|富查伊拉|奥鲁巴",
@@ -2972,15 +2987,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 21:00 HKT|ES扎兹斯|沙希尔",
@@ -2991,15 +3007,16 @@
      "base_side": "細",
      "base_line": 2.0,
      "base_text": "細 2",
-     "sub": "大",
-     "action": "條件翻邊",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.1465,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 21:00 HKT|斯法克斯|迈特莱维",
@@ -3010,15 +3027,16 @@
      "base_side": "細",
      "base_line": 2.0,
      "base_text": "細 2",
-     "sub": "大",
-     "action": "條件翻邊",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 1.2671,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 21:00 HKT|蒙纳斯堤|奥林比亚贝尔",
@@ -3037,7 +3055,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.25 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 21:00 HKT|吉兰丹红战士|马六甲FC",
@@ -3049,14 +3068,15 @@
      "base_line": 3.5,
      "base_text": "大 3.5",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 1.0413,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.5 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.5 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 21:00 HKT|艾加拉法|多哈艾阿里",
@@ -3075,7 +3095,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 21:00 HKT|迪高特城|泰晤士联盟",
@@ -3094,7 +3115,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3.25 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 21:00 HKT|非洲人|CS哈曼利弗",
@@ -3113,7 +3135,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 22:00 HKT|AVS俱乐部|波尔图B队",
@@ -3125,14 +3148,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.5876,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 22:00 HKT|克雷莫纳|阿斯科利",
@@ -3151,7 +3175,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 22:00 HKT|南蒂罗尔|凯勒雷斯",
@@ -3163,14 +3188,15 @@
      "base_line": 2.25,
      "base_text": "細 2.25",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.2445,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 22:00 HKT|卡坦萨罗|恩波利",
@@ -3189,7 +3215,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 22:00 HKT|恩特拉|贝内文托",
@@ -3201,14 +3228,15 @@
      "base_line": 2.25,
      "base_text": "大 2.25",
      "sub": "細",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.6606,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件翻邊 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 22:00 HKT|曼托瓦|帕多瓦",
@@ -3220,14 +3248,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.4267,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 22:00 HKT|阿雷佐|维琴察",
@@ -3239,14 +3268,15 @@
      "base_line": 2.25,
      "base_text": "細 2.25",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.9354,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 22:00 HKT|高雲地利|車路士",
@@ -3258,14 +3288,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 1.8426,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 23:00 HKT|亨克|隆梅爾",
@@ -3276,15 +3307,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 23:00 HKT|埃及石油|埃及國家銀行",
@@ -3296,14 +3328,15 @@
      "base_line": 2.0,
      "base_text": "細 2",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.6879,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-27 23:30 HKT|卡塔爾SC|烏姆沙拉爾",
@@ -3322,7 +3355,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 23:30 HKT|艾塞利亞|穆艾塔羅",
@@ -3341,7 +3375,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-27 23:30 HKT|辛達卡拉|艾馬多拉",
@@ -3352,15 +3387,16 @@
      "base_side": "細",
      "base_line": 2.25,
      "base_text": "細 2.25",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.5346,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.25 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 00:00 HKT|哈尔迪亚|席特拉",
@@ -3371,15 +3407,16 @@
      "base_side": "大",
      "base_line": 3.25,
      "base_text": "大 3.25",
-     "sub": "細",
-     "action": "條件翻邊",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": 0.559,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3.25 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 00:00 HKT|慕哈瑞克|艾希迪",
@@ -3398,7 +3435,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 00:00 HKT|艾納斯|艾華斯爾",
@@ -3410,14 +3448,15 @@
      "base_line": 3.5,
      "base_text": "大 3.5",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.6548,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.5 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.5 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-28 00:00 HKT|阿迈勒提兹尼特|拉加竞技",
@@ -3428,15 +3467,16 @@
      "base_side": "細",
      "base_line": 2.0,
      "base_text": "細 2",
-     "sub": "大",
-     "action": "條件翻邊",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.7106,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 00:15 HKT|切塞纳|比萨",
@@ -3455,7 +3495,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 00:30 HKT|曼聯|諾定咸森林",
@@ -3474,7 +3515,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 01:30 HKT|真特|安特衛普",
@@ -3493,7 +3535,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 02:00 HKT|卡萨布兰卡维达德|哈斯沙尼亚",
@@ -3504,15 +3547,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "2026-12-28 02:00 HKT|外傣特马拉|利替翰丹吉尔",
@@ -3523,15 +3567,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 02:00 HKT|特拉维夫工人(中)|特拉维夫马卡比",
@@ -3550,7 +3595,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 02:00 HKT|费尔格拉斯|科英布拉大学",
@@ -3561,15 +3607,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 02:00 HKT|金字塔FC|扎馬雷克",
@@ -3588,7 +3635,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 02:15 HKT|梅赫倫|華雷根",
@@ -3599,15 +3647,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 02:30 HKT|桑普多利亚|维罗纳",
@@ -3618,15 +3667,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 03:00 HKT|水晶宮|阿仙奴",
@@ -3645,7 +3695,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 04:00 HKT|DHJ哈斯沙尼亚|贝尔卡勒",
@@ -3656,15 +3707,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 04:30 HKT|法伦斯|朴迪莫伦斯",
@@ -3675,15 +3727,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 14:00 HKT|西悉尼流浪者女足|坎培拉聯女足",
@@ -3702,7 +3755,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 16:00 HKT|FC悉尼|FC麥克阿瑟",
@@ -3721,7 +3775,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 16:30 HKT|马兰|培斯塔坦格朗",
@@ -3740,7 +3795,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 20:00 HKT|婆罗洲FC|马都拉联",
@@ -3759,7 +3815,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|侯恩喬奇|波利咸",
@@ -3778,7 +3835,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|卡素爾|哈特爾浦",
@@ -3797,7 +3855,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|夏利法斯|斯肯索普",
@@ -3816,7 +3875,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|沃京|艾迪索特",
@@ -3835,7 +3895,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|禾京|伊奧華",
@@ -3854,7 +3915,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|艾古納|加斯馬哈拉",
@@ -3873,7 +3935,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|艾川查姆|巴路",
@@ -3892,7 +3955,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|菲爾德|基斯赫德",
@@ -3911,7 +3975,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|薩頓聯|修安聯",
@@ -3930,7 +3995,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|譚禾夫|京達米士特",
@@ -3949,7 +4015,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|阿拉伯建築|阿布基爾化工",
@@ -3968,7 +4035,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 02:00 HKT|奧林比亞艾卡納|佩特捷德",
@@ -3987,7 +4055,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 02:00 HKT|艾阿里|亞歷山大港聯",
@@ -3998,15 +4067,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-29 02:00 HKT|馬里迪莫|布拉加",
@@ -4025,7 +4095,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 02:45 HKT|基維辛迪|阿洛卡",
@@ -4044,7 +4115,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 04:45 HKT|波圖|國民隊",
@@ -4063,7 +4135,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 16:45 HKT|墨爾本勝利|威靈頓鳳凰",
@@ -4082,7 +4155,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_1500|墨爾本城|奧克蘭FC",
@@ -4093,15 +4167,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.2506,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算弱 · 半輸",
-     "settle": "半輸"
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
+     "settle": "半輸",
+     "formal_hits": 2
     },
     {
      "match_key": "20261227_1405|鹿岛鹿角(中)|横滨FC",
@@ -4120,7 +4195,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_1350|阿德莱德联女足|中岸水手女足",
@@ -4131,15 +4207,16 @@
      "base_side": "細",
      "base_line": 2.5,
      "base_text": "細 2.5",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.5235,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強 · 全輸",
-     "settle": "全輸"
+     "text": "全莊家大小球副方向（測試版）：大 2.5 · 正式規則·命中1",
+     "settle": "全輸",
+     "formal_hits": 1
     },
     {
      "match_key": "20261227_1300|国士馆大学女足|长崎日本大学女足",
@@ -4158,7 +4235,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_1215|墨尔本城女足|悉尼女足",
@@ -4170,14 +4248,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 2.324,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算強 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
+     "settle": "全贏",
+     "formal_hits": 2
     },
     {
      "match_key": "20261227_1210|柏太阳神(中)|大阪钢巴",
@@ -4196,7 +4275,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_0400|梅克内斯|马格里布菲斯",
@@ -4207,15 +4287,16 @@
      "base_side": "細",
      "base_line": 1.75,
      "base_text": "細 1.75",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.0793,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 1.75 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 1.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261227_0400|纽卡斯尔联|曼彻斯特城",
@@ -4234,7 +4315,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中 · 半贏",
-     "settle": "半贏"
+     "settle": "半贏",
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_0345|拉路维尔|华斯兰德",
@@ -4253,7 +4335,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_0345|标准列日|圣吉罗斯",
@@ -4264,15 +4347,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "20261227_0200|比达耶路撒冷|阿舒多",
@@ -4291,7 +4375,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_0200|玛利比|拉巴特皇家武装",
@@ -4310,7 +4395,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_0145|基马诺克|格拉斯哥流浪者",
@@ -4329,7 +4415,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件翻邊 · 強弱試算中 · 全贏",
-     "settle": "全贏"
+     "settle": "全贏",
+     "formal_hits": 0
     },
     {
      "match_key": "20261227_0130|赫尔城|利物浦",
@@ -4340,15 +4427,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261227_0115|旧海弗莱鲁汶|韦斯特洛",
@@ -4359,15 +4447,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261227_0015|阿维利诺|史泰比亚",
@@ -4378,15 +4467,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.626,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "20261227_0000|UTS拉巴特|泽马拉",
@@ -4405,7 +4495,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2345|沙尔俱乐部|拿达",
@@ -4424,7 +4515,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2330|海法马卡比|拉那那夏普尔",
@@ -4443,7 +4535,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|凯尔特人|马瑟韦尔",
@@ -4454,15 +4547,16 @@
      "base_side": "大",
      "base_line": 3.75,
      "base_text": "大 3.75",
-     "sub": "大",
-     "action": "條件維持",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.0279,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.75 · 條件維持 · 強弱試算弱 · 全輸",
-     "settle": "全輸"
+     "text": "全莊家大小球副方向（測試版）：細 3.75 · 正式規則·命中1",
+     "settle": "全輸",
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|伯顿|谢周三",
@@ -4474,14 +4568,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.7623,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|克劳利|吉林汉姆",
@@ -4500,7 +4595,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|切尔滕汉姆|维尔港",
@@ -4519,7 +4615,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|切斯特菲尔德|北安普敦",
@@ -4538,7 +4635,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|卡迪夫城|米尔沃尔",
@@ -4550,14 +4648,15 @@
      "base_line": 3.5,
      "base_text": "大 3.5",
      "sub": "細",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.2556,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3.5 · 條件翻邊 · 強弱試算弱 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：細 3.5 · 正式規則·命中1",
+     "settle": "全贏",
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|卢顿|布罗姆利",
@@ -4569,14 +4668,15 @@
      "base_line": 3.25,
      "base_text": "細 3.25",
      "sub": "細",
-     "action": "跟底",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": 0.3318,
      "sub_strength": "弱",
      "sub_strength_note": "無條件方向，試算標弱",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3.25 · 跟底 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 3.25 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|斯托克城|雷克瑟姆",
@@ -4588,14 +4688,15 @@
      "base_line": 2.0,
      "base_text": "細 2",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.4165,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算中 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：大 2 · 正式規則·命中2",
+     "settle": "全贏",
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|哈德斯菲尔德|布莱克浦",
@@ -4607,14 +4708,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.4027,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|唐卡斯特|维冈竞技",
@@ -4633,7 +4735,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算強",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|圣约翰斯通|阿伯丁",
@@ -4645,14 +4748,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.4303,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|奥德汉姆|约克城",
@@ -4663,15 +4767,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|女王公园巡游者|布里斯托城",
@@ -4690,7 +4795,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|富勒姆|布莱顿",
@@ -4702,14 +4808,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.7769,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中 · 全輸",
-     "settle": "全輸"
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中2",
+     "settle": "全輸",
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|巴尼特|科切斯特联",
@@ -4720,15 +4827,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|布莱克本|伯明翰",
@@ -4747,7 +4855,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強 · 全贏",
-     "settle": "全贏"
+     "settle": "全贏",
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|布拉德福德|斯托克港",
@@ -4759,14 +4868,15 @@
      "base_line": 2.5,
      "base_text": "細 2.5",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.206,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.5 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|布里斯托流浪|沃尔索尔",
@@ -4777,15 +4887,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|彼得堡联|韦康比流浪者",
@@ -4797,14 +4908,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.9306,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 3 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|埃弗顿|桑德兰",
@@ -4815,15 +4927,16 @@
      "base_side": "大",
      "base_line": 2.25,
      "base_text": "大 2.25",
-     "sub": "大",
-     "action": "條件維持",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.378,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.25 · 條件維持 · 強弱試算中 · 半輸",
-     "settle": "半輸"
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中3",
+     "settle": "半輸",
+     "formal_hits": 3
     },
     {
      "match_key": "20261226_2300|斯蒂文尼奇|雷丁",
@@ -4835,14 +4948,15 @@
      "base_line": 2.5,
      "base_text": "細 2.5",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.6535,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.5 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|普雷斯顿|德比郡",
@@ -4854,14 +4968,15 @@
      "base_line": 2.25,
      "base_text": "細 2.25",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.5076,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.25 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.25 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|曼斯菲尔德|巴恩斯利",
@@ -4880,7 +4995,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件維持 · 強弱試算強",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|朴茨茅斯|沃特福德",
@@ -4899,7 +5015,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|林肯城|西布罗姆维奇",
@@ -4911,14 +5028,15 @@
      "base_line": 2.25,
      "base_text": "細 2.25",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.2173,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算強 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中2",
+     "settle": "全贏",
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|查尔顿|南安普敦",
@@ -4937,7 +5055,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|托特纳姆热刺|伯恩茅斯",
@@ -4956,7 +5075,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|牛津联队|普利茅斯",
@@ -4975,7 +5095,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|狼队|斯旺西",
@@ -4994,7 +5115,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|福尔柯克|邓迪联",
@@ -5006,14 +5128,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.1101,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "20261226_2300|科特赖克|色格拉布鲁日",
@@ -5025,14 +5148,15 @@
      "base_line": 2.5,
      "base_text": "細 2.5",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 2.4282,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.5 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|米尔顿凯恩斯|莱顿东方",
@@ -5043,15 +5167,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2300|索尔福德市|格林斯比",
@@ -5070,7 +5195,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|罗瑟汉姆|罗奇代尔",
@@ -5089,7 +5215,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|莱斯特城|AFC温布尔登",
@@ -5101,14 +5228,15 @@
      "base_line": 3.25,
      "base_text": "大 3.25",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.1395,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中4",
+     "settle": null,
+     "formal_hits": 4
     },
     {
      "match_key": "20261226_2300|伊普斯维奇|布伦特福德",
@@ -5127,7 +5255,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|诺茨郡|剑桥联",
@@ -5139,14 +5268,15 @@
      "base_line": 2.25,
      "base_text": "細 2.25",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.5421,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.25 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.25 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|邓迪FC|圣米伦",
@@ -5165,7 +5295,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2300|西汉姆联|诺维奇",
@@ -5176,15 +5307,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "大",
-     "action": "條件翻邊",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.8355,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中 · 全輸",
-     "settle": "全輸"
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中2",
+     "settle": "全輸",
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2300|弗利特伍德|克鲁",
@@ -5203,7 +5335,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2230|兰迪德诺|科尔温湾",
@@ -5222,7 +5355,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.25 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2230|卡姆比利安|卡迪夫都市大学",
@@ -5233,15 +5367,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "細",
-     "action": "條件維持",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.28,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2230|卡那封|空中巴士",
@@ -5260,7 +5395,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3.25 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2230|康纳斯码头|新圣徒",
@@ -5279,7 +5415,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2230|西哈弗福德|阿曼福德",
@@ -5298,7 +5435,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2230|霍利韦尔|弗林特镇",
@@ -5317,7 +5455,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2200|希美咸史特城|车斯曼",
@@ -5329,14 +5468,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.5662,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2200|北费利比联|格里姆斯",
@@ -5348,14 +5488,15 @@
      "base_line": 3.25,
      "base_text": "大 3.25",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.6017,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "20261226_2100|古尔达尼|突尼斯希望",
@@ -5367,14 +5508,15 @@
      "base_line": 1.75,
      "base_text": "細 1.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.3064,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 1.75 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 1.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2100|巴克利城|牛津城",
@@ -5385,15 +5527,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2100|布奈萨克宁哈普尔|贝尔谢巴工人",
@@ -5412,7 +5555,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2100|弗拉克特|巴拉福特PA",
@@ -5431,7 +5575,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算強",
-     "settle": null
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2100|梅德斯托联|比利列卡尔镇",
@@ -5450,7 +5595,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2100|福克斯顿|多佛",
@@ -5461,15 +5607,16 @@
      "base_side": "大",
      "base_line": 3.25,
      "base_text": "大 3.25",
-     "sub": "細",
-     "action": "條件翻邊",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": 0.2302,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3.25 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中2",
+     "settle": null,
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2100|艾贝斯费特联|达根汉姆",
@@ -5480,15 +5627,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2100|哈曼利弗|A.S.马沙",
@@ -5500,14 +5648,15 @@
      "base_line": 1.75,
      "base_text": "細 1.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.2593,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 1.75 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 1.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2100|艾科爾|艾雷恩",
@@ -5518,15 +5667,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2050|迪哈夫拉U23|艾查捷拉U23",
@@ -5545,7 +5695,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3.5 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2050|艾维赫达U23|迪拜青年党U23",
@@ -5564,7 +5715,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3.5 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2045|泰德|阿巴塔",
@@ -5575,15 +5727,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2045|特芬琳|布里顿费里",
@@ -5594,15 +5747,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2045|阿尔咸拉|棕榈城",
@@ -5613,15 +5767,16 @@
      "base_side": "大",
      "base_line": 3.25,
      "base_text": "大 3.25",
-     "sub": "大",
-     "action": "條件維持",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.5429,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 3.25 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2045|阿曼FC|锡卜",
@@ -5640,7 +5795,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2030|伊斯特雷格|沃森",
@@ -5651,15 +5807,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2030|博尔顿|伯恩利",
@@ -5671,14 +5828,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.2383,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算弱 · 半贏",
-     "settle": "半贏"
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中1",
+     "settle": "半贏",
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2030|奥尔德肖特|禾京",
@@ -5689,15 +5847,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中3",
+     "settle": null,
+     "formal_hits": 3
     },
     {
      "match_key": "20261226_2030|布鲁日|沙勒罗瓦",
@@ -5709,14 +5868,15 @@
      "base_line": 3.5,
      "base_text": "大 3.5",
      "sub": "細",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.2712,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3.5 · 條件翻邊 · 強弱試算弱 · 全輸",
-     "settle": "全輸"
+     "text": "全莊家大小球副方向（測試版）：細 3.5 · 正式規則·命中1",
+     "settle": "全輸",
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2030|曼黎府联队|玛哈沙拉堪联",
@@ -5735,7 +5895,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2030|清莱联|罗勇",
@@ -5754,7 +5915,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算弱 · 全輸",
-     "settle": "全輸"
+     "settle": "全輸",
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2030|谢菲尔德联|米德尔斯堡",
@@ -5765,15 +5927,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2030|阿斯顿维拉|利兹联",
@@ -5792,7 +5955,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2030|禾布本尼镇|南希尔兹",
@@ -5811,7 +5975,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算中",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2015|胡志明市|同奈长鲜",
@@ -5822,15 +5987,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2000|加鲁达亚克萨|伊森穆朗",
@@ -5842,14 +6008,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.4877,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2000|巴里镇联|佩尼邦",
@@ -5868,7 +6035,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_2000|斯乐门|佩西加雅加达",
@@ -5880,14 +6048,15 @@
      "base_line": 3.25,
      "base_text": "大 3.25",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.7401,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.25 · 條件維持 · 強弱試算中",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2000|杰帕拉|PSM望加锡",
@@ -5899,14 +6068,15 @@
      "base_line": 2.5,
      "base_text": "細 2.5",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -1.2586,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 2.5 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_2000|狮子港|乌泰他尼",
@@ -5918,14 +6088,15 @@
      "base_line": 3.25,
      "base_text": "細 3.25",
      "sub": "細",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "細",
      "gap": -0.2474,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3.25 · 條件維持 · 強弱試算弱 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：細 3.25 · 正式規則·命中2",
+     "settle": "全贏",
+     "formal_hits": 2
     },
     {
      "match_key": "20261226_2000|蒙通联|赤大布瑞",
@@ -5944,7 +6115,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1930|巴蜀府|阿尤塔亚联",
@@ -5963,7 +6135,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中 · 全贏",
-     "settle": "全贏"
+     "settle": "全贏",
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1930|DP北碧|廊莫那浦府",
@@ -5982,7 +6155,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1900|武里南联|曼谷联合队",
@@ -5994,14 +6168,15 @@
      "base_line": 2.5,
      "base_text": "細 2.5",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.1323,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算弱 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：大 2.5 · 正式規則·命中1",
+     "settle": "全贏",
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_1900|帕府联合|清迈联",
@@ -6020,7 +6195,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1640|西悉尼流浪者|纽卡斯尔喷气机",
@@ -6032,14 +6208,15 @@
      "base_line": 3.75,
      "base_text": "大 3.75",
      "sub": "大",
-     "action": "條件維持",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": 0.6821,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.75 · 條件維持 · 強弱試算中 · 全贏",
-     "settle": "全贏"
+     "text": "全莊家大小球副方向（測試版）：大 3.75 · 正式規則·命中1",
+     "settle": "全贏",
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_1630|MSPCC城市|阿巴哈尼",
@@ -6058,7 +6235,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 2.75 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1630|基里翁索森梅|科尔森奇FC",
@@ -6077,7 +6255,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1630|巴厘联|帕尔斯巴亚",
@@ -6096,7 +6275,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1630|爪哇联|德瓦FC",
@@ -6107,15 +6287,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_1630|苒玛塔伽尼|福提斯",
@@ -6134,7 +6315,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1530|新北航源女足|台中蓝鲸女足",
@@ -6153,7 +6335,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1500|理文|九龙城",
@@ -6164,15 +6347,16 @@
      "base_side": "大",
      "base_line": 3.75,
      "base_text": "大 3.75",
-     "sub": "大",
-     "action": "條件維持",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
      "gap": -0.0788,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.75 · 條件維持 · 強弱試算弱",
-     "settle": null
+     "text": "全莊家大小球副方向（測試版）：細 3.75 · 正式規則·命中1",
+     "settle": null,
+     "formal_hits": 1
     },
     {
      "match_key": "20261226_1500|花莲女足|高雄阳信女足",
@@ -6191,7 +6375,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_1230|女武神女足|阳信北竞女足",
@@ -6210,7 +6395,8 @@
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
      "text": "全莊家大小球副方向（測試版）：未有方向",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     },
     {
      "match_key": "20261226_0400|马拉肯查|FUS拉巴特",
@@ -6229,7 +6415,8 @@
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 0.5 · 條件翻邊 · 強弱試算弱",
-     "settle": null
+     "settle": null,
+     "formal_hits": 0
     }
    ]
   },

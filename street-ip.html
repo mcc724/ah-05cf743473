@@ -6142,6 +6142,40 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 
 
+
+
+<!-- STREET-SUB-START -->
+<script>
+(function(){
+  var DATA=null;
+  function findRow(txt){
+    if(!DATA) return null;
+    txt=String(txt||'').replace(/\s+/g,'');
+    for (var i=0;i<DATA.rows.length;i++){
+      var r=DATA.rows[i];
+      if(r.home && r.away && txt.indexOf(String(r.home).replace(/\s+/g,''))>=0 && txt.indexOf(String(r.away).replace(/\s+/g,''))>=0) return r;
+    }
+    return null;
+  }
+  function apply(){
+    if(!DATA) return;
+    document.querySelectorAll('article.card, .street-tips li, table tbody tr').forEach(function(card){
+      var old=card.querySelector('[data-streetsub]'); if(old) old.remove();
+      var r=findRow(card.textContent);
+      if(!r) return;
+      var el=document.createElement('div');
+      el.setAttribute('data-streetsub','1');
+      el.style.cssText='font-size:12px;line-height:1.3;margin:2px 0;color:#9ad0ff;';
+      el.textContent=r.text;
+      card.appendChild(el);
+    });
+  }
+  function load(){ fetch('street_sub_direction.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){}); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- STREET-SUB-END -->
 <!-- FORMAL-RULES-START -->
 <script>
 (function(){
@@ -6211,37 +6245,5 @@ li.flip-live { background:rgba(255,77,79,.10); }
 })();
 </script>
 <!-- FORMAL-RULES-END -->
-<!-- STREET-SUB-START -->
-<script>
-(function(){
-  var DATA=null;
-  function findRow(txt){
-    if(!DATA) return null;
-    txt=String(txt||'').replace(/\s+/g,'');
-    for (var i=0;i<DATA.rows.length;i++){
-      var r=DATA.rows[i];
-      if(r.home && r.away && txt.indexOf(String(r.home).replace(/\s+/g,''))>=0 && txt.indexOf(String(r.away).replace(/\s+/g,''))>=0) return r;
-    }
-    return null;
-  }
-  function apply(){
-    if(!DATA) return;
-    document.querySelectorAll('article.card, .street-tips li, table tbody tr').forEach(function(card){
-      var old=card.querySelector('[data-streetsub]'); if(old) old.remove();
-      var r=findRow(card.textContent);
-      if(!r) return;
-      var el=document.createElement('div');
-      el.setAttribute('data-streetsub','1');
-      el.style.cssText='font-size:12px;line-height:1.3;margin:2px 0;color:#9ad0ff;';
-      el.textContent=r.text;
-      card.appendChild(el);
-    });
-  }
-  function load(){ fetch('street_sub_direction.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){}); }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
-  setInterval(load, 60000);
-})();
-</script>
-<!-- STREET-SUB-END -->
 </body>
 </html>
