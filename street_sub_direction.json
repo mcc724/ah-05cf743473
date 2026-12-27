@@ -128,10 +128,10 @@
    "home": "巴吞聯",
    "away": "南奔勇士",
    "kickoff_hkt": "2026-12-27 20:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 南奔勇士 +0.75（紙上規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 南奔勇士 +0.75（紙上規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -139,9 +139,9 @@
    "home": "赫斯",
    "away": "喜伯年",
    "kickoff_hkt": "2026-12-27 20:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 喜伯年 +1（跟原本全莊家方向）",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 赫斯 -1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -150,10 +150,10 @@
    "home": "古晋足协",
    "away": "马来星城",
    "kickoff_hkt": "2026-12-27 20:15 HKT",
-   "base_ud": "下盤",
+   "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 古晋足协 -1.25（紙上規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 古晋足协 -1.25（紙上規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -163,8 +163,8 @@
    "kickoff_hkt": "2026-12-27 20:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 聖圖爾登 +0.75（跟原本全莊家方向）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 聖圖爾登 +0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -194,9 +194,9 @@
    "home": "斯法克斯",
    "away": "迈特莱维",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 斯法克斯 -1（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -238,9 +238,9 @@
    "home": "迪高特城",
    "away": "泰晤士联盟",
    "kickoff_hkt": "2026-12-27 21:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 迪高特城 -0.25（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -436,10 +436,10 @@
    "home": "阿迈勒提兹尼特",
    "away": "拉加竞技",
    "kickoff_hkt": "2026-12-28 00:00 HKT",
-   "base_ud": null,
+   "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 阿迈勒提兹尼特 +0.5（紙上規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 阿迈勒提兹尼特 +0.5（紙上規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 122,
- "diff_base": 33
+ "same_base": 125,
+ "diff_base": 31
 }

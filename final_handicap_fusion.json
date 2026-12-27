@@ -76,9 +76,9 @@
    "pick": "下盤 喜伯年 +1",
    "source": "融合規則",
    "mid_return": true,
-   "paper_hits": 3,
+   "paper_hits": 2,
    "net_up": 0.0289,
-   "net_dn": 0.3011,
+   "net_dn": 0.1518,
    "independent": true,
    "text": "最終讓球版：下盤 喜伯年 +1（融合規則）",
    "status": "觸發"
