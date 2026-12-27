@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 01:13:58 HKT",
- "board_updated_at_hkt": "2026-12-28 00:18:12 HKT",
+ "computed_at_hkt": "2026-12-28 01:34:43 HKT",
+ "board_updated_at_hkt": "2026-12-28 01:18:32 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -392,16 +392,16 @@
      "sub": "細",
      "action": "條件翻邊",
      "cond_dir": "細",
-     "gap": -2.6527,
+     "gap": -1.7624,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "馬會大小球副方向（測試版）：細 2.25 · 條件翻邊 · 強弱試算中",
      "settle": null,
-     "ou_strength": "大小中",
-     "ou_strength_why": "0.05≤|U_over|=0.064<0.08 → 中（有正式九尾；顯示向）",
-     "u_over": -0.0644,
-     "snapshot": "_t2h_0200_金字塔FC_2355_bijuu.json"
+     "ou_strength": "大小強",
+     "ou_strength_why": "|U_over|=0.089 → 強（顯示向；唔改方向）",
+     "u_over": -0.089,
+     "snapshot": "_t30_0200_金字塔FC_0130_bijuu.json"
     },
     {
      "match_key": "20261228_0215|梅赫倫|華雷根",
@@ -3687,16 +3687,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 04:00 HKT|DHJ哈斯沙尼亚|贝尔卡勒",
