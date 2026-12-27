@@ -273,8 +273,8 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 阿斯科利 +0.5（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：下盤 阿斯科利 +0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -284,8 +284,8 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 南蒂罗尔 +0（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：下盤 南蒂罗尔 +0（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -317,8 +317,8 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 帕多瓦 +1.25（跟原本全莊家方向）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 帕多瓦 +1.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -338,8 +338,8 @@
    "away": "車路士",
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "上盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 高雲地利 +0.75（副方向正式規則·命中1）",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 車路士 -1（跟原本全莊家方向）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 124,
- "diff_base": 32
+ "same_base": 125,
+ "diff_base": 31
 }

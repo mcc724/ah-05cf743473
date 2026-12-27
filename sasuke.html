@@ -1111,5 +1111,74 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">女武神女足</span> vs <span class="away">阳信北竞女足</span></div><div class="meta">2026-12-26 12:30 HKT · 中台女聯 · 讓球 +0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 下·女武神女足</span></div></article>
 <article class="card"><div class="teams"><span class="home">马拉肯查</span> vs <span class="away">FUS拉巴特</span></div><div class="meta">2026-12-26 04:00 HKT · 摩洛超 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 上·马拉肯查</span></div></article>
 </div>
+<!-- FORMAL-RULES-START -->
+<script>
+(function(){
+  var DATA=null, busy=false;
+  function norm(s){ return String(s||'').replace(/\s+/g,''); }
+  function page(){ return document.body.getAttribute('data-page') || ''; }
+  function rowsFor(){
+    if(!DATA) return [];
+    var p=page();
+    var map={
+      ah:['測試版馬會讓球','加權版分數版','木葉·乙','最終版讓球揀選','馬會副方向'],
+      street:['測試版全莊家讓球','白','佐助','卡卡西','共識六莊','全莊家副方向'],
+      ou:['測試版馬會大小','馬會大小球副方向'],
+      corner:['測試版馬會角球','馬會角球副方向'],
+      street_ou:['測試版全莊家大小','全莊家大小球副方向'],
+      street_cr:['測試版全莊家角球','全莊家角球副方向'],
+      paper_fb:['測試版馬會讓球','測試版全莊家讓球','測試版馬會大小','測試版全莊家大小','測試版馬會角球','測試版全莊家角球','加權版分數版','木葉·乙','白','再不斬','佐助','卡卡西','共識六莊','最終版讓球揀選','最終讓球版','馬會副方向','全莊家副方向'],
+      bb:['測試版籃球讓分','籃球副方向'],
+      paper_bb:['測試版籃球讓分','籃球副方向']
+    };
+    var keys=map[p];
+    if(!keys){
+      if(location.pathname.indexOf('sasuke')>=0) keys=['佐助'];
+      else if(location.pathname.indexOf('kakashi')>=0) keys=['卡卡西'];
+      else if(location.pathname.indexOf('paper_fb')>=0) keys=map.paper_fb;
+      else if(location.pathname.indexOf('paper_bb')>=0 || location.pathname.indexOf('bb')>=0) keys=map.bb;
+      else keys=['測試版馬會讓球','加權版分數版','木葉·乙'];
+    }
+    var out=[];
+    keys.forEach(function(k){
+      var block=(DATA.models||{})[k];
+      if(block && block.rows) block.rows.forEach(function(r){ out.push(r); });
+    });
+    return out;
+  }
+  function apply(){
+    if(!DATA || busy) return;
+    busy=true;
+    try{
+      var rows=rowsFor();
+      document.querySelectorAll('article.card, .street-tips li, .tips li, li.match').forEach(function(card){
+        var old=card.querySelectorAll('[data-formal-paper]');
+        for(var i=0;i<old.length;i++) old[i].remove();
+        var txt=norm(card.textContent);
+        var seen={};
+        rows.forEach(function(r){
+          if(!r.home || !r.away) return;
+          if(txt.indexOf(norm(r.home))<0 || txt.indexOf(norm(r.away))<0) return;
+          var id=r.model+'|'+r.home+'|'+r.away+'|'+(r.kickoff_hkt||'');
+          if(seen[id]) return;
+          seen[id]=1;
+          var el=document.createElement('div');
+          el.setAttribute('data-formal-paper','1');
+          el.style.cssText='font-size:12px;line-height:1.35;margin:2px 0;color:#f6e7a8;font-weight:600;';
+          el.textContent=r.text || '';
+          var anchor=card.querySelector('.teams');
+          if(anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+        });
+      });
+    } finally { busy=false; }
+  }
+  function load(){
+    fetch('formal_rules_directions.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- FORMAL-RULES-END -->
 </body>
 </html>
