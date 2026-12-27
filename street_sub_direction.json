@@ -568,9 +568,9 @@
    "home": "DHJ哈斯沙尼亚",
    "away": "贝尔卡勒",
    "kickoff_hkt": "2026-12-28 04:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 DHJ哈斯沙尼亚 +0.75（跟原本全莊家方向）",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 贝尔卡勒 -0.5（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -581,8 +581,8 @@
    "kickoff_hkt": "2026-12-28 04:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 朴迪莫伦斯 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 朴迪莫伦斯 +0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -656,9 +656,9 @@
    "home": "夏利法斯",
    "away": "斯肯索普",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 斯肯索普 +1（跟原本全莊家方向）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 131,
+ "same_base": 132,
  "diff_base": 24
 }
