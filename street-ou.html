@@ -6138,5 +6138,208 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+
+
+
+
+
+<!-- OU-CORNER-SUBDIR-START -->
+
+<script>
+(function(){
+  var PAGE = document.body.getAttribute('data-page') || '';
+  var MAP = {ou:'hk_ou', street_ou:'st_ou', corner:'hk_cr', street_cr:'st_cr'};
+  var KEY = MAP[PAGE];
+  if (!KEY) return;
+  var DATA = null, busy = false;
+  function norm(s){ return String(s || '').replace(/\s+/g, ''); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function findRow(txt){
+    if (!DATA) return null;
+    var t2 = norm(txt);
+    var hits = [];
+    for (var i = 0; i < DATA.rows.length; i++){
+      var r = DATA.rows[i];
+      if (r.home && r.away && t2.indexOf(norm(r.home)) >= 0 && t2.indexOf(norm(r.away)) >= 0) hits.push(r);
+    }
+    if (hits.length === 1) return hits[0];
+    if (hits.length > 1){
+      for (var j = 0; j < hits.length; j++){
+        var ko = String(hits[j].kickoff_hkt || '');
+        var hm = ko.slice(11, 16);
+        var day = ko.slice(5, 10);
+        if (hm && t2.indexOf(hm.replace(':', '')) >= 0) return hits[j];
+        if (hm && txt.indexOf(hm) >= 0) return hits[j];
+        if (day && txt.indexOf(day) >= 0) return hits[j];
+      }
+      return hits[0];
+    }
+    return null;
+  }
+  function mk(r){
+    var el = document.createElement('div');
+    el.setAttribute('data-oucorsub', '1');
+    el.style.cssText = 'font-size:12px;line-height:1.35;margin:3px 0;color:#9fe7c0;font-weight:600;';
+    el.textContent = r.text || '';
+    return el;
+  }
+  function strengthBadge(r){
+    var lab = r.ou_strength;
+    if (!lab || lab === '未能計算') {
+      var el = document.createElement('span');
+      el.className = 'oc-tier t-na oc-ou';
+      el.setAttribute('data-oufill', '1');
+      el.title = r.ou_strength_why || '未能計算';
+      el.innerHTML = '<span class="oc-mark">強弱未能計算</span>';
+      return el;
+    }
+    var tier = lab.indexOf('強') >= 0 ? 'strong' : (lab.indexOf('中') >= 0 ? 'mid' : 'weak');
+    var mark = tier === 'strong' ? '強' : (tier === 'mid' ? '中' : '弱');
+    var el = document.createElement('span');
+    el.className = 'oc-tier t-' + tier + ' oc-ou';
+    el.setAttribute('data-oufill', '1');
+    el.title = (r.ou_strength_why || '') + ' · 顯示補標，唔改九尾方向';
+    el.innerHTML = '大小<span class="oc-mark">' + mark + '</span>';
+    return el;
+  }
+  function fillStrength(card, r){
+    if (KEY !== 'hk_ou' || !r) return;
+    var old = card.querySelectorAll('[data-oufill]');
+    for (var i = 0; i < old.length; i++) old[i].remove();
+    var badges = card.querySelectorAll('.oc-tier.oc-ou');
+    var hasTier = false;
+    var na = [];
+    for (var b = 0; b < badges.length; b++){
+      var tx = badges[b].textContent || '';
+      if (/大小\s*[強中弱]/.test(tx) || /^(大小)?[強中弱]$/.test(tx.trim())) hasTier = true;
+      if (tx.indexOf('訊號暫無') >= 0) na.push(badges[b]);
+    }
+    if (hasTier && !na.length) return;
+    var badge = strengthBadge(r);
+    if (na.length){
+      na[0].replaceWith(badge);
+      for (var k = 1; k < na.length; k++) na[k].replaceWith(strengthBadge(r));
+    } else {
+      var row = card.querySelector('.row1') || card;
+      row.insertBefore(badge, row.firstChild);
+    }
+  }
+  function apply(){
+    if (!DATA || busy) return;
+    busy = true;
+    try {
+      document.querySelectorAll('article.card').forEach(function(card){
+        var old = card.querySelector('[data-oucorsub]');
+        if (old) old.remove();
+        var r = findRow(card.textContent);
+        if (!r) return;
+        var anchor = card.querySelector('.teams');
+        var el = mk(r);
+        if (anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+        fillStrength(card, r);
+      });
+      document.querySelectorAll('.street-tips li, .tips li').forEach(function(li){
+        var old = li.querySelector('[data-oucorsub]');
+        if (old) old.remove();
+        var r = findRow(li.textContent);
+        if (!r) return;
+        var el = mk(r);
+        el.style.fontSize = '11px';
+        li.appendChild(el);
+        if (KEY === 'hk_ou') fillStrength(li, r);
+      });
+    } finally { busy = false; }
+  }
+  function load(){
+    fetch('ou_corner_subdir.json?t=' + Date.now(), {cache:'no-store'}).then(function(x){ return x.json(); }).then(function(j){
+      DATA = (j.markets || {})[KEY] || null;
+      apply();
+    }).catch(function(){});
+  }
+  function start(){
+    load();
+    var mo = new MutationObserver(function(){
+      if (busy) return;
+      mo.disconnect();
+      try { apply(); }
+      finally { mo.observe(document.body, {childList:true, subtree:true}); }
+    });
+    mo.observe(document.body, {childList:true, subtree:true});
+    setInterval(load, 60000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+<!-- OU-CORNER-SUBDIR-END -->
+<!-- FORMAL-RULES-START -->
+<script>
+(function(){
+  var DATA=null, busy=false;
+  function norm(s){ return String(s||'').replace(/\s+/g,''); }
+  function page(){ return document.body.getAttribute('data-page') || ''; }
+  function rowsFor(){
+    if(!DATA) return [];
+    var p=page();
+    var map={
+      ah:['測試版馬會讓球','加權版分數版','木葉·乙','最終版讓球揀選','馬會副方向'],
+      street:['測試版全莊家讓球','白','佐助','卡卡西','共識六莊','全莊家副方向'],
+      ou:['測試版馬會大小','馬會大小球副方向'],
+      corner:['測試版馬會角球','馬會角球副方向'],
+      street_ou:['測試版全莊家大小','全莊家大小球副方向'],
+      street_cr:['測試版全莊家角球','全莊家角球副方向'],
+      paper_fb:['測試版馬會讓球','測試版全莊家讓球','測試版馬會大小','測試版全莊家大小','測試版馬會角球','測試版全莊家角球','加權版分數版','木葉·乙','白','再不斬','佐助','卡卡西','共識六莊','最終版讓球揀選','最終讓球版','馬會副方向','全莊家副方向'],
+      bb:['測試版籃球讓分','籃球副方向'],
+      paper_bb:['測試版籃球讓分','籃球副方向']
+    };
+    var keys=map[p];
+    if(!keys){
+      if(location.pathname.indexOf('sasuke')>=0) keys=['佐助'];
+      else if(location.pathname.indexOf('kakashi')>=0) keys=['卡卡西'];
+      else if(location.pathname.indexOf('paper_fb')>=0) keys=map.paper_fb;
+      else if(location.pathname.indexOf('paper_bb')>=0 || location.pathname.indexOf('bb')>=0) keys=map.bb;
+      else keys=['測試版馬會讓球','加權版分數版','木葉·乙'];
+    }
+    var out=[];
+    keys.forEach(function(k){
+      var block=(DATA.models||{})[k];
+      if(block && block.rows) block.rows.forEach(function(r){ out.push(r); });
+    });
+    return out;
+  }
+  function apply(){
+    if(!DATA || busy) return;
+    busy=true;
+    try{
+      var rows=rowsFor();
+      document.querySelectorAll('article.card, .street-tips li, .tips li, li.match').forEach(function(card){
+        var old=card.querySelectorAll('[data-formal-paper]');
+        for(var i=0;i<old.length;i++) old[i].remove();
+        var txt=norm(card.textContent);
+        var seen={};
+        rows.forEach(function(r){
+          if(!r.home || !r.away) return;
+          if(txt.indexOf(norm(r.home))<0 || txt.indexOf(norm(r.away))<0) return;
+          var id=r.model+'|'+r.home+'|'+r.away+'|'+(r.kickoff_hkt||'');
+          if(seen[id]) return;
+          seen[id]=1;
+          var el=document.createElement('div');
+          el.setAttribute('data-formal-paper','1');
+          el.style.cssText='font-size:12px;line-height:1.35;margin:2px 0;color:#f6e7a8;font-weight:600;';
+          el.textContent=r.text || '';
+          var anchor=card.querySelector('.teams');
+          if(anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+        });
+      });
+    } finally { busy=false; }
+  }
+  function load(){
+    fetch('formal_rules_directions.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- FORMAL-RULES-END -->
 </body>
 </html>
