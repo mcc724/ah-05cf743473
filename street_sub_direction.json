@@ -469,9 +469,9 @@
    "home": "真特",
    "away": "安特衛普",
    "kickoff_hkt": "2026-12-28 01:30 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 真特 -1（跟原本全莊家方向）",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 安特衛普 +1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -581,8 +581,8 @@
    "kickoff_hkt": "2026-12-28 04:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 朴迪莫伦斯 +0.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 朴迪莫伦斯 +0.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -800,9 +800,9 @@
    "away": "國民隊",
    "kickoff_hkt": "2026-12-29 04:45 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 波圖 -2.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 國民隊 +2.5（跟原本全莊家方向）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -811,9 +811,9 @@
    "away": "威靈頓鳳凰",
    "kickoff_hkt": "2026-12-29 16:45 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 威靈頓鳳凰 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 130,
- "diff_base": 27
+ "same_base": 131,
+ "diff_base": 26
 }
