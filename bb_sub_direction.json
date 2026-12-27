@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-27T23:49:06+08:00",
- "computed_at_hkt": "2026-12-27 15:50:35 HKT",
+ "board_updated_at": "2026-12-28T00:02:21+08:00",
+ "computed_at_hkt": "2026-12-27 16:04:25 HKT",
  "rows": [
   {
    "id": "733800",
@@ -313,11 +313,11 @@
    "base_ud": null,
    "base_side": null,
    "status": "觸發",
-   "pick": "下盤 班列頓 +8",
-   "text": "籃球讓分副方向：下盤 班列頓 +8（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "pick_ud": "下盤"
+   "pick": "",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
+   "why": "現行規則未出方向",
+   "action": "無底跨聯賽正式規則補方向",
+   "pick_ud": "上盤"
   },
   {
    "id": "739934",
@@ -411,15 +411,32 @@
    "home": "赫羅納",
    "away": "華倫西亞",
    "model": "現行籃球讓分支線",
-   "line": -9.0,
+   "line": -8.5,
    "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底"
+   "base_ud": "下盤",
+   "base_side": 1,
+   "features": {
+    "讓受": "主受",
+    "盤深": "≤10",
+    "升降盤": "UP1",
+    "初水讓": "0.90",
+    "初水受": "0.85",
+    "尾水讓": "0.85",
+    "尾水受": "0.90",
+    "水位變動": "up_s",
+    "聯賽": "ACB"
+   },
+   "net_up": 0.0,
+   "net_dn": 0.0,
+   "hit_add_n": 0,
+   "status": "觸發",
+   "pick": "下盤 赫羅納 +8.5",
+   "pick_ud": "下盤",
+   "action": "未命中加分，跟現行方向",
+   "strength": "弱",
+   "strength_margin": 0.0,
+   "text": "籃球讓分副方向：下盤 赫羅納 +8.5（未命中加分，跟現行方向·弱）",
+   "why": "未命中加分，跟現行方向"
   },
   {
    "id": "729668",
@@ -449,11 +466,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
+   "status": "觸發",
    "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
    "why": "現行規則未出方向",
-   "action": "無底"
+   "action": "無底跨聯賽正式規則補方向",
+   "pick_ud": "上盤"
   },
   {
    "id": "739852",
@@ -6292,14 +6310,14 @@
   }
  ],
  "crossleague_overlay": {
-  "filled": 30,
-  "kept_base": 74,
+  "filled": 29,
+  "kept_base": 75,
   "still_none": 154,
   "rules": 24,
   "rule_batch": "籃球無底跨聯賽補方向"
  },
  "formal_overlay": {
-  "old_crossleague_filled_no_base": 18,
+  "old_crossleague_filled_no_base": 20,
   "old_crossleague_rules": 27
  }
 }
