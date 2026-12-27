@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 04:26:00 HKT",
- "board_updated_at_hkt": "2026-12-28 04:25:00 HKT",
+ "computed_at_hkt": "2026-12-28 04:35:15 HKT",
+ "board_updated_at_hkt": "2026-12-28 04:31:44 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -493,7 +493,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.043<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": -0.0429,
-     "snapshot": "_48h_FC悉尼_FC麥克阿瑟_bijuu.json"
+     "snapshot": "_12h_FC悉尼_FC麥克阿瑟_bijuu.json"
     },
     {
      "match_key": "20261228_2300|艾古納|加斯馬哈拉",
