@@ -6137,6 +6137,41 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+<!-- FUSION-START -->
+<script>
+(function(){
+  var DATA=null, busy=false;
+  function findRow(txt){
+    if(!DATA) return null;
+    txt=String(txt||'').replace(/\s+/g,'');
+    for (var i=0;i<DATA.rows.length;i++){
+      var r=DATA.rows[i];
+      if(r.home && r.away && txt.indexOf(String(r.home).replace(/\s+/g,''))>=0 && txt.indexOf(String(r.away).replace(/\s+/g,''))>=0) return r;
+    }
+    return null;
+  }
+  function apply(){
+    if(!DATA||busy) return; busy=true;
+    try{
+      document.querySelectorAll('article.card').forEach(function(card){
+        var old=card.querySelector('[data-fusion]'); if(old) old.remove();
+        var r=findRow((card.querySelector('.teams')||card).textContent);
+        if(!r) return;
+        var el=document.createElement('div');
+        el.setAttribute('data-fusion','1');
+        el.style.cssText='font-size:12px;line-height:1.3;margin:2px 0;color:#ffd27d;font-weight:600;';
+        el.textContent=r.text||'最終讓球版：未有方向';
+        var anchor=card.querySelector('[data-subdir]') || card.querySelector('.teams');
+        if(anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+      });
+    } finally { busy=false; }
+  }
+  function load(){ fetch('final_handicap_fusion.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){}); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- FUSION-END -->
 <!-- HKJC-SUBDIR-START -->
 
 <script>
