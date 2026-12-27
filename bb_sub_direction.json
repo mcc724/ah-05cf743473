@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-28T00:17:56+08:00",
- "computed_at_hkt": "2026-12-27 16:19:26 HKT",
+ "board_updated_at": "2026-12-28T00:31:05+08:00",
+ "computed_at_hkt": "2026-12-27 16:33:17 HKT",
  "rows": [
   {
    "id": "734491",
@@ -324,15 +324,16 @@
    "home": "保羅沙",
    "away": "維爾茨堡",
    "model": "現行籃球讓分支線",
-   "line": 4.0,
+   "line": 3.0,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底"
+   "status": "觸發",
+   "pick": "上盤 保羅沙 -3",
+   "text": "籃球讓分副方向：上盤 保羅沙 -3（無底跨聯賽補方向·命中2）",
+   "why": "無底而跨聯賽加分形成方向",
+   "action": "無底跨聯賽補方向",
+   "pick_ud": "上盤"
   },
   {
    "id": "734492",
@@ -341,16 +342,15 @@
    "home": "斯卡法蒂",
    "away": "雷吉奧伊美拉",
    "model": "現行籃球讓分支線",
-   "line": 1.0,
+   "line": -1.5,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "pick_ud": "上盤"
+   "action": "無底"
   },
   {
    "id": "739564",
@@ -6276,14 +6276,14 @@
   }
  ],
  "crossleague_overlay": {
-  "filled": 29,
+  "filled": 30,
   "kept_base": 74,
-  "still_none": 154,
+  "still_none": 153,
   "rules": 24,
   "rule_batch": "籃球無底跨聯賽補方向"
  },
  "formal_overlay": {
-  "old_crossleague_filled_no_base": 20,
+  "old_crossleague_filled_no_base": 19,
   "old_crossleague_rules": 27
  }
 }
