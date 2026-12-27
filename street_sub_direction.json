@@ -317,8 +317,8 @@
    "kickoff_hkt": "2026-12-27 22:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 帕多瓦 +1.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 帕多瓦 +1.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -448,8 +448,8 @@
    "away": "比萨",
    "kickoff_hkt": "2026-12-28 00:15 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 比萨 -0.25（副方向正式規則·命中1）",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 切塞纳 +0.25（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 125,
- "diff_base": 32
+ "same_base": 126,
+ "diff_base": 31
 }
