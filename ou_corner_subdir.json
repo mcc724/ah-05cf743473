@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 23:29:41 HKT",
+ "computed_at_hkt": "2026-12-27 23:34:28 HKT",
  "board_updated_at_hkt": "2026-12-27 23:18:54 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -332,7 +332,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.168 → 強（顯示向；唔改方向）",
      "u_over": -0.1678,
-     "snapshot": "_t45_0000_艾納斯_2316_bijuu.json"
+     "snapshot": "_t30_0000_艾納斯_2330_bijuu.json"
     },
     {
      "match_key": "20261228_0030|曼聯|諾定咸森林",
