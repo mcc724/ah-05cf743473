@@ -623,7 +623,7 @@
    "home": "婆罗洲FC",
    "away": "马都拉联",
    "kickoff_hkt": "2026-12-28 20:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": "下盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 婆罗洲FC -1（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 131,
- "diff_base": 26
+ "same_base": 130,
+ "diff_base": 27
 }
