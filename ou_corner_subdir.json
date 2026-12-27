@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 18:55:12 HKT",
+ "computed_at_hkt": "2026-12-27 18:57:28 HKT",
  "board_updated_at_hkt": "2026-12-27 18:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -162,16 +162,16 @@
      "sub": "細",
      "action": "條件維持",
      "cond_dir": "細",
-     "gap": -1.5089,
-     "sub_strength": "弱",
+     "gap": -2.6181,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "馬會大小球副方向（測試版）：細 3.5 · 條件維持 · 強弱試算弱",
+     "text": "馬會大小球副方向（測試版）：細 3.5 · 條件維持 · 強弱試算中",
      "settle": null,
      "ou_strength": "大小中",
      "ou_strength_why": "0.05≤|U_over|=0.061<0.08 → 中（有正式九尾；顯示向）",
      "u_over": -0.0607,
-     "snapshot": "_12h_艾加拉法_多哈艾阿里_bijuu.json"
+     "snapshot": "_t2h_2100_艾加拉法_1855_bijuu.json"
     },
     {
      "match_key": "20261227_2200|高雲地利|車路士",
@@ -2899,11 +2899,11 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": 0.2313,
-     "sub_strength": "弱",
+     "gap": 0.4328,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算弱",
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
      "settle": null
     },
     {
@@ -3051,7 +3051,7 @@
      "sub": "大",
      "action": "條件維持",
      "cond_dir": "大",
-     "gap": 1.0027,
+     "gap": 1.2077,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
@@ -3105,14 +3105,14 @@
      "base_side": "細",
      "base_line": 2.0,
      "base_text": "細 2",
-     "sub": "大",
-     "action": "條件翻邊",
-     "cond_dir": "大",
-     "gap": -0.3921,
-     "sub_strength": "中",
+     "sub": "細",
+     "action": "條件維持",
+     "cond_dir": "細",
+     "gap": -0.3334,
+     "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算中",
+     "text": "全莊家大小球副方向（測試版）：細 2 · 條件維持 · 強弱試算弱",
      "settle": null
     },
     {
