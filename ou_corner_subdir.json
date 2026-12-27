@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 22:59:26 HKT",
+ "computed_at_hkt": "2026-12-27 23:10:11 HKT",
  "board_updated_at_hkt": "2026-12-27 22:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -263,7 +263,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 高敗；|U_over|=0.059 → 強（顯示向；唔改方向）",
      "u_over": -0.0587,
-     "snapshot": "_t45_2330_辛達卡拉_2245_bijuu.json"
+     "snapshot": "_t30_2330_辛達卡拉_2300_bijuu.json"
     },
     {
      "match_key": "20261227_2330|卡塔爾SC|烏姆沙拉爾",
@@ -286,7 +286,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.123 → 強（顯示向；唔改方向）",
      "u_over": -0.1229,
-     "snapshot": "_t45_2330_卡塔爾SC_2245_bijuu.json"
+     "snapshot": "_t30_2330_卡塔爾SC_2300_bijuu.json"
     },
     {
      "match_key": "20261227_2330|艾塞利亞|穆艾塔羅",
@@ -309,7 +309,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 超高敗；|U_over|=0.142 → 強（顯示向；唔改方向）",
      "u_over": -0.1424,
-     "snapshot": "_t45_2330_艾塞利亞_2245_bijuu.json"
+     "snapshot": "_t30_2330_艾塞利亞_2300_bijuu.json"
     },
     {
      "match_key": "20261228_0000|艾納斯|艾華斯爾",
