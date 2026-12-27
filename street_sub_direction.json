@@ -591,9 +591,9 @@
    "away": "坎培拉聯女足",
    "kickoff_hkt": "2026-12-28 14:00 HKT",
    "base_ud": null,
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 坎培拉聯女足 -0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -614,8 +614,8 @@
    "kickoff_hkt": "2026-12-28 16:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
