@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 02:15:15 HKT",
- "board_updated_at_hkt": "2026-12-28 02:03:00 HKT",
+ "computed_at_hkt": "2026-12-28 02:02:45 HKT",
+ "board_updated_at_hkt": "2026-12-28 01:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -470,7 +470,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.095 → 強（顯示向；唔改方向）",
      "u_over": -0.095,
-     "snapshot": "_12h_西悉尼流浪者女足_坎培拉聯女足_bijuu.json"
+     "snapshot": "_48h_西悉尼流浪者女足_坎培拉聯女足_bijuu.json"
     },
     {
      "match_key": "20261228_1600|FC悉尼|FC麥克阿瑟",
@@ -3647,14 +3647,14 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
+     "sub": "細",
      "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
      "settle": null,
      "formal_hits": 1
     },
