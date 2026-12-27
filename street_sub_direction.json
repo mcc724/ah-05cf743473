@@ -558,9 +558,9 @@
    "away": "阿仙奴",
    "kickoff_hkt": "2026-12-28 03:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 阿仙奴 -1.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 水晶宮 +1.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 131,
- "diff_base": 25
+ "same_base": 132,
+ "diff_base": 24
 }
