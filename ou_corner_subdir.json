@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 22:23:11 HKT",
+ "computed_at_hkt": "2026-12-27 22:27:59 HKT",
  "board_updated_at_hkt": "2026-12-27 21:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -3374,9 +3374,9 @@
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 23:30 HKT|辛達卡拉|艾馬多拉",
