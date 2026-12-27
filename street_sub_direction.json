@@ -689,7 +689,7 @@
    "home": "艾古納",
    "away": "加斯馬哈拉",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
+   "base_ud": "上盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 加斯馬哈拉 -0（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -2060,6 +2060,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 132,
+ "same_base": 133,
  "diff_base": 24
 }
