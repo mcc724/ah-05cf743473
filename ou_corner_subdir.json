@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 00:04:24 HKT",
+ "computed_at_hkt": "2026-12-28 00:11:54 HKT",
  "board_updated_at_hkt": "2026-12-27 23:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -3527,16 +3527,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 02:00 HKT|卡萨布兰卡维达德|哈斯沙尼亚",
@@ -3627,16 +3627,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "細",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 02:15 HKT|梅赫倫|華雷根",
