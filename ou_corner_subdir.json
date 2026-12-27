@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 23:10:11 HKT",
- "board_updated_at_hkt": "2026-12-27 22:48:00 HKT",
+ "computed_at_hkt": "2026-12-27 23:20:04 HKT",
+ "board_updated_at_hkt": "2026-12-27 23:18:54 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -263,7 +263,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 高敗；|U_over|=0.059 → 強（顯示向；唔改方向）",
      "u_over": -0.0587,
-     "snapshot": "_t30_2330_辛達卡拉_2300_bijuu.json"
+     "snapshot": "_t15_2330_辛達卡拉_2315_bijuu.json"
     },
     {
      "match_key": "20261227_2330|卡塔爾SC|烏姆沙拉爾",
@@ -286,7 +286,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.123 → 強（顯示向；唔改方向）",
      "u_over": -0.1229,
-     "snapshot": "_t30_2330_卡塔爾SC_2300_bijuu.json"
+     "snapshot": "_t15_2330_卡塔爾SC_2315_bijuu.json"
     },
     {
      "match_key": "20261227_2330|艾塞利亞|穆艾塔羅",
@@ -309,7 +309,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 超高敗；|U_over|=0.142 → 強（顯示向；唔改方向）",
      "u_over": -0.1424,
-     "snapshot": "_t30_2330_艾塞利亞_2300_bijuu.json"
+     "snapshot": "_t15_2330_艾塞利亞_2315_bijuu.json"
     },
     {
      "match_key": "20261228_0000|艾納斯|艾華斯爾",
@@ -332,7 +332,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.168 → 強（顯示向；唔改方向）",
      "u_over": -0.1678,
-     "snapshot": "_t2h_0000_艾納斯_2155_bijuu.json"
+     "snapshot": "_t45_0000_艾納斯_2316_bijuu.json"
     },
     {
      "match_key": "20261228_0030|曼聯|諾定咸森林",
@@ -3374,9 +3374,9 @@
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-27 23:30 HKT|辛達卡拉|艾馬多拉",
@@ -3468,15 +3468,15 @@
      "base_line": 2.0,
      "base_text": "細 2",
      "sub": "大",
-     "action": "正式規則形成方向",
+     "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": 1.3132,
-     "sub_strength": "強",
+     "gap": 0.6297,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：大 2 · 條件翻邊 · 強弱試算中",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 00:15 HKT|切塞纳|比萨",
@@ -3547,16 +3547,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-28 02:00 HKT|外傣特马拉|利替翰丹吉尔",
@@ -3587,16 +3587,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 02:00 HKT|费尔格拉斯|科英布拉大学",
@@ -3627,16 +3627,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "細",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 02:15 HKT|梅赫倫|華雷根",
@@ -3707,16 +3707,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "細",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 04:30 HKT|法伦斯|朴迪莫伦斯",
