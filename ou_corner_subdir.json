@@ -1,6 +1,6 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 18:05:43 HKT",
+ "computed_at_hkt": "2026-12-27 18:12:03 HKT",
  "board_updated_at_hkt": "2026-12-27 17:31:30 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
@@ -2644,11 +2644,11 @@
      "sub": "細",
      "action": "條件翻邊",
      "cond_dir": "細",
-     "gap": -0.0681,
-     "sub_strength": "弱",
+     "gap": -0.3842,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 4 · 條件翻邊 · 強弱試算弱",
+     "text": "全莊家大小球副方向（測試版）：細 4 · 條件翻邊 · 強弱試算中",
      "settle": null
     },
     {
