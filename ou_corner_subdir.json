@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-27 22:45:25 HKT",
- "board_updated_at_hkt": "2026-12-27 21:48:00 HKT",
+ "computed_at_hkt": "2026-12-27 22:50:19 HKT",
+ "board_updated_at_hkt": "2026-12-27 22:48:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -206,18 +206,18 @@
      "base_line": 3.5,
      "base_text": "細 3.5",
      "sub": "細",
-     "action": "跟底",
-     "cond_dir": null,
-     "gap": -1.0491,
-     "sub_strength": "弱",
-     "sub_strength_note": "無條件方向，試算標弱",
+     "action": "條件維持",
+     "cond_dir": "細",
+     "gap": -2.6719,
+     "sub_strength": "中",
+     "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "馬會大小球副方向（測試版）：細 3.5 · 跟底 · 強弱試算弱",
+     "text": "馬會大小球副方向（測試版）：細 3.5 · 條件維持 · 強弱試算中",
      "settle": null,
-     "ou_strength": "大小中",
-     "ou_strength_why": "0.05≤|U_over|=0.061<0.08 → 中（有正式九尾；顯示向）",
-     "u_over": -0.0608,
-     "snapshot": "_t30_2300_亨克_2230_bijuu.json"
+     "ou_strength": "大小強",
+     "ou_strength_why": "|U_over|=0.186 → 強（顯示向；唔改方向）",
+     "u_over": -0.1856,
+     "snapshot": "_t15_2300_亨克_2245_bijuu.json"
     },
     {
      "match_key": "20261227_2300|埃及石油|埃及國家銀行",
@@ -240,7 +240,7 @@
      "ou_strength": "大小中",
      "ou_strength_why": "0.05≤|U_over|=0.077<0.08 → 中（有正式九尾；顯示向）",
      "u_over": -0.0767,
-     "snapshot": "_t30_2300_埃及石油_2230_bijuu.json"
+     "snapshot": "_t15_2300_埃及石油_2245_bijuu.json"
     },
     {
      "match_key": "20261227_2330|辛達卡拉|艾馬多拉",
@@ -254,16 +254,16 @@
      "sub": "細",
      "action": "條件維持",
      "cond_dir": "細",
-     "gap": -2.6013,
-     "sub_strength": "中",
+     "gap": -3.2239,
+     "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "馬會大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算中",
+     "text": "馬會大小球副方向（測試版）：細 2.5 · 條件維持 · 強弱試算強",
      "settle": null,
      "ou_strength": "大小強",
-     "ou_strength_why": "|U_over|=0.176 → 強（顯示向；唔改方向）",
-     "u_over": -0.1762,
-     "snapshot": "_t2h_2330_辛達卡拉_2125_bijuu.json"
+     "ou_strength_why": "grade 高敗；|U_over|=0.059 → 強（顯示向；唔改方向）",
+     "u_over": -0.0587,
+     "snapshot": "_t45_2330_辛達卡拉_2245_bijuu.json"
     },
     {
      "match_key": "20261227_2330|卡塔爾SC|烏姆沙拉爾",
@@ -286,7 +286,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "|U_over|=0.123 → 強（顯示向；唔改方向）",
      "u_over": -0.1229,
-     "snapshot": "_t2h_2330_卡塔爾SC_2125_bijuu.json"
+     "snapshot": "_t45_2330_卡塔爾SC_2245_bijuu.json"
     },
     {
      "match_key": "20261227_2330|艾塞利亞|穆艾塔羅",
@@ -309,7 +309,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 超高敗；|U_over|=0.142 → 強（顯示向；唔改方向）",
      "u_over": -0.1424,
-     "snapshot": "_t2h_2330_艾塞利亞_2125_bijuu.json"
+     "snapshot": "_t45_2330_艾塞利亞_2245_bijuu.json"
     },
     {
      "match_key": "20261228_0000|艾納斯|艾華斯爾",
