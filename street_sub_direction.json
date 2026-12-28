@@ -62,9 +62,9 @@
    "home": "云吉特",
    "away": "圣阿尔班斯",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 圣阿尔班斯 -0（跟原本全莊家方向）",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 云吉特 +0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -96,9 +96,9 @@
    "away": "维特利弗",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 维特利弗 +1（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -106,10 +106,10 @@
    "home": "南港队",
    "away": "切斯特",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 切斯特 -0.75（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -128,7 +128,7 @@
    "home": "史卡保罗夫",
    "away": "沃克索谱镇",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": "下盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 沃克索谱镇 -0（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -161,9 +161,9 @@
    "home": "奥特林查姆",
    "away": "巴洛",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 巴洛 -0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -185,8 +185,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 巴福特城 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 巴福特城 +0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -205,10 +205,10 @@
    "home": "布顿",
    "away": "雷德利费",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
+   "base_ud": "上盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 雷德利费 +0.75（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 雷德利费 +0.75（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -218,8 +218,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 索尔兹伯里FC +0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：下盤 索尔兹伯里FC +0.5（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -240,8 +240,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 哈伯勒镇 +0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 哈伯勒镇 +0.5（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -306,8 +306,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 法纳姆城 -0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：上盤 法纳姆城 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -316,8 +316,8 @@
    "away": "马科斯菲尔德",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 泰福特 -0.25（副方向正式規則·命中1）",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 马科斯菲尔德 +0.25（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -326,9 +326,9 @@
    "home": "牛津城",
    "away": "赫雷福德",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 牛津城 +0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -360,9 +360,9 @@
    "away": "特鲁罗城",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 特鲁罗城 -0.5（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -381,10 +381,10 @@
    "home": "莫雷坎比",
    "away": "海运联",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "base_ud": "下盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 莫雷坎比 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -1973,5 +1973,5 @@
   }
  ],
  "same_base": 103,
- "diff_base": 21
+ "diff_base": 23
 }
