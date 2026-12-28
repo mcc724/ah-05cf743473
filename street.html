@@ -6142,87 +6142,13 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 
 
-<!-- LIVE-BAI-START -->
 
-<style>
-.live-bai-chip { color:#f4f7fb !important; border-color:rgba(180,200,230,.7) !important; font-weight:700; }
-.live-bai-row { margin-top:4px; }
-</style>
-<script>
-(function () {
-  var page = document.body && document.body.getAttribute('data-page');
-  if (page !== 'street' && page !== 'paper_fb') return;
-  var DATA = null, pending = false;
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function keyOf(c) {
-    var h = c.querySelector('.teams .home'), a = c.querySelector('.teams .away');
-    if (!h || !a) return '';
-    return h.textContent.trim() + '|' + a.textContent.trim();
-  }
-  function apply() {
-    pending = false;
-    if (!DATA) return;
-    var cards = document.querySelectorAll('#board article.card');
-    cards.forEach(function (c) {
-      if (c.querySelector('.live-bai-row')) return;
-      var mid = keyOf(c);
-      if (!mid) return;
-      var r = DATA.matches ? DATA.matches[mid] : null;
-      if (!r) return;
-      var lab = String(r.label || '白　未能計');
-      if (lab.indexOf('白') === 0 && lab.indexOf('白（live）') !== 0) lab = '白（live）' + lab.slice(1);
-      var books = (r.books_open || []).join('、');
-      var tip = 'live 白：六莊各自規則庫定方向，再多數決。有開盤：' + books;
-      var row = document.createElement('div');
-      row.className = 'live-bai-row';
-      row.innerHTML = '<span class="chip live-bai-chip" title="' + esc(tip) + '">' + esc(lab) + '</span>';
-      var anchor = c.querySelector('.block') || c.querySelector('.teams');
-      if (anchor && anchor.nextSibling) c.insertBefore(row, anchor.nextSibling);
-      else if (anchor) c.appendChild(row);
-      else c.appendChild(row);
-    });
-  }
-  function schedule() { if (pending) return; pending = true; setTimeout(apply, 80); }
-  fetch('live_bai.json?t=' + Date.now(), {cache:'no-store'}).then(function (r) { return r.json(); }).then(function (j) {
-    DATA = j; apply();
-    var board = document.getElementById('board');
-    if (board) new MutationObserver(schedule).observe(board, {childList:true, subtree:true});
-  }).catch(function () {});
-})();
-</script>
-<!-- LIVE-BAI-END -->
-<!-- STREET-SUB-START -->
-<script>
-(function(){
-  var DATA=null;
-  function findRow(txt){
-    if(!DATA) return null;
-    txt=String(txt||'').replace(/\s+/g,'');
-    for (var i=0;i<DATA.rows.length;i++){
-      var r=DATA.rows[i];
-      if(r.home && r.away && txt.indexOf(String(r.home).replace(/\s+/g,''))>=0 && txt.indexOf(String(r.away).replace(/\s+/g,''))>=0) return r;
-    }
-    return null;
-  }
-  function apply(){
-    if(!DATA) return;
-    document.querySelectorAll('article.card, .street-tips li, table tbody tr').forEach(function(card){
-      var old=card.querySelector('[data-streetsub]'); if(old) old.remove();
-      var r=findRow(card.textContent);
-      if(!r) return;
-      var el=document.createElement('div');
-      el.setAttribute('data-streetsub','1');
-      el.style.cssText='font-size:12px;line-height:1.3;margin:2px 0;color:#9ad0ff;';
-      el.textContent=r.text;
-      card.appendChild(el);
-    });
-  }
-  function load(){ fetch('street_sub_direction.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){}); }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
-  setInterval(load, 60000);
-})();
-</script>
-<!-- STREET-SUB-END -->
+
+
+
+
+
+
 <!-- FORMAL-RULES-START -->
 <script>
 (function(){
@@ -6294,5 +6220,92 @@ li.flip-live { background:rgba(255,77,79,.10); }
 })();
 </script>
 <!-- FORMAL-RULES-END -->
+
+
+
+
+
+<!-- LIVE-BAI-START -->
+
+<style>
+.live-bai-chip { color:#f4f7fb !important; border-color:rgba(180,200,230,.7) !important; font-weight:700; }
+.live-bai-row { margin-top:4px; }
+</style>
+<script>
+(function () {
+  var page = document.body && document.body.getAttribute('data-page');
+  if (page !== 'street' && page !== 'paper_fb') return;
+  var DATA = null, pending = false;
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function keyOf(c) {
+    var h = c.querySelector('.teams .home'), a = c.querySelector('.teams .away');
+    if (!h || !a) return '';
+    return h.textContent.trim() + '|' + a.textContent.trim();
+  }
+  function apply() {
+    pending = false;
+    if (!DATA) return;
+    var cards = document.querySelectorAll('#board article.card');
+    cards.forEach(function (c) {
+      if (c.querySelector('.live-bai-row')) return;
+      var mid = keyOf(c);
+      if (!mid) return;
+      var r = DATA.matches ? DATA.matches[mid] : null;
+      if (!r) return;
+      var lab = String(r.label || '白　未能計');
+      if (lab.indexOf('白') === 0 && lab.indexOf('白（live）') !== 0) lab = '白（live）' + lab.slice(1);
+      var books = (r.books_open || []).join('、');
+      var tip = 'live 白：六莊各自規則庫定方向，再多數決。有開盤：' + books;
+      var row = document.createElement('div');
+      row.className = 'live-bai-row';
+      row.innerHTML = '<span class="chip live-bai-chip" title="' + esc(tip) + '">' + esc(lab) + '</span>';
+      var anchor = c.querySelector('.block') || c.querySelector('.teams');
+      if (anchor && anchor.nextSibling) c.insertBefore(row, anchor.nextSibling);
+      else if (anchor) c.appendChild(row);
+      else c.appendChild(row);
+    });
+  }
+  function schedule() { if (pending) return; pending = true; setTimeout(apply, 80); }
+  fetch('live_bai.json?t=' + Date.now(), {cache:'no-store'}).then(function (r) { return r.json(); }).then(function (j) {
+    DATA = j; apply();
+    var board = document.getElementById('board');
+    if (board) new MutationObserver(schedule).observe(board, {childList:true, subtree:true});
+  }).catch(function () {});
+})();
+</script>
+<!-- LIVE-BAI-END -->
+
+<!-- STREET-SUB-START -->
+<script>
+(function(){
+  var DATA=null;
+  function findRow(txt){
+    if(!DATA) return null;
+    txt=String(txt||'').replace(/\s+/g,'');
+    for (var i=0;i<DATA.rows.length;i++){
+      var r=DATA.rows[i];
+      if(r.home && r.away && txt.indexOf(String(r.home).replace(/\s+/g,''))>=0 && txt.indexOf(String(r.away).replace(/\s+/g,''))>=0) return r;
+    }
+    return null;
+  }
+  function apply(){
+    if(!DATA) return;
+    document.querySelectorAll('article.card, .street-tips li, table tbody tr').forEach(function(card){
+      var old=card.querySelector('[data-streetsub]'); if(old) old.remove();
+      var r=findRow(card.textContent);
+      if(!r) return;
+      var el=document.createElement('div');
+      el.setAttribute('data-streetsub','1');
+      el.style.cssText='font-size:12px;line-height:1.3;margin:2px 0;color:#9ad0ff;';
+      el.textContent=r.text;
+      card.appendChild(el);
+    });
+  }
+  function load(){ fetch('street_sub_direction.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){}); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- STREET-SUB-END -->
 </body>
 </html>
