@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-29T00:22:37+08:00",
- "computed_at_hkt": "2026-12-28 16:23:34 HKT",
+ "board_updated_at": "2026-12-29T00:45:59+08:00",
+ "computed_at_hkt": "2026-12-28 16:47:26 HKT",
  "rows": [
   {
    "id": "726845",
@@ -38,7 +38,7 @@
    "base_side": null,
    "status": "觸發",
    "pick": "下盤 學生中心 +1",
-   "text": "籃球讓分副方向：下盤 學生中心 +1（無底跨聯賽補方向·命中1）",
+   "text": "籃球讓分副方向：下盤 學生中心 +1（無底跨聯賽補方向·命中2）",
    "why": "無底而跨聯賽加分形成方向",
    "action": "無底跨聯賽補方向",
    "pick_ud": "下盤"
@@ -50,16 +50,15 @@
    "home": "查隆薩尼",
    "away": "裏昂",
    "model": "現行籃球讓分支線",
-   "line": 3.5,
+   "line": 3.0,
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "pick_ud": "上盤"
+   "action": "無底"
   },
   {
    "id": "733803",
@@ -5789,7 +5788,7 @@
   "rule_batch": "籃球無底跨聯賽補方向"
  },
  "formal_overlay": {
-  "old_crossleague_filled_no_base": 18,
+  "old_crossleague_filled_no_base": 17,
   "old_crossleague_rules": 27
  }
 }
