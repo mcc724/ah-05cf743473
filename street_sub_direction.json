@@ -51,7 +51,7 @@
    "home": "婆罗洲FC",
    "away": "马都拉联",
    "kickoff_hkt": "2026-12-28 20:00 HKT",
-   "base_ud": null,
+   "base_ud": "上盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 婆罗洲FC -1（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -85,9 +85,9 @@
    "away": "博雷汉姆",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 侯恩乔奇 +1（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -161,7 +161,7 @@
    "home": "奥特林查姆",
    "away": "巴洛",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
+   "base_ud": null,
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 巴洛 -0（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -205,10 +205,10 @@
    "home": "布顿",
    "away": "雷德利费",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
+   "base_ud": "上盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 雷德利费 +0.75（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 雷德利费 +0.75（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -238,10 +238,10 @@
    "home": "斯伯丁",
    "away": "哈伯勒镇",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
+   "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 哈伯勒镇 +0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 哈伯勒镇 +0.5（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -458,9 +458,9 @@
    "home": "麦德黑联",
    "away": "沃尔顿赫咸",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 沃尔顿赫咸 +0.75（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -491,7 +491,7 @@
    "home": "馬里迪莫",
    "away": "布拉加",
    "kickoff_hkt": "2026-12-29 02:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": "下盤",
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 馬里迪莫 +0.75（副方向正式規則·命中2）",
    "paper_hits": 2,
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 98,
- "diff_base": 25
+ "same_base": 100,
+ "diff_base": 24
 }

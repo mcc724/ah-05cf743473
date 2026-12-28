@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 17:05:33 HKT",
- "board_updated_at_hkt": "2026-12-28 17:04:38 HKT",
+ "computed_at_hkt": "2026-12-28 17:26:41 HKT",
+ "board_updated_at_hkt": "2026-12-28 17:25:23 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -456,7 +456,7 @@
      "kickoff_hkt": "2026-12-30 04:45 HKT",
      "finished": false,
      "base_side": null,
-     "base_line": null,
+     "base_line": 3.25,
      "base_text": null,
      "sub": null,
      "action": "底無方向",
@@ -469,8 +469,8 @@
      "settle": null,
      "ou_strength": "未能計算",
      "ou_strength_why": "無正式九尾方向",
-     "u_over": null,
-     "snapshot": null
+     "u_over": -0.089,
+     "snapshot": "_48h_賓菲加_士砵亭_bijuu.json"
     },
     {
      "match_key": "20261228_0300|水晶宮|阿仙奴",
@@ -2266,11 +2266,11 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": 0.3842,
-     "sub_strength": "中",
+     "gap": 0.2844,
+     "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算中",
+     "text": "全莊家大小球副方向（測試版）：大 2.5 · 條件翻邊 · 強弱試算弱",
      "settle": null,
      "formal_hits": 0
     },
@@ -2323,14 +2323,14 @@
      "base_side": "細",
      "base_line": 3.0,
      "base_text": "細 3",
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": "細",
+     "action": "條件維持",
      "cond_dir": "細",
-     "gap": -1.7685,
+     "gap": -1.8981,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算強",
      "settle": null,
      "formal_hits": 1
     },
@@ -2783,16 +2783,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "細",
-     "action": "正式規則形成方向",
-     "cond_dir": "細",
-     "gap": -0.5079,
+     "sub": "大",
+     "action": "條件翻邊",
+     "cond_dir": "大",
+     "gap": 0.4188,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|禾京|耶奥维尔",
@@ -2806,13 +2806,13 @@
      "sub": "細",
      "action": "條件維持",
      "cond_dir": "細",
-     "gap": -1.2895,
+     "gap": -1.1004,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3 · 條件維持 · 強弱試算強",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|维斯顿|特鲁罗城",
@@ -2924,15 +2924,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "大",
-     "action": "正式規則形成方向",
-     "cond_dir": "細",
-     "gap": -0.139,
+     "action": "條件翻邊",
+     "cond_dir": "大",
+     "gap": -0.301,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算弱",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|达根汉姆|梅德斯托联",
