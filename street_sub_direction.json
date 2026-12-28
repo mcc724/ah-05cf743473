@@ -41,9 +41,9 @@
    "away": "培斯塔坦格朗",
    "kickoff_hkt": "2026-12-28 16:30 HKT",
    "base_ud": "上盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 培斯塔坦格朗 -0.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -51,10 +51,10 @@
    "home": "婆罗洲FC",
    "away": "马都拉联",
    "kickoff_hkt": "2026-12-28 20:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": null,
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 婆罗洲FC -0.75（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：上盤 婆罗洲FC -1（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -62,9 +62,9 @@
    "home": "云吉特",
    "away": "圣阿尔班斯",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 云吉特 +0（跟原本全莊家方向）",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 圣阿尔班斯 -0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -73,10 +73,10 @@
    "home": "伍斯特",
    "away": "哈索威",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 伍斯特 -0.5（跟原本全莊家方向）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -84,9 +84,9 @@
    "home": "侯恩乔奇",
    "away": "博雷汉姆",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 博雷汉姆 -1（副方向正式規則·命中1）",
+   "base_ud": null,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 侯恩乔奇 +1（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -97,7 +97,7 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 克雷 -1.25（跟原本全莊家方向）",
+   "text": "全莊家副方向：上盤 克雷 -1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -205,7 +205,7 @@
    "home": "布顿",
    "away": "雷德利费",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": null,
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 雷德利费 +0.75（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -238,10 +238,10 @@
    "home": "斯伯丁",
    "away": "哈伯勒镇",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "下盤",
+   "base_ud": null,
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 哈伯勒镇 +0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 哈伯勒镇 +0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -306,8 +306,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 法纳姆城 -0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 法纳姆城 -0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -361,8 +361,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 维斯顿 +0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 维斯顿 +0.5（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -370,10 +370,10 @@
    "home": "艾古納",
    "away": "加斯馬哈拉",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
+   "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 加斯馬哈拉 -0（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 加斯馬哈拉 -0（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -394,8 +394,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 格茨海德 +1.5（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：下盤 格茨海德 +1.5（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -481,9 +481,9 @@
    "away": "亞歷山大港聯",
    "kickoff_hkt": "2026-12-29 02:00 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 亞歷山大港聯 +1.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -491,7 +491,7 @@
    "home": "馬里迪莫",
    "away": "布拉加",
    "kickoff_hkt": "2026-12-29 02:00 HKT",
-   "base_ud": "下盤",
+   "base_ud": "上盤",
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 馬里迪莫 +0.75（副方向正式規則·命中2）",
    "paper_hits": 2,
@@ -516,7 +516,7 @@
    "base_ud": "下盤",
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 國民隊 +2.5（跟原本全莊家方向）",
-   "paper_hits": 1,
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -669,7 +669,7 @@
    "kickoff_hkt": "2026-12-30 03:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 熱刺 +0（跟原本全莊家方向）",
+   "text": "全莊家副方向：下盤 熱刺 +0.25（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -691,8 +691,8 @@
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 林肯城 +0.25（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：下盤 林肯城 +0.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -767,9 +767,9 @@
    "away": "布拉德福德",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": null,
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 布拉德福德 -0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 布莱克浦 +0.5（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -834,8 +834,8 @@
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 米尔顿凯恩斯 +0.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 米尔顿凯恩斯 +0.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -844,9 +844,9 @@
    "away": "奥德汉姆",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": null,
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 格林斯比 -0.75（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 奥德汉姆 +0.75（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -855,9 +855,9 @@
    "away": "切斯特菲尔德",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 切斯特菲尔德 -0（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -866,8 +866,8 @@
    "away": "狼队",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 沃特福德 +1（副方向正式規則·命中1）",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 狼队 -1（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -910,9 +910,9 @@
    "away": "朴茨茅斯",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 朴茨茅斯 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -944,8 +944,8 @@
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 纽波特 -0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：上盤 纽波特 -0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -1010,8 +1010,8 @@
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 诺维奇 -1（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：上盤 诺维奇 -1（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -1054,8 +1054,8 @@
    "kickoff_hkt": "2026-12-30 04:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 伯明翰 -0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：上盤 伯明翰 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -1086,9 +1086,9 @@
    "away": "曼城",
    "kickoff_hkt": "2026-12-30 04:15 HKT",
    "base_ud": "上盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 愛華頓 +0.75（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 曼城 -1（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -1973,5 +1973,5 @@
   }
  ],
  "same_base": 98,
- "diff_base": 27
+ "diff_base": 25
 }
