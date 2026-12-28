@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 11:45:25 HKT",
- "board_updated_at_hkt": "2026-12-28 11:44:14 HKT",
+ "computed_at_hkt": "2026-12-28 12:05:35 HKT",
+ "board_updated_at_hkt": "2026-12-28 12:04:15 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -24,16 +24,16 @@
      "sub": "細",
      "action": "條件翻邊",
      "cond_dir": "細",
-     "gap": -1.5432,
+     "gap": -1.2213,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "馬會大小球副方向（測試版）：細 2.5 · 條件翻邊 · 強弱試算弱",
      "settle": null,
-     "ou_strength": "大小強",
-     "ou_strength_why": "|U_over|=0.095 → 強（顯示向；唔改方向）",
-     "u_over": -0.095,
-     "snapshot": "_12h_西悉尼流浪者女足_坎培拉聯女足_bijuu.json"
+     "ou_strength": "大小中",
+     "ou_strength_why": "0.05≤|U_over|=0.051<0.08 → 中（有正式九尾；顯示向）",
+     "u_over": 0.0514,
+     "snapshot": "_t2h_1400_西悉尼流浪者女足_1155_bijuu.json"
     },
     {
      "match_key": "20261228_1600|FC悉尼|FC麥克阿瑟",
