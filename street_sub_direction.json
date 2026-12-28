@@ -470,9 +470,9 @@
    "away": "佩特捷德",
    "kickoff_hkt": "2026-12-29 02:00 HKT",
    "base_ud": null,
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 佩特捷德 -0（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -689,10 +689,10 @@
    "home": "伯恩利",
    "away": "林肯城",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
-   "base_ud": "下盤",
+   "base_ud": null,
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 林肯城 +0.25（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：下盤 林肯城 +0.25（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 103,
+ "same_base": 102,
  "diff_base": 25
 }

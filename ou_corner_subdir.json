@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 23:55:09 HKT",
- "board_updated_at_hkt": "2026-12-28 23:53:37 HKT",
+ "computed_at_hkt": "2026-12-29 00:23:33 HKT",
+ "board_updated_at_hkt": "2026-12-29 00:20:24 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -139,16 +139,16 @@
      "sub": "細",
      "action": "條件翻邊",
      "cond_dir": "細",
-     "gap": -2.4274,
+     "gap": -2.3477,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "馬會大小球副方向（測試版）：細 2.25 · 條件翻邊 · 強弱試算中",
      "settle": null,
      "ou_strength": "大小弱",
-     "ou_strength_why": "|U_over|=0.028<0.05 → 弱（顯示向；唔隱藏）",
-     "u_over": -0.0282,
-     "snapshot": "_12h_奧林比亞艾卡納_佩特捷德_bijuu.json"
+     "ou_strength_why": "|U_over|=0.022<0.05 → 弱（顯示向；唔隱藏）",
+     "u_over": -0.0219,
+     "snapshot": "_t2h_0200_奧林比亞艾卡納_2355_bijuu.json"
     },
     {
      "match_key": "20261229_0200|艾阿里|亞歷山大港聯",
@@ -171,7 +171,7 @@
      "ou_strength": "大小中",
      "ou_strength_why": "0.05≤|U_over|=0.054<0.08 → 中（有正式九尾；顯示向）",
      "u_over": -0.0536,
-     "snapshot": "_12h_艾阿里_亞歷山大港聯_bijuu.json"
+     "snapshot": "_t2h_0200_艾阿里_2356_bijuu.json"
     },
     {
      "match_key": "20261229_0245|基維辛迪|阿洛卡",
@@ -3083,16 +3083,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "細",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 04:45 HKT|波圖|國民隊",
