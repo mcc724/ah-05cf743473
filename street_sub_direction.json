@@ -74,8 +74,8 @@
    "away": "哈索威",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 伍斯特 -0.25（副方向正式規則·命中1）",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 哈索威 +0.25（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -108,8 +108,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 切斯特 -0.75（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：上盤 切斯特 -0.75（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 106,
- "diff_base": 18
+ "same_base": 105,
+ "diff_base": 19
 }

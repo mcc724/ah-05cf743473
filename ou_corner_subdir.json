@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 20:23:22 HKT",
- "board_updated_at_hkt": "2026-12-28 20:21:52 HKT",
+ "computed_at_hkt": "2026-12-28 20:34:22 HKT",
+ "board_updated_at_hkt": "2026-12-28 20:32:00 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -423,7 +423,7 @@
      "settle": null,
      "ou_strength": "未能計算",
      "ou_strength_why": "無正式九尾方向",
-     "u_over": -0.0429,
+     "u_over": -0.1036,
      "snapshot": "_48h_熱刺_白禮頓_bijuu.json"
     },
     {
@@ -2326,8 +2326,8 @@
      "sub": "大",
      "action": "正式規則形成方向",
      "cond_dir": "細",
-     "gap": -1.7564,
-     "sub_strength": "強",
+     "gap": -0.1653,
+     "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
@@ -2463,16 +2463,16 @@
      "base_side": "細",
      "base_line": 2.75,
      "base_text": "細 2.75",
-     "sub": "大",
+     "sub": "細",
      "action": "正式規則形成方向",
      "cond_dir": "大",
-     "gap": 0.3775,
-     "sub_strength": "中",
+     "gap": 1.0023,
+     "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中4",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 4
     },
     {
      "match_key": "2026-12-28 23:00 HKT|富莫咸普顿|希美咸史特城",
@@ -2966,7 +2966,7 @@
      "sub": "大",
      "action": "正式規則形成方向",
      "cond_dir": "大",
-     "gap": 1.2624,
+     "gap": 1.002,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
