@@ -503,9 +503,9 @@
    "away": "阿洛卡",
    "kickoff_hkt": "2026-12-29 02:45 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 阿洛卡 +0.25（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 基維辛迪 -0.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -513,10 +513,10 @@
    "home": "波圖",
    "away": "國民隊",
    "kickoff_hkt": "2026-12-29 04:45 HKT",
-   "base_ud": null,
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 波圖 -2.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 國民隊 +2.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -592,8 +592,8 @@
    "kickoff_hkt": "2026-12-30 02:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 布力般流浪 +0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：下盤 布力般流浪 +0.75（跟原本全莊家方向）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -613,9 +613,9 @@
    "away": "索莫哈",
    "kickoff_hkt": "2026-12-30 02:00 HKT",
    "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 澤德FC -0.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -634,10 +634,10 @@
    "home": "AC卡薩比亞",
    "away": "法馬利卡奧",
    "kickoff_hkt": "2026-12-30 02:45 HKT",
-   "base_ud": null,
+   "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 AC卡薩比亞 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 AC卡薩比亞 +0（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -658,8 +658,8 @@
    "kickoff_hkt": "2026-12-30 03:30 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 列斯聯 -0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：上盤 列斯聯 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -691,8 +691,8 @@
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 林肯城 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 林肯城 +0.25（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -768,8 +768,8 @@
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "上盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 布莱克浦 +0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 布莱克浦 +0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -866,9 +866,9 @@
    "away": "狼队",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 狼队 -1（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 沃特福德 +1（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 101,
+ "same_base": 103,
  "diff_base": 25
 }
