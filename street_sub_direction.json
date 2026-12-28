@@ -218,8 +218,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 索尔兹伯里FC +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 索尔兹伯里FC +0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -339,8 +339,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 南安联 -0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "text": "全莊家副方向：上盤 南安联 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -415,9 +415,9 @@
    "away": "史洛治",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 史洛治 +0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 车斯曼 -0.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -493,7 +493,7 @@
    "kickoff_hkt": "2026-12-29 02:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 馬里迪莫 +1（跟原本全莊家方向）",
+   "text": "全莊家副方向：下盤 馬里迪莫 +0.75（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -514,9 +514,9 @@
    "away": "國民隊",
    "kickoff_hkt": "2026-12-29 04:45 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 國民隊 +2.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 波圖 -2.5（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -734,9 +734,9 @@
    "away": "巴尼特",
    "kickoff_hkt": "2026-12-30 03:45 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 吉林汉姆 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -945,7 +945,7 @@
    "base_ud": "上盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 纽波特 -0.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 105,
- "diff_base": 19
+ "same_base": 103,
+ "diff_base": 21
 }
