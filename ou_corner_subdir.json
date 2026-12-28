@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 22:06:46 HKT",
- "board_updated_at_hkt": "2026-12-28 22:05:51 HKT",
+ "computed_at_hkt": "2026-12-28 22:26:53 HKT",
+ "board_updated_at_hkt": "2026-12-28 22:25:39 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -79,7 +79,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 高敗 → 強（顯示向；唔改方向）",
      "u_over": null,
-     "snapshot": "_t2h_2300_艾古納_2055_bijuu.json"
+     "snapshot": "_t45_2300_艾古納_2215_bijuu.json"
     },
     {
      "match_key": "20261228_2300|阿拉伯建築|阿布基爾化工",
@@ -102,7 +102,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.022<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": 0.0218,
-     "snapshot": "_t2h_2300_阿拉伯建築_2056_bijuu.json"
+     "snapshot": "_t45_2300_阿拉伯建築_2215_bijuu.json"
     },
     {
      "match_key": "20261229_0200|馬里迪莫|布拉加",
@@ -2324,15 +2324,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "大",
-     "action": "正式規則形成方向",
-     "cond_dir": "細",
-     "gap": -0.1653,
+     "action": "條件翻邊",
+     "cond_dir": "大",
+     "gap": -0.2842,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算弱",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|克雷|维特利弗",
@@ -2384,15 +2384,15 @@
      "base_line": 3.0,
      "base_text": "細 3",
      "sub": "大",
-     "action": "正式規則形成方向",
-     "cond_dir": "細",
-     "gap": -0.139,
+     "action": "條件翻邊",
+     "cond_dir": "大",
+     "gap": -0.3394,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：大 3 · 條件翻邊 · 強弱試算弱",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|史卡保罗夫|沃克索谱镇",
@@ -2465,14 +2465,14 @@
      "base_text": "細 2.75",
      "sub": "細",
      "action": "正式規則形成方向",
-     "cond_dir": "大",
-     "gap": 1.0023,
-     "sub_strength": "強",
+     "cond_dir": "細",
+     "gap": -0.3756,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中4",
+     "text": "全莊家大小球副方向（測試版）：細 2.75 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 4
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-28 23:00 HKT|富莫咸普顿|希美咸史特城",
@@ -2563,16 +2563,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-28 23:00 HKT|托顿|法保罗夫",
@@ -2583,14 +2583,14 @@
      "base_side": "大",
      "base_line": 3.25,
      "base_text": "大 3.25",
-     "sub": "大",
+     "sub": "細",
      "action": "正式規則形成方向",
      "cond_dir": "大",
-     "gap": 0.728,
-     "sub_strength": "中",
+     "gap": 1.1719,
+     "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.25 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：細 3.25 · 正式規則·命中2",
      "settle": null,
      "formal_hits": 2
     },
@@ -2663,16 +2663,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
+     "sub": "細",
      "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中3",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 3
     },
     {
      "match_key": "2026-12-28 23:00 HKT|汉德尼斯佛|切奥尔雷",
@@ -2703,16 +2703,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|法纳姆城|杜金",
@@ -2786,13 +2786,13 @@
      "sub": "大",
      "action": "正式規則形成方向",
      "cond_dir": "大",
-     "gap": 0.2278,
+     "gap": 0.3601,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-28 23:00 HKT|禾京|耶奥维尔",
@@ -2803,14 +2803,14 @@
      "base_side": "細",
      "base_line": 3.0,
      "base_text": "細 3",
-     "sub": "大",
+     "sub": "細",
      "action": "正式規則形成方向",
      "cond_dir": "細",
-     "gap": -1.0644,
+     "gap": -1.1072,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：細 3 · 正式規則·命中1",
      "settle": null,
      "formal_hits": 1
     },
@@ -2886,7 +2886,7 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": 0.4779,
+     "gap": 0.5778,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
@@ -3003,16 +3003,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-29 02:00 HKT|奧林比亞艾卡納|佩特捷德",
