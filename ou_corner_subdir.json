@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-29 01:39:41 HKT",
- "board_updated_at_hkt": "2026-12-29 01:38:32 HKT",
+ "computed_at_hkt": "2026-12-29 01:53:58 HKT",
+ "board_updated_at_hkt": "2026-12-29 01:52:51 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -148,7 +148,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.028<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": -0.0282,
-     "snapshot": "_t30_0200_奧林比亞艾卡納_0130_bijuu.json"
+     "snapshot": "_t15_0200_奧林比亞艾卡納_0145_bijuu.json"
     },
     {
      "match_key": "20261229_0200|艾阿里|亞歷山大港聯",
@@ -3189,16 +3189,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 02:45 HKT|基維辛迪|阿洛卡",
@@ -3229,16 +3229,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 16:45 HKT|墨爾本勝利|威靈頓鳳凰",
