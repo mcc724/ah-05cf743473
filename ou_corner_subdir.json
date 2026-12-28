@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-29 01:58:13 HKT",
- "board_updated_at_hkt": "2026-12-29 01:55:28 HKT",
+ "computed_at_hkt": "2026-12-29 02:05:55 HKT",
+ "board_updated_at_hkt": "2026-12-29 02:03:51 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -182,19 +182,19 @@
      "base_side": "大",
      "base_line": 2.25,
      "base_text": "大 2.25",
-     "sub": "細",
-     "action": "條件翻邊",
-     "cond_dir": "細",
-     "gap": -1.835,
-     "sub_strength": "中",
+     "sub": "大",
+     "action": "條件維持",
+     "cond_dir": "大",
+     "gap": -1.3759,
+     "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "馬會大小球副方向（測試版）：細 2.25 · 條件翻邊 · 強弱試算中",
+     "text": "馬會大小球副方向（測試版）：大 2.25 · 條件維持 · 強弱試算弱",
      "settle": null,
-     "ou_strength": "大小中",
-     "ou_strength_why": "0.05≤|U_over|=0.076<0.08 → 中（有正式九尾；顯示向）",
-     "u_over": -0.0758,
-     "snapshot": "_t2h_0245_基維辛迪_0040_bijuu.json"
+     "ou_strength": "大小強",
+     "ou_strength_why": "|U_over|=0.102 → 強（顯示向；唔改方向）",
+     "u_over": -0.102,
+     "snapshot": "_t45_0245_基維辛迪_0159_bijuu.json"
     },
     {
      "match_key": "20261229_0445|波圖|國民隊",
