@@ -6138,5 +6138,240 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 })();
 </script>
+
+<!-- HKJC-SUBDIR-START -->
+
+<script>
+(function(){
+  var PAGE = document.body.getAttribute('data-page') || 'ah';
+  if (PAGE !== 'ah' && PAGE !== 'ah_hist') return;
+  var DATA = null, busy = false;
+  function norm(s){ return String(s || '').replace(/\s+/g, ' ').trim(); }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function shortText(r){
+    var tail = (r.settle && r.settle.result_zh) ? (' · ' + r.settle.result_zh) : '';
+    var sig = r.strength ? (' · ' + r.strength) : '';
+    if (r.status === '觸發') return '馬會讓球副方向：' + r.pick + sig + tail;
+    if (r.status === '未有方向') return '馬會讓球副方向：未有方向';
+    if (r.status === '未能計算') return '馬會讓球副方向：未能計算';
+    return '馬會讓球副方向：' + (r.pick || r.status || '—');
+  }
+  function findRow(txt){
+    if (!DATA) return null;
+    txt = norm(txt);
+    for (var i = 0; i < DATA.rows.length; i++){
+      var r = DATA.rows[i];
+      var t2 = txt.replace(/\s+/g, '');
+      if (r.home && r.away && t2.indexOf(norm(r.home).replace(/\s+/g, '') + 'vs' + norm(r.away).replace(/\s+/g, '')) >= 0) return r;
+    }
+    return null;
+  }
+  function mk(r, quick){
+    var el = document.createElement('div');
+    el.className = 'hkjc-subdir' + (r.status === '觸發' ? ' on' : '');
+    el.setAttribute('data-subdir', '1');
+    el.style.cssText = 'font-size:' + (quick ? '11px' : '12px') + ';line-height:1.3;margin:2px 0;' + (quick ? 'display:block;' : '') +
+      (r.status === '觸發' ? 'color:#7dffa3;font-weight:600;' : 'color:#d5deea;');
+    el.innerHTML = shortText(r);
+    if (!quick && r.status === '觸發') el.innerHTML += '<small style="opacity:.7;font-weight:400"> · 鹿鳴支線</small>';
+    return el;
+  }
+  function apply(){
+    if (!DATA || busy) return;
+    busy = true;
+    try {
+      document.querySelectorAll('article.card').forEach(function(card){
+        var old = card.querySelector('[data-subdir]');
+        if (old) old.remove();
+        var t = card.querySelector('.teams') || card;
+        var r = findRow(t.textContent);
+        if (!r) return;
+        var anchor = card.querySelector('.teams');
+        var el = mk(r, false);
+        if (anchor && anchor.parentNode === card) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+      });
+      document.querySelectorAll('.street-tips li').forEach(function(li){
+        var old = li.querySelector('[data-subdir]');
+        if (old) old.remove();
+        var a = li.querySelector('a') || li;
+        var r = findRow(a.textContent);
+        if (!r) return;
+        a.appendChild(mk(r, true));
+      });
+      var ov = document.getElementById('sjOverlay');
+      if (ov && ov.classList.contains('on')) {
+        var ttl = ov.querySelector('.sj-ttl');
+        var title = ttl ? ttl.textContent : '';
+        if (title.indexOf('馬會主方向') >= 0) {
+          ov.querySelectorAll('table.sj-t tbody tr').forEach(function(tr){
+            if (tr.classList.contains('sj-sec')) return;
+            var old = tr.querySelector('[data-subdir]');
+            if (old) old.remove();
+            var cells = tr.children;
+            if (!cells || cells.length < 3) return;
+            var r = findRow(cells[2].textContent);
+            if (!r) return;
+            var el = mk(r, true);
+            el.style.color = r.status === '觸發' ? '#7dffa3' : '#d5deea';
+            el.style.whiteSpace = 'normal';
+            cells[2].appendChild(el);
+          });
+        }
+      }
+
+      var stats = document.querySelector('.stats');
+      if (stats && DATA) {
+        var box = document.getElementById('subdirWinRateWrap');
+        if (!box) {
+          box = document.createElement('div');
+          box.className = 'stat wr';
+          box.id = 'subdirWinRateWrap';
+          stats.appendChild(box);
+        }
+        var dayRows = (DATA.rows || []).filter(function(r){ return r.finished; });
+        var trig = dayRows.filter(function(r){ return r.status === '觸發'; });
+        var settled = trig.filter(function(r){ return r.settle && r.settle.result && r.settle.result !== 'push'; });
+        var wins = 0, pnl = 0, pn = 0;
+        settled.forEach(function(r){
+          if (r.settle.result === 'win' || r.settle.result === 'half_win') wins += 1;
+          if (r.settle.profit != null) { pnl += Number(r.settle.profit); pn += 1; }
+        });
+        var body;
+        if (!settled.length) body = '觸發 ' + trig.length + ' 場<br><span class="sub">勝率未能計算</span>';
+        else {
+          var pct = Math.round(wins * 1000 / settled.length) / 10;
+          var roi = pn ? (' · ROI ' + (pnl >= 0 ? '+' : '') + Math.round(pnl * 1000 / pn) / 10 + '%') : '';
+          body = wins + '/' + settled.length + '（' + pct + '%）' + roi;
+        }
+        var html = '<span class="lab">馬會讓球副方向已完場勝率</span><b>' + body + '</b><span class="sub">鹿鳴支線 · 分數差距強弱試算</span>';
+        if (box.innerHTML !== html) box.innerHTML = html;
+      }
+    } finally { busy = false; }
+  }
+  function load(){
+    fetch('hkjc_sub_direction.json?t=' + Date.now(), {cache: 'no-store'}).then(function(x){ return x.json(); }).then(function(j){ DATA = j; apply(); }).catch(function(){});
+  }
+  function start(){
+    load();
+    var mo = new MutationObserver(function(){
+      if (busy) return;
+      mo.disconnect();
+      try { apply(); }
+      finally { mo.observe(document.body, {childList: true, subtree: true}); }
+    });
+    mo.observe(document.body, {childList: true, subtree: true});
+    setInterval(load, 60000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+<!-- HKJC-SUBDIR-END -->
+<!-- FUSION-START -->
+<script>
+(function(){
+  var DATA=null, busy=false;
+  function findRow(txt){
+    if(!DATA) return null;
+    txt=String(txt||'').replace(/\s+/g,'');
+    for (var i=0;i<DATA.rows.length;i++){
+      var r=DATA.rows[i];
+      if(r.home && r.away && txt.indexOf(String(r.home).replace(/\s+/g,''))>=0 && txt.indexOf(String(r.away).replace(/\s+/g,''))>=0) return r;
+    }
+    return null;
+  }
+  function apply(){
+    if(!DATA||busy) return; busy=true;
+    try{
+      document.querySelectorAll('article.card').forEach(function(card){
+        var old=card.querySelector('[data-fusion]'); if(old) old.remove();
+        var r=findRow((card.querySelector('.teams')||card).textContent);
+        if(!r) return;
+        var el=document.createElement('div');
+        el.setAttribute('data-fusion','1');
+        el.style.cssText='font-size:12px;line-height:1.3;margin:2px 0;color:#ffd27d;font-weight:600;';
+        el.textContent=r.text||'最終讓球版：未有方向';
+        var anchor=card.querySelector('[data-subdir]') || card.querySelector('.teams');
+        if(anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+      });
+    } finally { busy=false; }
+  }
+  function load(){ fetch('final_handicap_fusion.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){}); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- FUSION-END -->
+<!-- FORMAL-RULES-START -->
+<script>
+(function(){
+  var DATA=null, busy=false;
+  function norm(s){ return String(s||'').replace(/\s+/g,''); }
+  function page(){ return document.body.getAttribute('data-page') || ''; }
+  function rowsFor(){
+    if(!DATA) return [];
+    var p=page();
+    var map={
+      ah:['測試版馬會讓球','加權版分數版','木葉·乙','最終版讓球揀選','馬會副方向'],
+      street:['測試版全莊家讓球','白','佐助','卡卡西','共識六莊','全莊家副方向'],
+      street_hist:['測試版全莊家讓球','白','佐助','卡卡西','共識六莊','全莊家副方向'],
+      ou:['測試版馬會大小','馬會大小球副方向'],
+      corner:['測試版馬會角球','馬會角球副方向'],
+      street_ou:['測試版全莊家大小','全莊家大小球副方向'],
+      street_cr:['測試版全莊家角球','全莊家角球副方向'],
+      paper_fb:['測試版馬會讓球','測試版全莊家讓球','測試版馬會大小','測試版全莊家大小','測試版馬會角球','測試版全莊家角球','加權版分數版','木葉·乙','白','再不斬','佐助','卡卡西','共識六莊','最終版讓球揀選','最終讓球版','馬會副方向','全莊家副方向'],
+      bb:['測試版籃球讓分','籃球副方向'],
+      paper_bb:['測試版籃球讓分','籃球副方向']
+    };
+    var keys=map[p];
+    if(!keys){
+      if(location.pathname.indexOf('street-hist')>=0) keys=map.street;
+      else if(location.pathname.indexOf('sasuke')>=0) keys=['佐助'];
+      else if(location.pathname.indexOf('kakashi')>=0) keys=['卡卡西'];
+      else if(location.pathname.indexOf('paper_fb')>=0) keys=map.paper_fb;
+      else if(location.pathname.indexOf('paper_bb')>=0 || location.pathname.indexOf('bb')>=0) keys=map.bb;
+      else keys=['測試版馬會讓球','加權版分數版','木葉·乙'];
+    }
+    var out=[];
+    keys.forEach(function(k){
+      var block=(DATA.models||{})[k];
+      if(block && block.rows) block.rows.forEach(function(r){ out.push(r); });
+    });
+    return out;
+  }
+  function apply(){
+    if(!DATA || busy) return;
+    busy=true;
+    try{
+      var rows=rowsFor();
+      document.querySelectorAll('article.card, .street-tips li, .tips li, li.match').forEach(function(card){
+        var old=card.querySelectorAll('[data-formal-paper]');
+        for(var i=0;i<old.length;i++) old[i].remove();
+        var txt=norm(card.textContent);
+        var seen={};
+        rows.forEach(function(r){
+          if(!r.home || !r.away) return;
+          if(txt.indexOf(norm(r.home))<0 || txt.indexOf(norm(r.away))<0) return;
+          var id=r.model+'|'+r.home+'|'+r.away+'|'+(r.kickoff_hkt||'');
+          if(seen[id]) return;
+          seen[id]=1;
+          var el=document.createElement('div');
+          el.setAttribute('data-formal-paper','1');
+          el.style.cssText='font-size:12px;line-height:1.35;margin:2px 0;color:#f6e7a8;font-weight:600;';
+          el.textContent=r.text || '';
+          var anchor=card.querySelector('.teams');
+          if(anchor) anchor.insertAdjacentElement('afterend', el); else card.appendChild(el);
+        });
+      });
+    } finally { busy=false; }
+  }
+  function load(){
+    fetch('formal_rules_directions.json?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.json();}).then(function(j){DATA=j; apply();}).catch(function(){});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', load); else load();
+  setInterval(load, 60000);
+})();
+</script>
+<!-- FORMAL-RULES-END -->
 </body>
 </html>
