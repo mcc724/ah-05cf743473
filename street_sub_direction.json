@@ -21,7 +21,7 @@
    "base_ud": null,
    "pick_ud": null,
    "text": "全莊家副方向：未有方向",
-   "paper_hits": 0,
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -31,8 +31,8 @@
    "kickoff_hkt": "2026-12-28 16:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 FC悉尼 -0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 FC悉尼 -0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -42,8 +42,8 @@
    "kickoff_hkt": "2026-12-28 16:30 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -85,8 +85,8 @@
    "away": "博雷汉姆",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 博雷汉姆 -1（副方向正式規則·命中1）",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 侯恩乔奇 +1（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -294,9 +294,9 @@
    "away": "奥尔德肖特",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 沃森 -1（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 奥尔德肖特 +1（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -349,8 +349,8 @@
    "away": "耶奥维尔",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 耶奥维尔 +0.25（副方向正式規則·命中1）",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 禾京 -0.25（副方向正式規則·命中1）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -361,8 +361,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 维斯顿 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：下盤 维斯顿 +0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -372,8 +372,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 加斯馬哈拉 -0（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 加斯馬哈拉 -0（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 96,
- "diff_base": 24
+ "same_base": 98,
+ "diff_base": 22
 }
