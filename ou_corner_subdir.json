@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 19:07:27 HKT",
- "board_updated_at_hkt": "2026-12-28 19:04:47 HKT",
+ "computed_at_hkt": "2026-12-28 19:16:04 HKT",
+ "board_updated_at_hkt": "2026-12-28 19:14:47 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -2466,7 +2466,7 @@
      "sub": "大",
      "action": "正式規則形成方向",
      "cond_dir": "大",
-     "gap": 0.4267,
+     "gap": 0.6964,
      "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
@@ -2483,16 +2483,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 23:00 HKT|巴福特城|京士拉",
@@ -2543,16 +2543,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-28 23:00 HKT|托奎联|索尔兹伯里FC",
@@ -2586,7 +2586,7 @@
      "sub": "大",
      "action": "條件維持",
      "cond_dir": "大",
-     "gap": 0.9962,
+     "gap": 1.1719,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
@@ -2886,11 +2886,11 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": -0.1372,
-     "sub_strength": "弱",
+     "gap": 0.4395,
+     "sub_strength": "中",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3.5 · 條件翻邊 · 強弱試算弱",
+     "text": "全莊家大小球副方向（測試版）：大 3.5 · 條件翻邊 · 強弱試算中",
      "settle": null,
      "formal_hits": 1
     },
@@ -2926,7 +2926,7 @@
      "sub": "大",
      "action": "條件翻邊",
      "cond_dir": "大",
-     "gap": -0.301,
+     "gap": -0.2889,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
@@ -3003,16 +3003,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-29 02:00 HKT|奧林比亞艾卡納|佩特捷德",
@@ -3410,9 +3410,9 @@
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中4",
+     "text": "全莊家大小球副方向（測試版）：細 · 正式規則·命中3",
      "settle": null,
-     "formal_hits": 4
+     "formal_hits": 3
     },
     {
      "match_key": "2026-12-30 03:45 HKT|伯恩利|林肯城",
@@ -3823,16 +3823,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": null,
-     "action": "底無方向",
+     "sub": "大",
+     "action": "正式規則形成方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：未有方向",
+     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中2",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 2
     },
     {
      "match_key": "2026-12-30 03:45 HKT|米德尔斯堡|博尔顿",
@@ -3983,16 +3983,16 @@
      "base_side": null,
      "base_line": null,
      "base_text": null,
-     "sub": "大",
-     "action": "正式規則形成方向",
+     "sub": null,
+     "action": "底無方向",
      "cond_dir": null,
      "gap": null,
      "sub_strength": "訊號強度未能計算",
      "sub_strength_note": "底本身無方向",
      "status": "未有方向",
-     "text": "全莊家大小球副方向（測試版）：大 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：未有方向",
      "settle": null,
-     "formal_hits": 1
+     "formal_hits": 0
     },
     {
      "match_key": "2026-12-30 03:45 HKT|诺维奇|查尔顿",
