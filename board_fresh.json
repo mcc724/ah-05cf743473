@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-29 06:43:00 HKT",
-  "updated_at_iso": "2026-12-29T06:43:00+08:00",
+  "updated_at_hkt": "2026-12-29 06:47:00 HKT",
+  "updated_at_iso": "2026-12-29T06:47:00+08:00",
   "update_stamps": {
     "hkjc_data_at_iso": "2026-12-28T10:11:01+08:00",
     "hkjc_data_at_hm": "10:11",
@@ -11,8 +11,8 @@
     "hkjc_odds_at_hm": "10:11",
     "street_odds_at_iso": "2026-12-28T10:14:56+08:00",
     "street_odds_at_hm": "10:14",
-    "lock_odds_at_iso": "2026-12-29T06:43:00+08:00",
-    "lock_odds_at_hm": "06:43"
+    "lock_odds_at_iso": "2026-12-29T06:47:00+08:00",
+    "lock_odds_at_hm": "06:47"
   },
   "horizon_hours": 48,
   "official_horizon_hours": 12,
@@ -101962,7 +101962,7 @@
       "has_main_ticket": true,
       "source": "upcoming_street",
       "nob365": false,
-      "純佐助": "下·布莱顿",
+      "純佐助": "欠佐助",
       "純卡卡西": "下·白禮頓",
       "佐·卡法": "下·白禮頓",
       "卡·佐法": "下·白禮頓",
@@ -102443,12 +102443,12 @@
       "hkjc_line": null,
       "direction_source": "street",
       "universe": "street",
-      "主方向": "上·巴尼特 −0.25",
+      "主方向": "下·吉林汉姆 +0.5",
       "skip": false,
       "has_main_ticket": true,
       "source": "upcoming_street",
       "nob365": false,
-      "純佐助": "欠佐助",
+      "純佐助": "下·吉林汉姆",
       "佐·卡法": "欠",
       "卡·佐法": "上·巴尼特",
       "街角球": {
@@ -103593,12 +103593,12 @@
       "hkjc_line": null,
       "direction_source": "street",
       "universe": "street",
-      "主方向": "欠佐助（六莊投票 3:2，未達 2/3）",
+      "主方向": "上·米尔沃尔 −0.5",
       "skip": false,
-      "has_main_ticket": false,
+      "has_main_ticket": true,
       "source": "upcoming_street",
       "nob365": false,
-      "純佐助": "欠佐助",
+      "純佐助": "上·米尔沃尔",
       "卡·佐法": "上·米尔沃尔",
       "街角球": {
         "side": "細",
@@ -225291,10 +225291,10 @@
     }
   ],
   "_ver": {
-    "fresh": "4660334233f65dbc",
+    "fresh": "e7de4a94fd2ad50d",
     "hist": "e241f587177ccc2a",
-    "updated_at_iso": "2026-12-29T06:43:00+08:00",
-    "updated_at_hkt": "2026-12-29 06:43:00 HKT",
+    "updated_at_iso": "2026-12-29T06:47:00+08:00",
+    "updated_at_hkt": "2026-12-29 06:47:00 HKT",
     "code": "f1f1e9b64563"
   }
 }
