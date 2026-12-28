@@ -119,8 +119,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 卡利斯尔联 -1（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 卡利斯尔联 -1（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -283,9 +283,9 @@
    "away": "切奥尔雷",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 汉德尼斯佛 -0.5（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 切奥尔雷 +0.5（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 102,
- "diff_base": 23
+ "same_base": 103,
+ "diff_base": 22
 }

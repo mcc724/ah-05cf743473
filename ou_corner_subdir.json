@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 22:44:16 HKT",
- "board_updated_at_hkt": "2026-12-28 22:40:31 HKT",
+ "computed_at_hkt": "2026-12-28 22:54:58 HKT",
+ "board_updated_at_hkt": "2026-12-28 22:54:01 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -79,7 +79,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 高敗 → 強（顯示向；唔改方向）",
      "u_over": null,
-     "snapshot": "_t30_2300_艾古納_2231_bijuu.json"
+     "snapshot": "_t15_2300_艾古納_2245_bijuu.json"
     },
     {
      "match_key": "20261228_2300|阿拉伯建築|阿布基爾化工",
@@ -102,7 +102,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.022<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": 0.0218,
-     "snapshot": "_t30_2300_阿拉伯建築_2231_bijuu.json"
+     "snapshot": "_t15_2300_阿拉伯建築_2246_bijuu.json"
     },
     {
      "match_key": "20261229_0200|馬里迪莫|布拉加",
