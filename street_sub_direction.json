@@ -29,10 +29,10 @@
    "home": "FC悉尼",
    "away": "FC麥克阿瑟",
    "kickoff_hkt": "2026-12-28 16:00 HKT",
-   "base_ud": "下盤",
+   "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 FC悉尼 -0.75（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：上盤 FC悉尼 -0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -40,10 +40,10 @@
    "home": "马兰",
    "away": "培斯塔坦格朗",
    "kickoff_hkt": "2026-12-28 16:30 HKT",
-   "base_ud": "上盤",
+   "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中3）",
-   "paper_hits": 3,
+   "text": "全莊家副方向：下盤 马兰 +0.25（副方向正式規則·命中4）",
+   "paper_hits": 4,
    "section": "street"
   },
   {
@@ -602,9 +602,9 @@
    "away": "阿馬蘭特",
    "kickoff_hkt": "2026-12-30 02:00 HKT",
    "base_ud": null,
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 阿馬蘭特 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 96,
- "diff_base": 29
+ "same_base": 98,
+ "diff_base": 27
 }
