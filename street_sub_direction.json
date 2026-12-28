@@ -52,9 +52,9 @@
    "away": "马都拉联",
    "kickoff_hkt": "2026-12-28 20:00 HKT",
    "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 婆罗洲FC -0.75（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 马都拉联 +0.75（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -108,8 +108,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 切斯特 -0.75（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 切斯特 -0.75（副方向正式規則·命中2）",
+   "paper_hits": 2,
    "section": "street"
   },
   {
@@ -493,7 +493,7 @@
    "kickoff_hkt": "2026-12-29 02:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 布拉加 -0.75（跟原本全莊家方向）",
+   "text": "全莊家副方向：上盤 布拉加 -1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -503,9 +503,9 @@
    "away": "阿洛卡",
    "kickoff_hkt": "2026-12-29 02:45 HKT",
    "base_ud": "下盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 基維辛迪 -0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 阿洛卡 +0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -516,7 +516,7 @@
    "base_ud": "下盤",
    "pick_ud": "下盤",
    "text": "全莊家副方向：下盤 國民隊 +2.5（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "paper_hits": 1,
    "section": "street"
   },
   {
