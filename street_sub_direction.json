@@ -30,9 +30,9 @@
    "away": "FC麥克阿瑟",
    "kickoff_hkt": "2026-12-28 16:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 FC麥克阿瑟 +0.75（跟原本全莊家方向）",
-   "paper_hits": 0,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 FC悉尼 -0.75（副方向正式規則·命中3）",
+   "paper_hits": 3,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 97,
- "diff_base": 28
+ "same_base": 96,
+ "diff_base": 29
 }
