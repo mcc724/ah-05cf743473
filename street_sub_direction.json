@@ -96,9 +96,9 @@
    "away": "维特利弗",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 维特利弗 +1（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 克雷 -0.75（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -118,9 +118,9 @@
    "away": "哈特尔浦",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 哈特尔浦 +1.25（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 卡利斯尔联 -1（副方向正式規則·命中1）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -295,8 +295,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "下盤",
    "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 奥尔德肖特 +1（副方向正式規則·命中2）",
-   "paper_hits": 2,
+   "text": "全莊家副方向：下盤 奥尔德肖特 +1（跟原本全莊家方向）",
+   "paper_hits": 1,
    "section": "street"
   },
   {
@@ -339,8 +339,8 @@
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
    "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 南安联 -0.5（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "text": "全莊家副方向：上盤 南安联 -0.5（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -349,9 +349,9 @@
    "away": "耶奥维尔",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 耶奥维尔 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 禾京 -0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -437,9 +437,9 @@
    "away": "阿布基爾化工",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
    "base_ud": "上盤",
-   "pick_ud": "下盤",
-   "text": "全莊家副方向：下盤 阿布基爾化工 +0.25（副方向正式規則·命中1）",
-   "paper_hits": 1,
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 阿拉伯建築 -0.25（跟原本全莊家方向）",
+   "paper_hits": 0,
    "section": "street"
   },
   {
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 100,
- "diff_base": 25
+ "same_base": 102,
+ "diff_base": 23
 }

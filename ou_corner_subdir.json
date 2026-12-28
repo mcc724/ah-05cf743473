@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 22:26:53 HKT",
- "board_updated_at_hkt": "2026-12-28 22:25:39 HKT",
+ "computed_at_hkt": "2026-12-28 22:44:16 HKT",
+ "board_updated_at_hkt": "2026-12-28 22:40:31 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -79,7 +79,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 高敗 → 強（顯示向；唔改方向）",
      "u_over": null,
-     "snapshot": "_t45_2300_艾古納_2215_bijuu.json"
+     "snapshot": "_t30_2300_艾古納_2231_bijuu.json"
     },
     {
      "match_key": "20261228_2300|阿拉伯建築|阿布基爾化工",
@@ -102,7 +102,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.022<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": 0.0218,
-     "snapshot": "_t45_2300_阿拉伯建築_2215_bijuu.json"
+     "snapshot": "_t30_2300_阿拉伯建築_2231_bijuu.json"
     },
     {
      "match_key": "20261229_0200|馬里迪莫|布拉加",
@@ -2585,9 +2585,9 @@
      "base_text": "大 3.25",
      "sub": "細",
      "action": "正式規則形成方向",
-     "cond_dir": "大",
-     "gap": 1.1719,
-     "sub_strength": "強",
+     "cond_dir": "細",
+     "gap": 0.1333,
+     "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
      "text": "全莊家大小球副方向（測試版）：細 3.25 · 正式規則·命中2",
