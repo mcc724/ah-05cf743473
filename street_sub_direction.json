@@ -18,9 +18,9 @@
    "home": "西悉尼流浪者女足",
    "away": "坎培拉聯女足",
    "kickoff_hkt": "2026-12-28 14:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 西悉尼流浪者女足 +0.75（跟原本全莊家方向）",
    "paper_hits": 1,
    "section": "street"
   },
@@ -370,9 +370,9 @@
    "home": "艾古納",
    "away": "加斯馬哈拉",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 加斯馬哈拉 -0（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -403,9 +403,9 @@
    "home": "谭禾夫",
    "away": "京达米士特",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 京达米士特 -0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -425,9 +425,9 @@
    "home": "达根汉姆",
    "away": "梅德斯托联",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 达根汉姆 +0（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -447,9 +447,9 @@
    "home": "霍舍姆",
    "away": "汤桥天使",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 汤桥天使 -0（跟原本全莊家方向）",
+   "base_ud": null,
+   "pick_ud": null,
+   "text": "全莊家副方向：未有方向",
    "paper_hits": 0,
    "section": "street"
   },
@@ -1972,6 +1972,6 @@
    "section": "street_history_recent"
   }
  ],
- "same_base": 98,
+ "same_base": 99,
  "diff_base": 22
 }
