@@ -1,7 +1,7 @@
 {
  "display_only": true,
- "computed_at_hkt": "2026-12-28 20:53:39 HKT",
- "board_updated_at_hkt": "2026-12-28 20:49:54 HKT",
+ "computed_at_hkt": "2026-12-28 21:05:40 HKT",
+ "board_updated_at_hkt": "2026-12-28 21:04:55 HKT",
  "note": "測試版顯示。唔改正式九尾／主方向／引擎／出票。副方向強弱係分位試算，未批准。",
  "markets": {
   "hk_ou": {
@@ -79,7 +79,7 @@
      "ou_strength": "大小強",
      "ou_strength_why": "grade 高敗 → 強（顯示向；唔改方向）",
      "u_over": null,
-     "snapshot": "_12h_艾古納_加斯馬哈拉_bijuu.json"
+     "snapshot": "_t2h_2300_艾古納_2055_bijuu.json"
     },
     {
      "match_key": "20261228_2300|阿拉伯建築|阿布基爾化工",
@@ -102,7 +102,7 @@
      "ou_strength": "大小弱",
      "ou_strength_why": "|U_over|=0.022<0.05 → 弱（顯示向；唔隱藏）",
      "u_over": 0.0218,
-     "snapshot": "_12h_阿拉伯建築_阿布基爾化工_bijuu.json"
+     "snapshot": "_t2h_2300_阿拉伯建築_2056_bijuu.json"
     },
     {
      "match_key": "20261229_0200|馬里迪莫|布拉加",
@@ -2385,14 +2385,14 @@
      "base_text": "細 3",
      "sub": "大",
      "action": "正式規則形成方向",
-     "cond_dir": "大",
-     "gap": 0.052,
+     "cond_dir": "細",
+     "gap": -0.139,
      "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中2",
+     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 2
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 23:00 HKT|史卡保罗夫|沃克索谱镇",
@@ -2784,15 +2784,15 @@
      "base_line": 2.75,
      "base_text": "細 2.75",
      "sub": "大",
-     "action": "條件翻邊",
+     "action": "正式規則形成方向",
      "cond_dir": "大",
-     "gap": 0.4188,
-     "sub_strength": "中",
+     "gap": 0.2278,
+     "sub_strength": "弱",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：大 2.75 · 條件翻邊 · 強弱試算中",
+     "text": "全莊家大小球副方向（測試版）：大 2.75 · 正式規則·命中1",
      "settle": null,
-     "formal_hits": 0
+     "formal_hits": 1
     },
     {
      "match_key": "2026-12-28 23:00 HKT|禾京|耶奥维尔",
@@ -2803,14 +2803,14 @@
      "base_side": "細",
      "base_line": 3.0,
      "base_text": "細 3",
-     "sub": "細",
+     "sub": "大",
      "action": "正式規則形成方向",
      "cond_dir": "細",
-     "gap": -1.119,
+     "gap": -1.0644,
      "sub_strength": "強",
      "sub_strength_note": "分位試算，未批准",
      "status": "觸發",
-     "text": "全莊家大小球副方向（測試版）：細 3 · 正式規則·命中1",
+     "text": "全莊家大小球副方向（測試版）：大 3 · 正式規則·命中1",
      "settle": null,
      "formal_hits": 1
     },
