@@ -84,9 +84,9 @@
    "home": "侯恩乔奇",
    "away": "博雷汉姆",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
-   "pick_ud": null,
-   "text": "全莊家副方向：未有方向",
+   "base_ud": "上盤",
+   "pick_ud": "上盤",
+   "text": "全莊家副方向：上盤 博雷汉姆 -1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -359,7 +359,7 @@
    "home": "维斯顿",
    "away": "特鲁罗城",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": null,
+   "base_ud": "下盤",
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 特鲁罗城 -0.5（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -370,7 +370,7 @@
    "home": "艾古納",
    "away": "加斯馬哈拉",
    "kickoff_hkt": "2026-12-28 23:00 HKT",
-   "base_ud": "上盤",
+   "base_ud": null,
    "pick_ud": "上盤",
    "text": "全莊家副方向：上盤 加斯馬哈拉 -0（副方向正式規則·命中1）",
    "paper_hits": 1,
@@ -491,9 +491,9 @@
    "home": "馬里迪莫",
    "away": "布拉加",
    "kickoff_hkt": "2026-12-29 02:00 HKT",
-   "base_ud": "上盤",
-   "pick_ud": "上盤",
-   "text": "全莊家副方向：上盤 布拉加 -1（跟原本全莊家方向）",
+   "base_ud": "下盤",
+   "pick_ud": "下盤",
+   "text": "全莊家副方向：下盤 馬里迪莫 +1（跟原本全莊家方向）",
    "paper_hits": 0,
    "section": "street"
   },
@@ -1973,5 +1973,5 @@
   }
  ],
  "same_base": 101,
- "diff_base": 22
+ "diff_base": 23
 }
