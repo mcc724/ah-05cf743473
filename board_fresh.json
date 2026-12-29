@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-29 20:31:20 HKT",
-  "updated_at_iso": "2026-12-29T20:31:20+08:00",
+  "updated_at_hkt": "2026-12-29 20:38:58 HKT",
+  "updated_at_iso": "2026-12-29T20:38:58+08:00",
   "update_stamps": {
     "hkjc_data_at_iso": "2026-12-28T10:11:01+08:00",
     "hkjc_data_at_hm": "10:11",
@@ -11,8 +11,8 @@
     "hkjc_odds_at_hm": "10:11",
     "street_odds_at_iso": "2026-12-28T10:14:56+08:00",
     "street_odds_at_hm": "10:14",
-    "lock_odds_at_iso": "2026-12-29T20:28:57+08:00",
-    "lock_odds_at_hm": "20:28"
+    "lock_odds_at_iso": "2026-12-29T20:38:58+08:00",
+    "lock_odds_at_hm": "20:38"
   },
   "horizon_hours": 48,
   "official_horizon_hours": 12,
@@ -191491,6 +191491,20 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.87 / 客水 1.89）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.80 / 細水 1.90）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.74）"
+          }
         }
       },
       "analyses": [
@@ -191901,7 +191915,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.87 / 客水 1.89）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.80 / 細水 1.90）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 細水 1.74）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261229_0445|波圖|國民隊",
@@ -191991,6 +192020,10 @@
           "ah": {
             "locked": true,
             "text": "（鎖 主水 1.80 / 客水 1.99）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.59）"
           }
         },
         "ou_sig": {
@@ -192388,7 +192421,6 @@
       },
       "is_preview": false,
       "preview_48h": false,
-      "t15_locked": true,
       "主方向": "受／國民隊 +2.25",
       "主方向來源": "鹿丸",
       "window_tag": "賽前約15分",
@@ -192413,6 +192445,10 @@
           "ah": {
             "locked": true,
             "text": "（鎖 主水 1.80 / 客水 1.99）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.59）"
           }
         },
         "九尾": "細 3.5",
@@ -192435,6 +192471,10 @@
         "ah": {
           "locked": true,
           "text": "（鎖 主水 1.80 / 客水 1.99）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 細水 1.59）"
         }
       },
       "九尾": "細 3.5",
@@ -192467,7 +192507,8 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261229_0245|基維辛迪|阿洛卡",
@@ -192557,6 +192598,10 @@
           "ah": {
             "locked": true,
             "text": "（鎖 主水 1.78 / 客水 2.02）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.64）"
           }
         },
         "ou_sig": {
@@ -192954,7 +192999,6 @@
       },
       "is_preview": false,
       "preview_48h": false,
-      "t15_locked": true,
       "主方向": "讓／基維辛迪 -0.25",
       "主方向來源": "鳴人",
       "window_tag": "賽前約15分",
@@ -192979,6 +193023,10 @@
           "ah": {
             "locked": true,
             "text": "（鎖 主水 1.78 / 客水 2.02）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.64）"
           }
         },
         "九尾": "大 2.25",
@@ -193001,6 +193049,10 @@
         "ah": {
           "locked": true,
           "text": "（鎖 主水 1.78 / 客水 2.02）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 細水 1.64）"
         }
       },
       "九尾": "大 2.25",
@@ -193029,7 +193081,8 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261229_0200|奧林比亞艾卡納|佩特捷德",
@@ -193098,6 +193151,16 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.81 / 客水 1.96）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 2.02 / 細水 1.70）"
+          }
         }
       },
       "analyses": [
@@ -193452,7 +193515,18 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.81 / 客水 1.96）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 2.02 / 細水 1.70）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261229_0200|艾阿里|亞歷山大港聯",
@@ -193535,6 +193609,20 @@
           "stack_flag": "疊濾候選",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.88 / 客水 1.88）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.93 / 細水 1.77）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.83）"
+          }
         }
       },
       "analyses": [
@@ -193951,7 +194039,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.88 / 客水 1.88）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.93 / 細水 1.77）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 細水 1.83）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261229_0200|馬里迪莫|布拉加",
@@ -194036,6 +194139,20 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.95 / 客水 1.82）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.81 / 細水 1.89）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 大水 1.80）"
+          }
         }
       },
       "analyses": [
@@ -194454,7 +194571,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.95 / 客水 1.82）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.81 / 細水 1.89）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 大水 1.80）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_2330|庫拉提爾特|阿爾比達SC",
@@ -194523,6 +194655,20 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.84 / 客水 1.92）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.75 / 細水 1.95）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 大水 1.84）"
+          }
         }
       },
       "analyses": [
@@ -194873,7 +195019,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.84 / 客水 1.92）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.75 / 細水 1.95）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 大水 1.84）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_2330|艾沙哈尼亞|艾梅西美",
@@ -194942,6 +195103,20 @@
           "stack_flag": "疊濾候選",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.84 / 客水 1.92）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.81 / 細水 1.89）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 大水 1.84）"
+          }
         }
       },
       "analyses": [
@@ -195293,7 +195468,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.84 / 客水 1.92）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.81 / 細水 1.89）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 大水 1.84）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_2300|艾古納|加斯馬哈拉",
@@ -195382,6 +195572,14 @@
           "ah": {
             "locked": true,
             "text": "（鎖 主水 1.92 / 客水 1.84）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.92 / 細水 1.78）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 大水 1.82）"
           }
         }
       },
@@ -195774,7 +195972,6 @@
       },
       "主方向": "受／加斯馬哈拉 +0 · clean同向",
       "主方向來源": "鳴人",
-      "t15_locked": true,
       "is_preview": false,
       "preview_48h": false,
       "window_tag": "T-15",
@@ -195782,6 +195979,14 @@
         "ah": {
           "locked": true,
           "text": "（鎖 主水 1.92 / 客水 1.84）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.92 / 細水 1.78）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 大水 1.82）"
         }
       },
       "dir_sig": "formal|H",
@@ -195807,7 +196012,8 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_2300|阿拉伯建築|阿布基爾化工",
@@ -195890,6 +196096,20 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.84 / 客水 1.92）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.77 / 細水 1.93）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 大水 1.84）"
+          }
         }
       },
       "analyses": [
@@ -196300,7 +196520,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.84 / 客水 1.92）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.77 / 細水 1.93）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 大水 1.84）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_2100|多哈艾阿拉比|魯賽爾城",
@@ -196369,6 +196604,20 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.84 / 客水 1.92）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.86 / 細水 1.84）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 大水 1.84）"
+          }
         }
       },
       "analyses": [
@@ -196717,7 +196966,20 @@
           "feats_ok": true
         }
       },
-      "t15_locked": true,
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.84 / 客水 1.92）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.86 / 細水 1.84）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 大水 1.84）"
+        }
+      },
       "is_preview": false,
       "preview_48h": false,
       "ah_gate": {
@@ -196731,7 +196993,8 @@
             }
           ]
         }
-      }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_1600|FC悉尼|FC麥克阿瑟",
@@ -196835,6 +197098,14 @@
           "ah": {
             "locked": true,
             "text": "（鎖 主水 2.05 / 客水 1.74）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.72 / 細水 2.00）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.73）"
           }
         }
       },
@@ -197256,9 +197527,16 @@
         "ah": {
           "locked": true,
           "text": "（鎖 主水 2.05 / 客水 1.74）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.72 / 細水 2.00）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 細水 1.73）"
         }
       },
-      "t15_locked": true,
       "paper_ff": {
         "ah": {
           "action": "follow",
@@ -197281,7 +197559,8 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_1400|西悉尼流浪者女足|坎培拉聯女足",
@@ -197367,6 +197646,20 @@
           "stack_flag": "疊濾否",
           "friendpool": null,
           "display_only": true
+        },
+        "lock_odds": {
+          "ah": {
+            "locked": true,
+            "text": "（鎖 主水 1.72 / 客水 2.00）"
+          },
+          "ou": {
+            "locked": true,
+            "text": "（鎖 大水 1.88 / 細水 1.82）"
+          },
+          "cor": {
+            "locked": true,
+            "text": "（鎖 細水 1.62）"
+          }
         }
       },
       "analyses": [
@@ -197785,7 +198078,22 @@
           "hits": [],
           "feats_ok": true
         }
-      }
+      },
+      "lock_odds": {
+        "ah": {
+          "locked": true,
+          "text": "（鎖 主水 1.72 / 客水 2.00）"
+        },
+        "ou": {
+          "locked": true,
+          "text": "（鎖 大水 1.88 / 細水 1.82）"
+        },
+        "cor": {
+          "locked": true,
+          "text": "（鎖 細水 1.62）"
+        }
+      },
+      "t15_locked": true
     },
     {
       "match_key": "20261228_0300|水晶宮|阿仙奴",
@@ -211554,10 +211862,10 @@
     }
   ],
   "_ver": {
-    "fresh": "b1a96baaa2bf090e",
+    "fresh": "879a1dae9a919d5a",
     "hist": "cb1683175f4e113a",
-    "updated_at_iso": "2026-12-29T20:28:57+08:00",
-    "updated_at_hkt": "2026-12-29 20:28:57 HKT",
+    "updated_at_iso": "2026-12-29T20:38:58+08:00",
+    "updated_at_hkt": "2026-12-29 20:38:58 HKT",
     "code": "f1f1e9b64563"
   }
 }

@@ -899,6 +899,88 @@ body[data-page="paper_bb"] .paper-stats { display:none !important; }
 li.flip-live { background:rgba(255,77,79,.10); }
 
 </style>
+
+<!-- BIGWR-CSS-START -->
+<style>
+
+/* HKJ-202 DISPLAY-ONLY 大勝率卡：五大介面；唔改鎖定顯示／主方向 */
+.stats.big-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+  align-items: stretch;
+  margin: 8px 0 10px;
+}
+.stats.big-stats .big-card {
+  background: var(--card2, #141c27);
+  border: 1px solid var(--line, #2a3646);
+  border-radius: 12px;
+  padding: 8px 10px 7px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.stats.big-stats .big-title {
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  color: #e2e8f0;
+  margin: 0 0 2px;
+}
+.stats.big-stats .big-card > .stat {
+  display: block;
+  padding: 3px 0 2px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  margin: 0;
+}
+.stats.big-stats .big-card > .stat .lab {
+  font-size: .66rem;
+  font-weight: 700;
+  color: var(--muted, #94a3b8);
+  display: inline;
+  margin-right: 6px;
+}
+.stats.big-stats .big-card > .stat b {
+  font-size: .86rem;
+  font-weight: 800;
+}
+.stats.big-stats .big-card > .stat .sgrows {
+  margin-top: 1px;
+}
+.stats.big-stats .big-card > .stat .sgrow {
+  font-size: .62rem;
+}
+.stats.big-stats .big-note {
+  font-size: .6rem;
+  color: var(--faint, #64748b);
+  line-height: 1.35;
+  margin-top: 2px;
+}
+.stats.big-stats .big-card > .stat.empty { opacity: .55; }
+@media (max-width: 520px) {
+  .stats.big-stats { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .stats.big-stats .big-card[data-big="kakashi"] { grid-column: 1 / -1; }
+}
+/* hide leftover paper-stats strip; basketball tabs stay in nav */
+#subdirWinRateWrap, .hkjc-subdir, [data-subdir] { display: none !important; }
+.paper-stats, #paperTestStats { display: none !important; height: 0 !important; overflow: hidden !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }
+body[data-grp="paper_fb"] .paper-stats,
+body[data-grp="paper_fb"] #paperTestStats { display: none !important; }
+/* fused model line on cards */
+[data-model-fuse] {
+  font-size: 12px;
+  line-height: 1.35;
+  margin: 2px 0;
+  color: #f6e7a8;
+  font-weight: 600;
+}
+
+</style>
+<!-- BIGWR-CSS-END -->
+<script>/* BIGWR-DISABLE-LEGACY */window.__hkjBigWrFuseWatch=window.__hkjBigWrFuseWatch||1;(function(){function legacyOverlay(el){ if(!el||el.nodeType!==1) return false; if(el.getAttribute&&(el.getAttribute('data-model-fuse')||el.getAttribute('data-big'))) return false; var a=el.getAttribute&& (el.getAttribute('data-formal-paper')||el.getAttribute('data-streetsub')||el.getAttribute('data-hkjcsub')||el.getAttribute('data-ocsubdir')||el.getAttribute('data-subdir')); if(a) return true; if(el.classList&&(el.classList.contains('hkjc-subdir')||el.classList.contains('street-subdir'))) return true; var tx=String(el.textContent||'').replace(/\s+/g,' ').trim(); if(!tx||tx.length>220) return false; if(el.children&&el.children.length>2) return false; return /(正式規則|副方向|鹿鳴支線)/.test(tx);}var sa=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){ if(window.__hkjBigWrFuseWatch&&(n==='data-formal-paper'||n==='data-streetsub'||n==='data-hkjcsub'||n==='data-ocsubdir'||n==='data-subdir')) return; return sa.call(this,n,v);};var ap=Node.prototype.appendChild;Node.prototype.appendChild=function(ch){ if(window.__hkjBigWrFuseWatch&&legacyOverlay(ch)) return ch; return ap.call(this,ch);};var iae=Element.prototype.insertAdjacentElement;Element.prototype.insertAdjacentElement=function(pos,ch){ if(window.__hkjBigWrFuseWatch&&legacyOverlay(ch)) return ch; return iae.call(this,pos,ch);};function sweepLegacy(){ if(!window.__hkjBigWrFuseWatch) return; document.querySelectorAll('article.card div, .street-tips div, .tips div, li.match div, ol div').forEach(function(el){  if(!el||el.getAttribute('data-model-fuse')) return;  if(legacyOverlay(el)) el.remove(); });}if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){sweepLegacy();setInterval(sweepLegacy,1500);});else {sweepLegacy();setInterval(sweepLegacy,1500);}})();</script>
 </head>
 <body data-tab="kakashi" data-page="kakashi" data-page-file="kakashi.html" data-grp="fb">
 <!-- KAKASHI-PAGE -->
@@ -915,6 +997,8 @@ li.flip-live { background:rgba(255,77,79,.10); }
       <a class="tab" data-grp="fb" data-tab="history" href="ah-hist.html">馬會歷史</a>
       <a class="tab" data-grp="fb" data-tab="street_inplay" href="street-ip.html">全莊家開賽中</a>
       <a class="tab" data-grp="fb" data-tab="street_history" href="street-hist.html">全莊家歷史</a>
+      <a class="tab" data-grp="fb" data-tab="universal_ah" href="universal-ah.html">通用讓球</a>
+      <a class="tab" data-grp="fb" data-tab="universal_oc" href="universal-oc.html">通用角球大小球</a>
       <a class="tab" data-grp="fb" data-tab="rates" href="rates.html">勝率一覽</a>
       <a class="tab" data-grp="bb" data-tab="bb_up" href="bb.html">籃球即將</a>
       <a class="tab" data-grp="bb" data-tab="bb_ip" href="bb-ip.html">籃球開賽中</a>
@@ -923,8 +1007,8 @@ li.flip-live { background:rgba(255,77,79,.10); }
   
 <h1>卡卡西</h1>
 <p class="sj-note">卡卡西獨立頁。方向只讀澳門初盤至終盤主水（K-FIX），唔用 Crown 代替。呢頁自成一體，唔只係全莊家入面一欄。卡卡西冇大小球或角球定義，所以冇另開大小／角球頁。</p>
-<p class="sj-note">有方向顯示 81 場（不含無澳、死水、無向）。資料時間 2026-12-29 20:16:56 HKT。</p>
-<div class="stats" id="kakashiWinRateStats"><div class="stat wr" id="kakashiWinRateWrap" title="卡卡西勝率＝卡卡西頁顯示方向（澳門 K-FIX）完場結算；半贏算勝、半輸算負；走水、無澳、死水、無向不入勝率分母。ROI 用澳門收盤水，缺水用 1.90；走水計入 ROI 注數。當日開賽日 2026-12-29（HKT）。"><span class="lab">卡卡西當日勝率</span><b id="kakashiWinRate">1/3（33%）·ROI-33%</b><span class="sub h48sub" title="滾動48小時：開賽時間喺過去48小時內、已完場結算（走水不入勝率分母）">48h 3/15 20%·ROI-54%</span></div></div>
+<p class="sj-note">有方向顯示 81 場（不含無澳、死水、無向）。資料時間 2026-12-29 20:38:58 HKT。</p>
+<div class="stats" id="kakashiWinRateStats"><div class="stat wr" id="kakashiWinRateWrap" title="卡卡西勝率＝卡卡西頁顯示方向（澳門 K-FIX）完場結算；半贏算勝、半輸算負；走水、無澳、死水、無向不入勝率分母。ROI 用澳門收盤水，缺水用 1.90；走水計入 ROI 注數。當日開賽日 2026-12-29（HKT）。"><span class="lab">卡卡西當日勝率</span><b id="kakashiWinRate">1/3（33%）·ROI-33%</b><span class="sub h48sub" title="滾動48小時：開賽時間喺過去48小時內、已完場結算（走水不入勝率分母）">48h 2/14 14%·ROI-64%</span></div></div>
 <h2>即將／開賽中 · 103 場</h2><article class="card"><div class="teams"><span class="home">蒙特歌湾联</span> vs <span class="away">竞技联队</span></div><div class="meta">2026-12-28 08:00 HKT · 牙買超 · 讓球 −1.75</div><div class="main-row"><span class="chip"><b>卡卡西</b> 無澳</span></div></article>
 <article class="card"><div class="teams"><span class="home">西悉尼流浪者女足</span> vs <span class="away">坎培拉聯女足</span></div><div class="meta">2026-12-28 14:00 HKT · 澳女聯 · 讓球 +0.75</div><div class="main-row"><span class="chip"><b>卡卡西</b> 下·西悉尼流浪者女足（K-FIX；澳Δ=-0.15）</span></div></article>
 <article class="card"><div class="teams"><span class="home">FC悉尼</span> vs <span class="away">FC麥克阿瑟</span></div><div class="meta">2026-12-28 16:00 HKT · 澳超 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>卡卡西</b> 上·FC悉尼</span></div></article>
@@ -973,7 +1057,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">基維辛迪</span> vs <span class="away">阿洛卡</span></div><div class="meta">2026-12-29 02:45 HKT · 葡超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>卡卡西</b> 下·阿罗卡（K-FIX；澳Δ=+0.04）</span></div></article>
 <article class="card"><div class="teams"><span class="home">波圖</span> vs <span class="away">國民隊</span></div><div class="meta">2026-12-29 04:45 HKT · 葡超 · 讓球 −2.25</div><div class="main-row"><span class="chip"><b>卡卡西</b> 上·波尔图（K-FIX；澳Δ=-0.06）</span></div></article>
 <article class="card"><div class="teams"><span class="home">墨爾本勝利</span> vs <span class="away">威靈頓鳳凰</span></div><div class="meta">2026-12-29 16:45 HKT · 澳超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>卡卡西</b> 上·墨尔本胜利（K-FIX；澳Δ=-0.04）</span></div></article>
-<article class="card"><div class="teams"><span class="home">沙迦</span> vs <span class="away">迪拜胜利</span></div><div class="meta">2026-12-29 20:55 HKT · 阿聯酋超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>卡卡西</b> 下·迪拜胜利（K-FIX；澳Δ=+0.06）</span></div></article>
+<article class="card"><div class="teams"><span class="home">沙迦</span> vs <span class="away">迪拜胜利</span></div><div class="meta">2026-12-29 20:55 HKT · 阿聯酋超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>卡卡西</b> 下·迪拜胜利（K-FIX；澳Δ=+0.04）</span></div></article>
 <article class="card"><div class="teams"><span class="home">迪拜联合</span> vs <span class="away">豪尔费坎</span></div><div class="meta">2026-12-29 20:55 HKT · 阿聯酋超 · 讓球 0</div><div class="main-row"><span class="chip"><b>卡卡西</b> 上·迪拜联合（K-FIX；澳Δ=-0.15）</span></div></article>
 <article class="card"><div class="teams"><span class="home">塔拉雅</span> vs <span class="away">切拉米卡克里奧帕特拉</span></div><div class="meta">2026-12-29 23:00 HKT · 埃及超 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>卡卡西</b> 無澳</span></div></article>
 <article class="card"><div class="teams"><span class="home">華迪戴加</span> vs <span class="away">佩特雷姆</span></div><div class="meta">2026-12-29 23:00 HKT · 埃及超 · 讓球 −0.75</div><div class="main-row"><span class="chip"><b>卡卡西</b> 無澳</span></div></article>
