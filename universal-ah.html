@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="theme-color" content="#0b0f14"/>
+<meta name="color-scheme" content="dark"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta http-equiv="Cache-Control" content="no-cache"/>
+<title>通用讓球</title>
+<style>
+:root {
+  --bg:#0f1419; --card:#1a2332; --card2:#243044; --text:#e7ecf3; --muted:#8b9bb4;
+  --accent:#3d8bfd; --good:#3dd68c; --warn:#f5a524; --skip:#6b7c93; --bad:#f07178;
+  --border:#2a3a52; --chip:#1e2d42;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC",
+    "Noto Sans TC","Microsoft JhengHei",sans-serif;
+  background:var(--bg); color:var(--text); line-height:1.45;
+  min-height:100vh;
+}
+.wrap { max-width:960px; margin:0 auto; padding:16px 14px 48px; }
+header { margin-bottom:14px; }
+h1 { font-size:1.3rem; margin:0 0 6px; font-weight:700; letter-spacing:.02em; }
+.disclaimer { color:var(--muted); font-size:.82rem; margin:0 0 8px; }
+.danger { font-size:.86rem; margin:4px 0 6px; padding:4px 8px; border-radius:6px; }
+.danger-hit { background:#3a1d1d; color:#ffb4b4; border:1px solid #6b2b2b; }
+.danger-miss { background:#1a2220; color:#9db5a8; border:1px solid #2a3a32; }
+.danger-forward { color:var(--muted); font-size:.8rem; margin:0 0 10px; }
+
+.usage {
+  background:var(--card); border:1px solid var(--border); border-radius:12px;
+  padding:10px 12px; margin:0 0 12px; font-size:.82rem; color:var(--text);
+}
+.usage summary {
+  cursor:pointer; font-weight:700; color:var(--accent); list-style:none;
+  display:flex; align-items:center; gap:8px;
+}
+.usage summary::-webkit-details-marker { display:none; }
+details.research {
+  margin-top:8px; font-size:12px; color:var(--muted);
+}
+details.research summary {
+  cursor:pointer; list-style:none; color:var(--muted);
+}
+details.research summary::-webkit-details-marker { display:none; }
+details.research summary::before {
+  content:"▸ "; font-size:10px;
+}
+details.research[open] summary::before { content:"▾ "; }
+details.research .rm-items {
+  margin:6px 0 0 0; padding-left:1.1em;
+}
+details.research .rm-items li { margin:2px 0; }
+details.research.mm { margin-top:4px; }
+details.research.mm .mm-note { font-size:11px; opacity:.8; list-style:none; margin-left:-1.1em; }
+
+.usage summary::before {
+  content:"▸"; color:var(--warn); font-size:.75rem;
+}
+.usage[open] summary::before { content:"▾"; }
+.usage .body { margin-top:8px; color:var(--muted); line-height:1.55; }
+.usage .body ol { margin:6px 0 8px 1.2em; padding:0; }
+.usage .body li { margin:3px 0; }
+.usage .body b { color:var(--text); font-weight:600; }
+.usage .note {
+  margin-top:8px; padding:8px 10px; border-radius:8px;
+  background:rgba(61,139,253,.08); border:1px solid var(--border);
+  color:var(--muted); font-size:.78rem;
+}
+.meta { color:var(--muted); font-size:.8rem; display:flex; flex-wrap:wrap; gap:8px 14px; }
+.meta strong { color:var(--text); font-weight:600; }
+.tabs {
+  display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 12px; position:sticky; top:0;
+  background:rgba(15,20,25,.92); backdrop-filter:blur(8px); padding:10px 0; z-index:5;
+}
+.tab {
+  border:1px solid var(--border); background:var(--chip); color:var(--text);
+  border-radius:999px; padding:7px 14px; font-size:.85rem; cursor:pointer;
+  text-decoration:none; display:inline-block; box-sizing:border-box;
+}
+a.tab:hover { filter:brightness(1.08); }
+.tab.active { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600; }
+.tab:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.empty { color:var(--muted); text-align:center; padding:40px 12px; }
+.card {
+  background:var(--card); border:1px solid var(--border); border-radius:12px;
+  padding:14px 14px 12px; margin-bottom:12px;
+}
+
+.card.preview { opacity:.78; border-style:dashed; filter:saturate(.85); }
+.card.preview .tip-lab, .card .preview-badge {
+  display:inline-block; font-size:.68rem; font-weight:700; letter-spacing:.03em;
+  color:var(--muted); background:var(--chip); border:1px dashed var(--border);
+  border-radius:999px; padding:2px 8px; margin-left:6px;
+}
+.day-group { margin:14px 0 6px; font-size:.78rem; font-weight:700; color:var(--muted);
+  letter-spacing:.04em; border-bottom:1px solid var(--border); padding-bottom:4px; }
+
+.card.has-ticket { border-color:#2d5a3d; box-shadow:inset 3px 0 0 var(--good); }
+.card.settled-win { box-shadow:inset 3px 0 0 var(--good); }
+.card.settled-loss { box-shadow:inset 3px 0 0 var(--bad); }
+.row1 {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px;
+  margin-bottom:6px; font-size:.82rem; color:var(--muted);
+}
+.mins {
+  font-weight:700; font-size:.72rem; letter-spacing:.02em;
+  padding:3px 8px; border-radius:6px; background:var(--chip); color:var(--warn);
+  border:1px solid var(--border);
+}
+.teams { font-size:1.05rem; font-weight:700; color:var(--text); margin:2px 0 6px; }
+.league { color:var(--muted); font-weight:500; font-size:.8rem; }
+.hkjc {
+  font-size:.78rem; color:var(--muted); margin:0 0 8px; word-break:break-word;
+}
+.move {
+  font-size:.82rem; color:var(--warn); margin:0 0 8px; line-height:1.4;
+}
+.block {
+  background:var(--card2); border:1px solid var(--border); border-radius:10px;
+  padding:10px 10px 8px; margin-top:4px;
+}
+.main {
+  font-size:1.08rem; font-weight:800; margin:2px 0 2px;
+  color:var(--good); word-break:break-word;
+}
+.main.skip { color:var(--skip); font-weight:700; font-size:.98rem; }
+.naruto {
+  font-size:.92rem; color:var(--warn); margin:0 0 6px; font-weight:600;
+}
+.sides { display:flex; flex-wrap:wrap; gap:6px; margin:2px 0 4px; }
+.chip {
+  background:var(--bg); border:1px solid var(--border); border-radius:8px;
+  padding:4px 8px; font-size:.75rem; color:var(--muted);
+}
+.chip b { color:var(--text); font-weight:600; margin-right:4px; }
+.fupan {
+  margin-top:8px; padding:8px 10px; border-radius:8px;
+  background:rgba(61,139,253,.08); border:1px solid var(--border);
+  font-size:.88rem;
+}
+.fupan .score { font-weight:800; font-size:1.05rem; margin-right:8px; }
+.fupan .res-win, .fupan .res-half_win { color:var(--good); font-weight:700; }
+.fupan .res-loss, .fupan .res-half_loss { color:var(--bad); font-weight:700; }
+.fupan .res-push { color:var(--muted); font-weight:700; }
+.fupan .pending { color:var(--muted); }
+.fupan .meta-line { color:var(--muted); font-size:.75rem; margin-top:4px; }
+details.history {
+  margin-top:8px; font-size:.8rem; color:var(--muted);
+}
+details.history summary {
+  cursor:pointer; color:var(--muted); padding:4px 0; user-select:none;
+}
+details.history summary:hover { color:var(--text); }
+.hist-item {
+  border-top:1px dashed var(--border); padding:8px 0 4px; margin-top:4px;
+}
+.hist-tag {
+  font-size:.7rem; color:var(--muted); opacity:.85; margin-bottom:4px;
+  display:flex; flex-wrap:wrap; align-items:center; gap:6px;
+}
+.hist-item.changed {
+  border-left:3px solid var(--warn); padding-left:8px;
+  background:rgba(245,165,36,.06);
+}
+.change-badge {
+  font-size:.65rem; font-weight:800; letter-spacing:.04em;
+  color:#1a1200; background:var(--warn); border-radius:4px;
+  padding:1px 6px;
+}
+.ou-badge {
+  font-size:.65rem; font-weight:800; letter-spacing:.02em;
+  color:#041018; background:#5bbcff; border-radius:4px;
+  padding:1px 7px; margin-left:6px;
+}
+.card.ou-only {
+  border-left:3px solid #5bbcff;
+}
+/* 2026-11-27 display-only: 已鎖定 after official T-15 freeze (upcoming only) */
+.lock-badge {
+  display:inline-block; font-size:.68rem; font-weight:800; letter-spacing:.04em;
+  color:#06210f; background:#34d399; border-radius:999px;
+  padding:2px 8px; margin-left:2px; white-space:nowrap; vertical-align:middle;
+  border:1px solid rgba(6,33,15,.18);
+}
+.street-tips .lock-badge, .sj-t .lock-badge, .bb-card .lock-badge, .bb-row .lock-badge {
+  margin-left:4px; font-size:.66rem; padding:1px 7px;
+}
+/* 2026-12-01 DISPLAY-ONLY 紙上加權備注：跟在正式方向後面，唔當官方鎖定／⚡ */
+/* 2026-12-04：加強對比，手機快速一覽都要一眼見到「紙上：跟／跳過」 */
+.main-row { display:flex; flex-wrap:wrap; align-items:baseline; gap:2px 8px; }
+.paper-note {
+  display:inline-block; font-size:.78rem; font-weight:800; letter-spacing:.02em;
+  color:#e8f1ff; background:rgba(91,188,255,.18);
+  border:1px solid rgba(91,188,255,.55); border-radius:999px;
+  padding:1px 8px; line-height:1.45; vertical-align:middle; white-space:nowrap;
+}
+.paper-note.pn-follow { color:#f3f8ff; background:rgba(91,188,255,.22); border-color:rgba(125,200,255,.7); }
+.paper-note.pn-skip {
+  color:#f3e2b0; background:rgba(201,162,39,.16);
+  border:1px solid rgba(201,162,39,.5);
+}
+.ticket-lines .paper-note, .chip .paper-note, .street-tips .paper-note {
+  margin-left:6px; font-size:.74rem;
+}
+.sj-t .paper-note, .bb-row .paper-note, .bb-card .paper-note {
+  margin-left:6px; font-size:.8rem; font-weight:800;
+}
+.sj-t.bb-qt td:nth-child(5) { white-space:normal; min-width:8.5rem; }
+/* 2026-12-02 DISPLAY-ONLY 鎖定一刻賠率：貼在正式方向旁邊，唔當官方鎖定／⚡ */
+.lock-odds {
+  display:inline; font-size:.72rem; font-weight:600;
+  color:var(--muted,#8b97a8); margin-left:4px; white-space:nowrap;
+}
+.lock-odds.lo-open { color:var(--faint,#66768c); }
+.ticket-lines .lock-odds, .chip .lock-odds, .street-tips .lock-odds,
+.sj-t .lock-odds, .bb-row .lock-odds, .tip-main .lock-odds {
+  font-size:.68rem;
+}
+.change-from {
+  font-size:.72rem; color:var(--muted); margin-top:2px;
+}
+.gate {
+  font-size:.78rem; color:var(--muted); margin:0 0 8px; line-height:1.4;
+  padding:6px 8px; border-radius:8px; background:rgba(245,165,36,.08);
+  border:1px dashed var(--border);
+}
+.gate.ok {
+  color:var(--good); background:rgba(61,214,140,.08); border-style:solid;
+}
+.gate-chip {
+  font-size:.68rem; font-weight:700; letter-spacing:.02em;
+  padding:2px 7px; border-radius:999px; border:1px solid var(--border);
+  background:var(--chip); color:var(--warn); margin-left:4px;
+}
+.gate-chip.ok { color:var(--good); border-color:#2d5a3d; }
+.rawnote {
+  font-size:.75rem; color:var(--muted); margin:4px 0 0; word-break:break-word;
+}
+.street-banner {
+  font-size:.8rem; color:var(--muted); margin:0 0 12px; padding:8px 10px;
+  border-radius:10px; background:var(--card2); border:1px solid var(--border);
+}
+.street-tips {
+  background:var(--card); border:1px solid var(--border); border-radius:12px;
+  padding:10px 12px; margin:0 0 12px; font-size:.82rem;
+}
+.street-tips .tips-head {
+  font-weight:700; color:var(--accent); margin:0 0 6px;
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 10px;
+}
+.street-tips .tips-head span {
+  font-weight:500; color:var(--muted); font-size:.75rem;
+}
+.street-tips ol {
+  margin:0; padding:0 0 0 1.15em; list-style:decimal;
+}
+.street-tips li {
+  margin:3px 0; line-height:1.45; color:var(--text);
+}
+.street-tips a {
+  color:var(--text); text-decoration:none; border-bottom:1px dashed var(--border);
+}
+.street-tips a:hover {
+  color:var(--accent); border-bottom-color:var(--accent);
+}
+.street-tips .tip-ko { color:var(--muted); font-size:.78rem; margin-right:6px; }
+.street-tips .tip-main { color:var(--good); font-weight:700; margin-left:6px; }
+.street-tips .tip-main.skip { color:var(--skip); font-weight:600; }
+.street-tips .tip-kak { color:var(--warn); font-weight:600; margin-left:6px; font-size:.78rem; }
+.street-tips .tip-upd { color:var(--muted); font-size:.72rem; margin-left:8px; white-space:nowrap; }
+.street-tips .tip-upd.st { color:var(--warn); font-weight:600; }
+.street-tips .tips-note {
+  margin-top:8px; color:var(--muted); font-size:.75rem;
+  padding-top:6px; border-top:1px dashed var(--border);
+}
+.card:target {
+  outline:2px solid var(--accent); outline-offset:2px;
+  box-shadow:0 0 0 4px rgba(61,139,253,.18);
+}
+.wr {
+  font-size:.78rem; font-weight:700; letter-spacing:.02em;
+  padding:3px 9px; border-radius:999px; border:1px solid var(--border);
+  background:var(--chip); color:var(--text);
+}
+.wr b { color:var(--good); font-weight:800; margin-left:2px; }
+.wr.empty b { color:var(--muted); font-weight:700; }
+.section-meta {
+  display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center;
+  margin:0 0 10px; font-size:.8rem; color:var(--muted);
+}
+.date-filter {
+  display:flex; flex-wrap:wrap; gap:8px 10px; align-items:center;
+  margin:0 0 12px; padding:8px 10px; border-radius:10px;
+  background:var(--card2); border:1px solid var(--border);
+  font-size:.82rem; color:var(--muted);
+}
+.date-filter label { color:var(--text); font-weight:600; }
+.date-filter select {
+  background:var(--bg); color:var(--text); border:1px solid var(--border);
+  border-radius:8px; padding:5px 10px; font-size:.85rem; min-width:9.5rem;
+}
+.date-filter .date-count { margin-left:auto; }
+@media (max-width:520px) {
+  .date-filter .date-count { margin-left:0; width:100%; }
+}
+.foot {
+  margin-top:28px; color:var(--muted); font-size:.75rem; text-align:center;
+}
+@media (max-width:520px) {
+  h1 { font-size:1.12rem; }
+  .main { font-size:1.0rem; }
+  .teams { font-size:.98rem; }
+}
+
+/* ===== UI v2 (PlayPlay-inspired) — display only; overrides above ===== */
+:root {
+  --bg:#0b0f14; --card:#141b24; --card2:#1a2330; --text:#eef2f7; --muted:#93a2b8; --faint:#66768c;
+  --accent:#4c9bff; --good:#34d399; --warn:#fbbf24; --skip:#7a8aa0; --bad:#f87171;
+  --border:#243142; --chip:#18212d; --line:#1e2937;
+  --r-lg:14px; --r-md:10px; --r-sm:7px;
+  color-scheme: dark;
+}
+html { -webkit-text-size-adjust:100%; }
+body { line-height:1.5; font-feature-settings:"tnum" 1; -webkit-font-smoothing:antialiased; }
+.wrap { max-width:880px; padding:14px 14px calc(56px + env(safe-area-inset-bottom)); }
+header { margin-bottom:6px; }
+.topbar { display:flex; align-items:baseline; justify-content:space-between; gap:6px 12px; flex-wrap:wrap; margin:2px 0 10px; }
+h1 { font-size:1.32rem; margin:0; font-weight:800; letter-spacing:.01em; }
+.upd { color:var(--muted); font-size:.78rem; }
+.upd strong { color:var(--text); font-weight:600; }
+.upd .stale strong { color:var(--warn); }
+.upd-line { margin:3px 0 0; font-size:.72rem; color:var(--muted); line-height:1.35; }
+.upd-line .st { color:var(--warn); font-weight:600; }
+/* stats strip */
+.stats { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; margin:0 0 8px; }
+.stat b.agree2 { white-space:pre-line; display:block; line-height:1.3; font-size:.95rem; }
+#agreeSameWrap, #agreeOppWrap { min-width:0; overflow:hidden; }
+.tip-agree { display:inline-block; font-size:.62rem; font-weight:700; padding:0 5px; margin-left:4px; border-radius:999px; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.tip-agree.ag-s { color:#2ecc71; border:1px solid rgba(46,204,113,.5); background:rgba(46,204,113,.12); }
+.hk-pill { display:inline-block; font-size:.62rem; font-weight:800; padding:0 6px; margin-left:5px; border-radius:999px; line-height:1.55; white-space:nowrap; vertical-align:middle; color:#3b2500; background:#ffb52e; border:1px solid #e08a00; letter-spacing:.02em; }
+.hk-pill.hk-pre { margin:0 4px 0 0; padding:0 4px; font-size:.58rem; }
+.hk-pill.hk-move { color:#3a1020; background:#ff8fab; border-color:#d4527a; max-width:14rem; overflow:hidden; text-overflow:ellipsis; }
+.hk-pill.hk-move.hk-pre { max-width:11rem; }
+.card.hk-open { box-shadow:inset 3px 0 0 #ffb52e; }
+.street-tips li.hk-open { background:rgba(255,181,46,.09); border-radius:6px; }
+.sj-t tr.sj-hk td { background:rgba(255,181,46,.09); }
+.hk-only { margin:0 0 12px; border:1px solid #e08a00; border-radius:12px; background:rgba(255,181,46,.06); overflow:hidden; }
+.hk-only-bar { display:flex; align-items:center; gap:6px; width:100%; margin:0; padding:9px 12px; background:transparent; border:0; color:var(--text); font:inherit; font-size:.88rem; font-weight:800; text-align:left; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+.hk-only-bar .hk-caret { display:inline-block; width:1em; color:#ffb52e; }
+.hk-only-bar .hk-n { color:#ffb52e; }
+.hk-only-bar small { margin-left:auto; color:var(--muted); font-weight:500; font-size:.72rem; }
+.hk-only-body { display:none; padding:0 8px 8px; max-height:62vh; overflow:auto; -webkit-overflow-scrolling:touch; }
+.hk-only.on .hk-only-body { display:block; }
+.hk-only .hk-only-note { margin:6px 2px 0; color:var(--muted); font-size:.72rem; }
+.hk-only .sj-t td.hk-pk { white-space:normal; }
+.hk-only .sj-t { font-size:.7rem; }
+.hk-only .sj-t th, .hk-only .sj-t td { padding:4px 3px; }
+.hk-only .sj-t td:nth-child(3) { min-width:92px; }
+.hk-only .sj-t td:nth-child(4) { min-width:84px; }
+.hk-only .sj-t td:last-child, .hk-only .sj-t td:nth-child(6) { white-space:normal; min-width:44px; }
+.hk-only .sj-t td:first-child { line-height:1.2; }
+.hk-only .sj-t small.hk-d { display:block; color:var(--muted); font-size:.62rem; }
+.hk-only .sj-t .tip-live { display:block; margin-left:0; }
+.hk-only .sj-t td.hk-pk.skip { color:var(--skip); }
+.sj-panel .hk-only { margin:8px 10px; }
+#hkTopSlot .hk-only { margin:2px 0 8px; }
+.tip-agree.ag-o { color:#f39c12; border:1px solid rgba(243,156,18,.5); background:rgba(243,156,18,.12); }
+.stat .sub { display:block; color:var(--faint); font-size:.62rem; font-weight:500; margin-top:1px; line-height:1.3; white-space:normal; overflow-wrap:anywhere; }
+.stat.corner-wr b { color:var(--good); }
+.stat.corner-wr.empty b { color:var(--faint); }
+.stat { background:var(--card); border:1px solid var(--border); border-radius:var(--r-md); padding:8px 10px 7px; min-width:0; }
+.stat .lab { display:block; color:var(--muted); font-size:.7rem; font-weight:600; letter-spacing:.02em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.stat b { display:block; font-size:1.06rem; font-weight:800; color:var(--good); margin-top:1px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.stat.empty b, .wr.empty b { color:var(--faint); }
+/* 2026-10-24 top3red: 當日勝率 top-3 (n>=3 settled) → red background; display only. 48h blue figure stays blue on a dark chip so it stays readable. */
+.stat.top3 { background:#c62828; border-color:#ff6b6b; }
+.stat.top3 .lab, .stat.top3 b, .stat.top3 .sub { color:#fff; }
+.stat.top3 b { font-weight:900; }
+.stat.top3 .sub.h48sub { color:#4da3ff; background:#0b1220; border-radius:4px; padding:0 4px; width:fit-content; max-width:100%; box-sizing:border-box; overflow:hidden; text-overflow:ellipsis; }
+.stat.wr { border-radius:var(--r-md); padding:8px 10px 7px; letter-spacing:0; }
+a.stat.fl-wr { display:block; text-decoration:none; color:inherit; cursor:pointer;
+  border-color:rgba(52,211,153,.75); background:rgba(16,185,129,.12);
+  box-shadow:inset 3px 0 0 #10b981; }
+a.stat.fl-wr .lab { color:#6ee7b7; }
+a.stat.fl-wr b { color:#a7f3d0; }
+a.stat.fl-wr.empty b { color:#6b8f80; }
+a.stat.fl-wr .sub.h48sub { color:#6ee7b7; }
+a.stat.fl-wr.top3 { background:#c62828; border-color:#ff6b6b; box-shadow:none; }
+a.stat.fl-wr.top3 .lab, a.stat.fl-wr.top3 b, a.stat.fl-wr.top3 .sub { color:#fff; }
+.counts { display:flex; flex-wrap:wrap; gap:4px 14px; color:var(--muted); font-size:.76rem; margin:0 0 10px; }
+.counts strong { color:var(--text); font-weight:700; }
+.rule { margin:0 0 10px; padding:8px 11px; border-radius:var(--r-md); background:rgba(76,155,255,.08);
+  border:1px solid rgba(76,155,255,.25); color:var(--text); font-size:.8rem; line-height:1.5; }
+.rule b { color:var(--accent); font-weight:700; }
+.usage { border-radius:var(--r-md); padding:9px 12px; margin:0 0 8px; background:var(--card); }
+.usage summary { color:var(--text); font-weight:600; font-size:.82rem; min-height:24px; }
+.usage .body .disclaimer { margin:8px 0 0; }
+.usage .body .design { margin:6px 0 0; font-size:.76rem; color:var(--faint); }
+.usage.dfw summary { color:var(--muted); font-weight:600; }
+.usage.dfw .danger-forward { margin:8px 0 0; }
+/* tabs: segmented, scrollable on mobile */
+.tabs { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  gap:6px; margin:10px -14px 12px; padding:8px 14px; background:rgba(11,15,20,.9);
+  border-bottom:1px solid var(--line); }
+.tabs::-webkit-scrollbar { display:none; }
+/* 2026-11-24: 左馬會三格、右全莊家三格，其後其他（顯示 only） */
+/* 2026-12-10: 電腦同電話都係兩欄三行（左馬會讓球／大小／角球，右全莊家對應） */
+.tabs.tabs-main { flex-direction:column; flex-wrap:nowrap; overflow:visible; gap:8px; align-items:stretch; }
+.nav-markets { display:grid; grid-template-columns:1fr 1fr; gap:6px 12px; align-items:stretch; min-width:0; }
+.nav-cluster { display:flex; flex-direction:column; flex-wrap:nowrap; gap:4px; align-items:stretch; min-width:0; }
+.nav-cluster.nav-street { margin-left:0; padding-left:12px; border-left:1px solid var(--line,#2a3646); }
+.nav-cluster .tab { width:100%; text-align:center; justify-content:center; padding-left:8px; padding-right:8px; box-sizing:border-box; }
+.nav-rest { display:flex; flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; gap:4px; scrollbar-width:none; min-width:0; }
+.nav-rest::-webkit-scrollbar { display:none; }
+@media (max-width:700px) {
+  .nav-markets { grid-template-columns:1fr 1fr; gap:6px 8px; }
+  .nav-cluster.nav-street { margin-left:0; padding-left:8px; border-left:1px solid var(--line,#2a3646); padding-top:0; border-top:0; }
+  .nav-cluster .tab { flex:0 0 auto; font-size:.78rem; padding-left:6px; padding-right:6px; }
+}
+.tab { flex:0 0 auto; white-space:nowrap; padding:8px 14px; font-size:.84rem; min-height:36px; background:transparent; color:var(--muted); }
+.tab:hover { color:var(--text); }
+.tab.active { color:#fff; }
+/* card hierarchy */
+.card { border-radius:var(--r-lg); padding:12px 14px 10px; margin-bottom:10px; background:var(--card); }
+.card.has-ticket { border-color:var(--border); box-shadow:inset 3px 0 0 var(--good); }
+.card.ou-only { border-left:1px solid var(--border); box-shadow:inset 3px 0 0 #5bbcff; }
+.row1 { gap:6px 8px; margin-bottom:4px; font-size:.78rem; min-width:0; }
+.ko { display:inline-flex; align-items:baseline; gap:5px; color:var(--text); }
+.ko b { font-size:1.12rem; font-weight:800; letter-spacing:.01em; }
+.ko small { color:var(--muted); font-size:.74rem; }
+.row1 .league { color:var(--muted); font-size:.76rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:100%; }
+.mins { font-size:.7rem; padding:2px 7px; border-radius:999px; background:rgba(251,191,36,.12); border-color:rgba(251,191,36,.3); }
+.mins.live { color:var(--bad); background:rgba(248,113,113,.12); border-color:rgba(248,113,113,.3); }
+.teams { font-size:1.08rem; font-weight:800; margin:2px 0 4px; line-height:1.35; word-break:break-word; }
+.teams .vs { color:var(--faint); font-weight:600; font-size:.78rem; margin:0 6px; }
+.hkjc { font-size:.76rem; margin:0 0 6px; color:var(--muted); }
+.block { background:var(--card2); border-radius:var(--r-md); padding:10px 11px 9px; margin-top:6px; border-color:var(--line); }
+.tip-lab { display:inline-block; font-size:.68rem; font-weight:700; letter-spacing:.03em; color:var(--muted);
+  border:1px solid var(--border); border-radius:999px; padding:1px 8px; margin-bottom:4px; }
+.main { font-size:1.22rem; font-weight:800; line-height:1.3; margin:0 0 2px; }
+.main.skip { font-size:1rem; }
+.tip-meta { display:flex; flex-wrap:wrap; gap:4px 6px; margin:2px 0 6px; }
+.tip-meta span { font-size:.7rem; font-weight:700; color:var(--good); background:rgba(52,211,153,.1);
+  border:1px solid rgba(52,211,153,.28); border-radius:999px; padding:1px 8px; }
+.refs { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:6px 0 2px; }
+.ref { background:var(--bg); border:1px solid var(--line); border-radius:var(--r-sm); padding:5px 8px; min-width:0; }
+.ref .k { display:block; font-size:.66rem; font-weight:700; color:var(--muted); letter-spacing:.03em; }
+.ref .v { display:block; font-size:.8rem; font-weight:600; color:var(--text); word-break:break-word; line-height:1.35; }
+.ref.is-main { border-color:rgba(52,211,153,.4); }
+.ref.is-main .k { color:var(--good); }
+.move { font-size:.74rem; color:var(--muted); margin:6px 0 0; }
+.move::before { content:"↕ "; color:var(--warn); }
+.sides { gap:5px; margin:6px 0 0; }
+.chip { border-radius:999px; padding:2px 9px; font-size:.72rem; background:var(--bg); }
+/* collapsed secondary content row */
+.extras { display:flex; flex-wrap:wrap; align-items:flex-start; gap:6px; margin-top:8px; }
+.extras:empty { display:none; }
+.extras > details { margin:0; flex:0 0 auto; max-width:100%; font-size:.76rem; color:var(--muted); }
+.extras > details[open] { flex:1 1 100%; background:var(--card2); border:1px solid var(--line); border-radius:var(--r-md); padding:6px 10px 8px; }
+.extras > details > summary { display:inline-flex; align-items:center; gap:4px; min-height:30px; padding:4px 11px;
+  border:1px solid var(--border); border-radius:999px; background:var(--chip); color:var(--muted);
+  font-size:.74rem; font-weight:600; cursor:pointer; list-style:none; user-select:none; }
+.extras > details > summary::-webkit-details-marker { display:none; }
+.extras > details > summary::before { content:"▸"; font-size:.62rem; }
+.extras > details[open] > summary::before { content:"▾"; }
+.extras > details[open] > summary { border-color:transparent; background:transparent; padding-left:0; color:var(--text); }
+.extras > details > summary:hover { color:var(--text); }
+.extras details.research { margin-top:0; }
+.extras details.danger { padding:0; border:0; background:none; color:var(--muted); }
+.extras details.danger.danger-hit > summary { color:#ffb4b4; background:rgba(248,113,113,.12); border-color:rgba(248,113,113,.45); }
+.extras details.danger[open] { background:var(--card2); border:1px solid var(--line); padding:6px 10px 8px; }
+.extras details.danger .dz-body { padding:4px 0 2px; color:var(--text); }
+.extras details.side-refs .sides { margin-top:4px; }
+.extras details.side-refs .hkjc { margin:6px 0 0; }
+.extras details.history { margin-top:0; font-size:.76rem; }
+.extras details.history > summary { padding:4px 11px; }
+/* fupan */
+.fupan { margin-top:8px; border-radius:var(--r-md); padding:8px 11px; font-size:.84rem; line-height:1.7; background:rgba(76,155,255,.07); }
+.fupan .score { font-size:1.18rem; letter-spacing:.02em; }
+/* section stats (history tabs) */
+.section-meta { gap:6px 8px; font-size:.74rem; }
+.wr { font-size:.76rem; padding:4px 10px; }
+.date-filter { border-radius:var(--r-md); }
+.date-filter select { min-height:34px; }
+.street-tips { border-radius:var(--r-lg); }
+.street-tips li { margin:5px 0; }
+.street-banner { border-radius:var(--r-md); }
+.foot { line-height:1.6; padding:0 6px; color:var(--faint); }
+.card:target { outline-offset:1px; }
+@media (min-width:700px) {
+  .stats { grid-template-columns:repeat(5,minmax(0,190px)); }
+  .card { padding:14px 16px 12px; }
+  .main { font-size:1.3rem; }
+}
+@media (max-width:520px) {
+  .wrap { padding:10px 10px calc(48px + env(safe-area-inset-bottom)); }
+  .tabs { margin:8px -10px 10px; padding:8px 10px; }
+  h1 { font-size:1.16rem; }
+  .stats { gap:6px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .stat { padding:7px 8px 6px; }
+  .stat b { font-size:.98rem; }
+  .card { padding:11px 12px 9px; }
+  .teams { font-size:1.02rem; }
+  .main { font-size:1.12rem; }
+  .refs { grid-template-columns:1fr; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .tab, .extras > details > summary { transition:color .12s, background-color .12s, border-color .12s; }
+}
+
+/* 角球方向 chip — same weight as 大小參考; 真票 stronger; 馬會未開盤 tiny muted */
+.testver-row { margin:4px 0 2px; }
+.chip.testver { display:inline-block; font-size:.7rem; padding:1px 8px; border-radius:999px; border:1px dashed var(--border); background:var(--chip); color:var(--muted); }
+.chip.testver b { margin-right:4px; }
+.chip.testver.testver-none { opacity:.7; }
+.chip.testver .tv-lock { margin-left:3px; opacity:.8; }
+/* 2026-10-22 statjump: tappable win-rate cards → filtered 快速一覽 */
+.stat[data-jump] { cursor:pointer; }
+.stat[data-jump] .lab { text-decoration:underline dotted; text-underline-offset:2px; text-decoration-thickness:1px; }
+.stat[data-jump] .h48sub { text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }
+.stat[data-jump]:hover, .stat[data-jump]:focus-visible { border-color:var(--muted); outline:none; }
+.sj-ov { display:none; position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,.6); overflow:auto; -webkit-overflow-scrolling:touch; }
+.sj-ov.on { display:block; }
+body.sj-lock { overflow:hidden; }
+.sj-panel { max-width:860px; margin:16px auto; background:var(--card); border:1px solid var(--border); border-radius:var(--r-md); padding:10px 12px; }
+.sj-top { display:flex; align-items:flex-start; gap:8px; position:sticky; top:0; background:var(--card); padding-bottom:6px; }
+.sj-ttl { flex:1; min-width:0; font-size:.85rem; line-height:1.35; }
+.sj-rate { color:var(--good); font-weight:800; }
+.sj-cnt { color:var(--faint); font-size:.72rem; }
+.sj-back, .sj-x { background:var(--chip); color:var(--text); border:1px solid var(--border); border-radius:999px; padding:4px 10px; font-size:.8rem; cursor:pointer; white-space:nowrap; }
+.sj-tw { overflow-x:auto; }
+.sj-t { width:100%; border-collapse:collapse; font-size:.76rem; }
+.sj-t th, .sj-t td { text-align:left; padding:4px 5px; border-bottom:1px solid var(--border); white-space:nowrap; }
+.sj-t td:nth-child(3) { white-space:normal; min-width:120px; }
+.sj-t td:nth-child(4) { white-space:normal; }
+.sj-t .paper-note { margin-left:6px; vertical-align:middle; font-weight:800; }
+.sj-t th { color:var(--muted); font-weight:600; }
+.sj-w { color:var(--good); font-weight:700; } .sj-l { color:#ff6b6b; font-weight:700; } .sj-p { color:var(--muted); } .sj-pend { color:var(--faint); }
+.sj-sc { color:var(--muted); margin-left:3px; }
+/* 2026-10-22 statjump2: 開賽中 / 即將開賽 / 已完場 sections */
+.sj-t tr.sj-sec td { background:var(--chip); color:var(--text); font-weight:700; font-size:.74rem; padding:5px 6px; white-space:normal; }
+.sj-t tr.sj-sec td small { color:var(--faint); font-weight:400; margin-left:4px; }
+.sj-up { color:#4da3ff; font-weight:700; } .sj-ip { color:var(--warn, #f0b429); font-weight:700; }
+.sj-lk { color:var(--faint); font-size:.68rem; margin-left:3px; }
+.sj-empty, .sj-note { color:var(--faint); font-size:.72rem; padding:8px 2px 2px; }
+@media (max-width:640px) { .sj-panel { margin:0; border-radius:0; min-height:100%; } .sj-t { font-size:.72rem; } .sj-t td:nth-child(2), .sj-t th:nth-child(2) { max-width:60px; overflow:hidden; text-overflow:ellipsis; } }
+.chip.testver.tv2-multi { white-space:normal; }
+.chip.testver .tv2-n1 { color:var(--text); margin-right:0; }
+.chip.testver .tv2-sep { opacity:.55; margin:0 3px; }
+/* 2026-11-24: 木葉三注 — 卡面只顯示 #1；三注只喺詳情展開／#1 戰績頁「查看三注」 */
+details.tv2-detail { margin:2px 0 0; font-size:.78rem; color:var(--muted); }
+details.tv2-detail > summary { cursor:pointer; font-weight:700; color:var(--text); list-style:none; }
+details.tv2-detail > summary::-webkit-details-marker { display:none; }
+details.tv2-detail > summary::before { content:'▸ '; color:var(--faint); }
+details.tv2-detail[open] > summary::before { content:'▾ '; }
+details.tv2-detail .tv2-all { margin:4px 0 0; line-height:1.45; color:var(--text); }
+details.tv2-detail .tv2-top3 { margin-top:3px; color:var(--faint); font-size:.72rem; }
+.sj-n3link { display:inline-block; margin-left:8px; padding:1px 8px; border:1px solid var(--border); border-radius:999px; background:var(--chip); color:var(--text); font-size:.72rem; font-weight:700; cursor:pointer; }
+.oc-tier.t-na.oc-cr { background:transparent; color:#fde68a !important; border:1px dashed rgba(253,230,138,.7); font-weight:700; font-size:.78rem; padding:0 7px; }
+.ticket-lines .chip.corners-real { border-color:var(--good); color:var(--good); font-weight:700; }
+.pick-tag { margin-left:4px; font-size:.9em; font-weight:700; color:var(--good); white-space:nowrap; }
+.pick-tag.pend { color:var(--muted, #888); font-weight:600; }
+.roi-meta .wr { white-space:nowrap; }
+.ticket-lines .chip.corners-na { font-size:.66rem; padding-top:1px; padding-bottom:1px; }
+.ticket-lines { display:flex; flex-wrap:wrap; gap:5px; margin:6px 0 0; }
+.ticket-lines .chip.corners-off { color:var(--faint); border-style:dashed; opacity:.85; }
+.ticket-lines .chip .muted { color:var(--faint); font-weight:500; }
+/* 覆盤 大小 + 角球 segments — identical structure, kept as unbroken units */
+.fupan .fp-seg { white-space:nowrap; }
+.fupan .cr-out { color:var(--text); font-weight:700; }
+.fupan .cr-off { font-size:.92em; }
+.mm-slim { margin-top:6px; font-size:.74rem; color:var(--muted); }
+.mm-slim b { color:var(--text); font-weight:700; margin-right:4px; }
+.mm-slim .rm-items { margin:4px 0 0; padding-left:1.1em; }
+.mm-slim .rm-items li { margin:2px 0; }
+.pe-block { margin-top:6px; font-size:.8rem; }
+.pe-block .pe-more { margin-top:4px; }
+.pe-block .pe-more > summary { cursor:pointer; font-size:.76rem; color:var(--muted); }
+.disp-summary {
+  margin-top:6px; font-size:.74rem; color:var(--muted); line-height:1.4;
+  display:flex; flex-wrap:wrap; gap:4px 8px; align-items:center;
+}
+.disp-summary:empty { display:none; }
+.disp-summary .ds-chip {
+  font-size:.7rem; font-weight:600; color:var(--muted);
+  background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:1px 8px;
+}
+.warn-chip.nogo { color:#fff; background:#8a2a2a; border-radius:4px; padding:0 4px; }
+.nogo-row { margin:2px 0 4px; }
+.warn-chip.axup { color:#fff; background:#2f7d4a; border:0; border-radius:4px; padding:0 4px; }
+.warn-chip.axweak { color:var(--muted,#9aa); background:transparent; border:1px solid var(--line,#3a3f4a); border-radius:4px; padding:0 4px; font-weight:600; }
+.card.fb-sg { }
+/* 2026-10-29 sigui2: 足球訊號強度（顯示 only）強=實心綠 · 弱=灰 · 唔出票=紅；卡／表／速覽同色 */
+.fb-tier { display:inline-flex; align-items:center; gap:4px; font-weight:900; border-radius:6px; padding:1px 8px; line-height:1.35; white-space:nowrap; font-size:.8rem; margin-right:6px; vertical-align:middle; }
+.fb-tier small { font-size:.7rem; font-weight:800; letter-spacing:0; }
+.fb-tier.t-strong { background:#1f9d57; color:#fff; font-size:1.08rem; letter-spacing:.1em; padding:1px 9px; box-shadow:0 0 0 1px rgba(61,214,140,.55), 0 0 8px rgba(47,208,122,.35); }
+.fb-tier.t-weak { background:transparent; color:var(--faint,#66768c); border:1px solid var(--border,#2a3646); font-weight:600; font-size:.72rem; padding:0 6px; }
+.fb-tier.t-nogo { background:#8a2a2a; color:#fff; font-size:.78rem; }
+.fb-tier.fb-mini { margin-right:5px; }
+.fb-tier.fb-mini.t-strong { font-size:.86rem; padding:0 7px; letter-spacing:.06em; }
+/* 2026-11-30 DISPLAY-ONLY 全莊家讓球「中」：介乎強（實心綠）同弱（灰框） */
+.fb-tier.t-mid { background:rgba(31,157,87,.18); color:#86efac; border:1px solid #3dd68c; font-weight:800; font-size:.86rem; padding:1px 8px; }
+.fb-tier.fb-mini.t-mid { font-size:.78rem; padding:0 7px; }
+.fb-why.t-mid { color:#86efac; font-weight:700; }
+.fb-why.t-mid b { color:#4ade80; font-size:.9rem; }
+.card.fb-t-mid { background:linear-gradient(90deg, rgba(31,157,87,.14), var(--card) 55%); }
+.card.fb-t-mid:not([class*="settled-"]) { box-shadow:inset 5px 0 0 #59c785; }
+.sj-t tr.fb-tr-mid td { background:rgba(31,157,87,.10); }
+.sj-t tr.fb-tr-mid td:first-child { border-left:4px solid #59c785; }
+.street-tips li.fb-li-mid { background:rgba(31,157,87,.10); border-left:4px solid #59c785; padding-left:6px; border-radius:4px; }
+.fb-sigwr b.md { color:#86efac; font-weight:800; }
+/* 2026-11-01 sj_thensig: 勝率戰績表「已完場」列明當初訊號 */
+.fb-tier.t-na { background:transparent; color:var(--faint,#66768c); border:1px dashed var(--border,#2a3646); font-weight:600; font-size:.7rem; padding:0 6px; }
+.sj-siglab { color:var(--faint,#66768c); font-size:.68rem; font-weight:600; margin-right:3px; white-space:nowrap; }
+.fb-why { font-size:.76rem; line-height:1.4; margin:2px 0 5px; color:var(--muted); }
+.fb-why b { font-weight:900; margin-right:4px; }
+.fb-why .fb-wd { display:block; color:var(--muted); font-weight:400; font-size:.72rem; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.fb-why.t-strong { color:#7ee2a8; font-weight:700; }
+.fb-why.t-strong b { color:#3dd68c; font-size:.9rem; }
+.fb-why.t-weak { color:var(--faint,#66768c); }
+.fb-why.t-nogo { color:#ff9b9b; font-weight:700; }
+.card.fb-t-strong { background:linear-gradient(90deg, rgba(31,157,87,.26), rgba(31,157,87,.08) 60%, var(--card)); border-color:#2f7d4a; }
+.card.fb-t-strong:not([class*="settled-"]) { box-shadow:inset 7px 0 0 #2fd07a; }
+.card.fb-t-weak:not([class*="settled-"]) { box-shadow:inset 3px 0 0 var(--skip,#7a8aa0); }
+.card.fb-t-weak { background:var(--card); }
+.card.fb-t-weak .tip-main, .card.fb-t-weak .tip-lab { color:var(--muted); }
+.card.fb-t-nogo { background:linear-gradient(90deg, rgba(138,42,42,.18), var(--card) 50%); }
+.card.fb-t-nogo:not([class*="settled-"]) { box-shadow:inset 5px 0 0 #b23a3a; }
+.sj-t tr.fb-tr-strong td { background:rgba(31,157,87,.20); font-weight:700; }
+.sj-t tr.fb-tr-strong td:first-child { border-left:5px solid #2fd07a; }
+.sj-t tr.fb-tr-weak td { color:var(--faint,#66768c); }
+.sj-t tr.fb-tr-nogo td { background:rgba(138,42,42,.12); }
+.sj-t tr.fb-tr-nogo td:first-child { border-left:4px solid #b23a3a; }
+.street-tips li.fb-li-strong { background:rgba(31,157,87,.18); border-left:5px solid #2fd07a; padding-left:6px; border-radius:4px; font-weight:700; }
+.street-tips li.fb-li-weak a { color:var(--muted); }
+.street-tips li.fb-li-weak .tip-main { color:var(--muted); font-weight:600; }
+.street-tips li.fb-li-nogo { background:rgba(138,42,42,.12); border-left:4px solid #b23a3a; padding-left:6px; border-radius:4px; }
+.fb-sgban { background:rgba(47,125,74,.14); border:1px solid #2f7d4a; border-left:5px solid #2f7d4a; color:#3fb950; font-weight:800; border-radius:8px; padding:6px 10px; margin:6px 0; }
+.fb-sgban small { color:var(--muted); font-weight:400; margin-left:6px; }
+/* 2026-10-29 sigwr: compact 強／弱 signal WR footnote (display only; no new tab/section) */
+.fb-sigwr { margin:4px 0 8px; padding:5px 10px; border-radius:8px; border:1px solid rgba(47,125,74,.35); background:rgba(47,125,74,.08); font-size:.74rem; line-height:1.45; color:var(--text); }
+.fb-sigwr b.sg { color:#2fd07a; font-weight:800; }
+.fb-sigwr b.wk { color:var(--muted); font-weight:700; }
+.fb-sigwr .fb-sig-src { color:var(--muted); font-weight:600; margin-right:4px; }
+.fb-sigwr .fb-sig-extra { color:var(--faint); font-size:.7rem; }
+.fb-sigwr small { color:var(--muted); font-weight:400; }
+.section-meta.fb-sigwr { display:block; margin-top:2px; }
+/* 2026-12-07 wr_sgrows: 介面卡多行強訊號勝率（顯示 only；沿用 fbSigRate／ocSigRate／streetOcSigRate／最終版 tier） */
+.stat .sgrows { display:block; margin-top:3px; line-height:1.35; }
+.stat .sgrow { display:block; font-size:.68rem; font-weight:700; color:var(--text); white-space:normal; overflow-wrap:anywhere; }
+.stat .sgrow .sgl { color:#2fd07a; font-weight:800; margin-right:4px; }
+.stat .sgrow.sg-md .sgl { color:#7dd3fc; }
+.stat .sgrow.sg-wk { color:var(--muted); font-weight:600; }
+.stat .sgrow.sg-wk .sgl { color:var(--muted); }
+.stat .sgrow.sg-h48, .stat .sgrow.sg-h48 .sgl { color:#4da3ff; }
+.stat.top3 .sgrow { color:#fff; }
+.stat.top3 .sgrow .sgl { color:#fff; }
+.stat.top3 .sgrow.sg-h48, .stat.top3 .sgrow.sg-h48 .sgl { color:#4da3ff; }
+a.stat.fl-wr .sgrow .sgl { color:#6ee7b7; }
+a.stat.fl-wr .sgrow.sg-h48, a.stat.fl-wr .sgrow.sg-h48 .sgl { color:#4da3ff; }
+a.stat.fl-wr.top3 .sgrow, a.stat.fl-wr.top3 .sgrow .sgl { color:#fff; }
+/* 2026-11-03 oucr_sig: 大小／角球 強中弱（顯示 only；色同 AH 綠分開 — 大小青、角琥珀） */
+/* 2026-11-03 14:10 vis: mirror AH fb-tier scale — 弱灰幾乎睇唔到係用戶「仍然冇強弱」主因 */
+.oc-tier { display:inline-flex; align-items:center; gap:3px; font-weight:900; border-radius:6px; padding:1px 8px; line-height:1.35; white-space:nowrap; font-size:.8rem; margin-right:6px; vertical-align:middle; flex-shrink:0; }
+.oc-tier .oc-mark { font-weight:900; letter-spacing:.06em; }
+.row1 .oc-tier, .chip .oc-tier { color:inherit; }
+.oc-tier.t-nogo.oc-ou { background:#8a2a2a; color:#fff !important; border:1px solid #b23a3a; font-weight:800; font-size:.86rem; padding:1px 8px; }
+.oc-tier.t-skip.oc-ou { background:rgba(138,42,42,.16); color:#fecaca !important; border:1px solid rgba(248,113,113,.6); font-weight:800; font-size:.8rem; padding:1px 8px; }
+.oc-tier.t-na.oc-ou { background:transparent; color:#e2e8f0 !important; border:1px dashed rgba(226,232,240,.7); font-weight:700; font-size:.78rem; padding:0 7px; }
+.street-tips li.fl-li-pick { background:rgba(2,132,199,.12); border-left:5px solid #0ea5e9; padding-left:6px; border-radius:4px; }
+.street-tips li.fl-li-skip { background:rgba(178,58,58,.18); border-left:4px solid #ff8a8a; padding-left:6px; border-radius:4px; }
+.street-tips li.fl-li-skip .tip-main, .street-tips li.fl-li-skip .tip-main.skip { color:#ff9b9b; font-weight:800; }
+.street-tips li.fl-li-pick .tip-main { color:#a7f3d0; font-weight:800; }
+@media (max-width:640px) {
+  .street-tips li.fl-li-skip .tip-main, .street-tips li.fl-li-pick .tip-main { font-size:.8rem; }
+}
+.oc-tier.t-strong.oc-ou { background:#0284c7; color:#fff !important; box-shadow:0 0 0 1px rgba(14,165,233,.65), 0 0 10px rgba(14,165,233,.4); font-size:1.08rem; letter-spacing:.08em; padding:1px 9px; }
+.oc-tier.t-mid.oc-ou { background:rgba(14,165,233,.14); color:#7dd3fc !important; border:1px solid #0ea5e9; font-weight:800; font-size:.86rem; }
+.oc-tier.t-weak.oc-ou { background:rgba(14,165,233,.08); color:#c7e6fa !important; border:1px solid rgba(56,189,248,.55); font-weight:700; font-size:.78rem; padding:0 7px; }
+.oc-tier.t-strong.oc-cr { background:#b45309; color:#fff !important; box-shadow:0 0 0 1px rgba(245,158,11,.65), 0 0 10px rgba(245,158,11,.35); font-size:1.08rem; letter-spacing:.08em; padding:1px 9px; }
+.oc-tier.t-mid.oc-cr { background:rgba(217,119,6,.14); color:#fcd34d !important; border:1px solid #d97706; font-weight:800; font-size:.86rem; }
+.oc-tier.t-weak.oc-cr { background:rgba(217,119,6,.08); color:#fde68a !important; border:1px solid rgba(251,191,36,.5); font-weight:700; font-size:.78rem; padding:0 7px; }
+.tip-agree.ou-ag { font-size:.72rem; font-weight:800; padding:1px 7px; }
+/* 2026-11-04 fp_vis: 角同向／角反向 mirror OU/AH tier weight — .72rem tip-agree 幾乎睇唔到 */
+.tip-agree.c-ag { display:inline-flex; align-items:center; font-size:.92rem; font-weight:900; padding:2px 10px; margin-left:6px; letter-spacing:.03em; border-radius:8px; line-height:1.35; vertical-align:middle; flex-shrink:0; }
+.tip-agree.c-ag.ag-s { color:#fff !important; background:#059669; border:1px solid rgba(16,185,129,.85); box-shadow:0 0 0 1px rgba(16,185,129,.45), 0 0 8px rgba(16,185,129,.3); }
+.tip-agree.c-ag.ag-o { color:#fff !important; background:#c2410c; border:1px solid rgba(251,146,60,.85); box-shadow:0 0 0 1px rgba(251,146,60,.45), 0 0 8px rgba(251,146,60,.28); }
+/* 2026-11-24: 另一方讓球 同向／反向／唔出票 — 卡片同快速一覽一眼望到；唔出票用紅底 */
+.tip-agree.other-ah { display:inline-flex; align-items:center; font-size:.92rem; font-weight:900; padding:2px 10px; margin-left:6px; letter-spacing:.03em; border-radius:8px; line-height:1.35; vertical-align:middle; flex-shrink:0; }
+.tip-agree.other-ah.ag-x { color:#fff !important; background:#b91c1c; border:1px solid rgba(248,113,113,.9); box-shadow:0 0 0 1px rgba(220,38,38,.5), 0 0 8px rgba(220,38,38,.28); }
+.tip-agree.other-ah.ag-info { color:#fff !important; background:#4338ca; border:1px solid rgba(129,140,248,.85); box-shadow:0 0 0 1px rgba(99,102,241,.45), 0 0 8px rgba(99,102,241,.25); }
+.tip-agree.other-ah.oa-mini { font-size:.78rem; padding:1px 8px; }
+.tip-agree.other-ah.ag-f { color:#fff !important; background:#0f766e; border:1px solid rgba(45,212,191,.85); box-shadow:0 0 0 1px rgba(20,184,166,.45), 0 0 8px rgba(20,184,166,.25); }
+.fp-paper { margin-top:8px; padding:8px 10px; border:1.5px dashed rgba(245,165,36,.55); border-radius:10px; background:rgba(245,165,36,.07); }
+.fp-paper .fp-head { font-size:.78rem; color:var(--muted); margin-bottom:6px; font-weight:700; }
+.fp-paper .fp-head b { color:var(--warn); font-size:.88rem; }
+/* 2026-11-04 fp_contrast: compare/chip/why readable in dark theme both inside .fp-paper AND in-play skip rows / fp-wr tables */
+table.fp-cmp { width:100%; border-collapse:collapse; font-size:.76rem; margin:0 0 8px; color:var(--text); }
+table.fp-cmp th, table.fp-cmp td { border:1px solid var(--border); padding:4px 6px; text-align:left; vertical-align:top; color:var(--text); background:transparent; }
+table.fp-cmp th { color:var(--muted); font-weight:600; background:rgba(0,0,0,.22); }
+.fp-chip { display:inline-block; margin-top:2px; padding:4px 12px; border:1.5px dashed var(--warn); border-radius:999px; color:var(--warn); font-size:.84rem; font-weight:800; background:rgba(245,165,36,.12); }
+.fp-chip.skip { border-color:rgba(245,165,36,.75); color:#fde68a; font-weight:800; background:rgba(245,165,36,.16); }
+.fp-why { font-size:.72rem; color:#cbd5e1; margin-top:4px; }
+.fp-banner { margin:8px 0 12px; padding:10px 12px; border:1px dashed rgba(245,165,36,.45); border-radius:10px; background:rgba(245,165,36,.06); font-size:.8rem; color:var(--muted); }
+.fp-banner strong { color:var(--warn); }
+.fp-stat { font-size:.78rem; margin:6px 0 10px; }
+.fp-stat .n { color:var(--text); font-weight:700; }
+.fp-newbar { margin:8px 0 0; padding:8px 12px; border-radius:10px; border:1px solid rgba(245,165,36,.55); background:linear-gradient(90deg,rgba(245,165,36,.16),rgba(245,165,36,.05)); color:#fde68a; font-size:.84rem; font-weight:700; line-height:1.4; }
+.fp-newbar b { color:#fff; }
+.tab.tab-fp { border:1.5px solid rgba(245,165,36,.75); color:#fbbf24; background:rgba(245,165,36,.1); font-weight:800; }
+.tab.tab-fp.active { background:var(--warn); border-color:var(--warn); color:#111; }
+.tab.tab-fl { border:1.5px solid rgba(52,211,153,.8); color:#6ee7b7; background:rgba(16,185,129,.1); font-weight:800; }
+.tab.tab-fl.active { background:#10b981; border-color:#10b981; color:#06251b; }
+.fp-banner.fl { border-color:rgba(52,211,153,.5); background:rgba(16,185,129,.08); }
+.fp-banner.fl strong { color:#6ee7b7; }
+body[data-page="final_live"] .fp-newbar,
+body[data-page="final_live"] details.usage,
+body[data-page="final_live"] .rule.hkjc-only { display:none !important; }
+/* 2026-12-10 display-only: 最終版按入即見快速一覽（#grpTabs 仍最頂） */
+/* 2026-12-12: final_live 跟馬會主方向同一套 DOM／間格（唔再把 board 抽去頂） */
+.fl-wrline { margin:4px 0 10px; font-size:.88rem; line-height:1.45; }
+.fl-wrline b { color:#a7f3d0; }
+.fl-tips { margin:0 0 12px; }
+.fl-qt td.fl-pick { color:#a7f3d0; font-weight:800; }
+.fl-qt td.fl-skip { color:#ff9b9b; font-weight:800; background:rgba(178,58,58,.22); }
+.fl-qt tr.fl-tr-skip td { background:rgba(178,58,58,.10); }
+.fl-qt td.fl-ag { white-space:nowrap; }
+@media (max-width:640px) {
+  .fl-qt td.fl-skip, .fl-qt td.fl-pick { font-size:.8rem; }
+}
+.fp-wrbar.fl { border-color:rgba(52,211,153,.7); background:linear-gradient(180deg,rgba(16,185,129,.2),rgba(16,185,129,.06)); box-shadow:0 0 0 1px rgba(16,185,129,.15); }
+.fp-wrbar.fl .fp-wrbig .fp-wrpct { color:#a7f3d0; }
+.fp-wrbar.fl .fp-wrlab { color:#6ee7b7; }
+.fp-chip.fl { border-color:rgba(52,211,153,.7); color:#a7f3d0; }
+/* 2026-11-04 fp_contrast: 開賽中未達門檻對照列 — dark-friendly (was #fafafa light-on-light) */
+.fp-skip-cmp td { background:rgba(245,165,36,.06); border-bottom:1px dashed rgba(245,165,36,.45); padding:6px 8px 10px !important; color:var(--text); }
+.fp-skip-cmp .fp-cmp { margin:2px 0 4px; }
+.fp-skip-cmp .fp-why { color:#fde68a; }
+table.fp-wr .fp-chip.skip { color:#fde68a; background:rgba(245,165,36,.16); border-color:rgba(245,165,36,.75); }
+table.fp-wr .fp-why { color:#cbd5e1; }
+/* 2026-11-04 fp_kosort_wr: 最終揀紙上勝率欄 + KO 序（即將升序／歷史降序） */
+.fp-wrbar { display:flex; flex-direction:column; gap:6px; margin:10px 0 14px; padding:14px 16px; border-radius:12px; border:2px solid rgba(245,165,36,.7); background:linear-gradient(180deg,rgba(245,165,36,.18),rgba(245,165,36,.06)); box-shadow:0 0 0 1px rgba(245,165,36,.15); }
+.fp-wrbar .fp-wrbig { font-size:1.28rem; font-weight:900; color:#fff; letter-spacing:.01em; line-height:1.35; }
+.fp-wrbar .fp-wrbig .fp-wrpct { color:#fde68a; }
+.fp-wrbar .fp-wrlab { color:var(--warn); font-weight:800; font-size:.95rem; }
+.fp-wrbar .fp-wrn { color:var(--text); font-weight:800; font-size:1.1rem; }
+.fp-wrbar .fp-wrmeta { color:var(--muted); font-size:.8rem; }
+.fp-wrbar .fp-wrsub { color:#cbd5e1; font-size:.88rem; font-weight:700; }
+.fp-sec { margin:14px 0 6px; font-size:.88rem; font-weight:800; color:var(--warn); }
+.fp-sec small { font-weight:600; color:var(--muted); margin-left:6px; }
+table.fp-wr { width:100%; border-collapse:collapse; font-size:.78rem; margin:0 0 12px; }
+table.fp-wr th, table.fp-wr td { border:1px solid var(--border); padding:5px 7px; text-align:left; vertical-align:top; }
+table.fp-wr th { color:var(--muted); font-weight:700; background:rgba(0,0,0,.18); white-space:nowrap; }
+table.fp-wr td.fp-pick { font-weight:700; color:#fde68a; }
+table.fp-wr td.fp-res { white-space:nowrap; }
+table.fp-wr tr.fp-skip td { opacity:.85; }
+
+.tip-main.nogo { text-decoration:line-through; opacity:.75; }
+.warn-chip { margin-left:4px; font-size:.72em; font-weight:700; white-space:nowrap; color:#ffb4b4;
+  background:rgba(248,113,113,.12); border:1px solid rgba(248,113,113,.45); border-radius:999px; padding:0 6px; }
+.warn-chip.agree-fade { color:#fff; background:#b45309; border:1px solid #fbbf24; }
+.tip-live { margin-left:6px; white-space:nowrap; color:var(--text); font-size:.92em; }
+.tip-live b { font-weight:800; }
+.tip-live .lm { color:#4da3ff; font-weight:600; margin-left:3px; }
+.tip-live.st { opacity:.6; }
+.tip-live small.lg { color:var(--muted,#9aa); font-size:.8em; margin-left:5px; font-weight:500; }
+.tip-live .nocr { color:var(--muted,#9aa); font-weight:500; }
+.tip-live.tip-crl { margin-left:4px; }
+.bb-card { border:1px solid var(--border, #2a2f3a); border-radius:10px; padding:8px 10px; margin:6px 0; }
+.bb-card .bb-h, .bb-h { font-size:.8rem; color:var(--muted); }
+.bb-card .bb-t { font-weight:600; margin:2px 0 4px; }
+.bb-row { font-size:.86rem; margin:2px 0; }
+.bb-pick { font-weight:700; }
+.bb-tag { display:inline-block; font-size:.72rem; padding:1px 6px; border-radius:8px; border:1px solid #888; margin-left:4px; }
+.bb-noedge { border-color:#e0a030; color:#e0a030; }
+.bb-win { color:#3fb950; font-weight:700; } .bb-loss { color:#f85149; font-weight:700; } .bb-push { color:var(--muted); font-weight:700; }
+/* 2026-10-23 bballquick: ⚡強訊號 highlight + quick table */
+.bb-strong { display:inline-block; background:#f85149; color:#fff; font-weight:800; font-size:.74rem; padding:1px 7px; border-radius:8px; margin-left:4px; letter-spacing:.02em; }
+.bb-sl { color:#f85149; font-size:.68rem; margin-left:3px; font-weight:700; }
+.bb-card.bb-sg { background:rgba(248,81,73,.10); border-color:#f85149; border-left:5px solid #f85149; }
+.bb-row.bb-sgrow, .bb-row.bb-sgrow .bb-pick { color:#ff5a4f; font-weight:800; }
+.sj-t tr.bb-sgtr td { background:rgba(255,170,0,.16); color:#ff5a4f; font-weight:700; }
+.sj-t tr.bb-sgtr td:first-child { border-left:4px solid #f85149; }
+.bb-sgban { background:rgba(248,81,73,.14); border:1px solid #f85149; border-left:5px solid #f85149; color:#ff5a4f; font-weight:800; border-radius:8px; padding:6px 10px; margin:6px 0; }
+.bb-sgban small { color:var(--muted); font-weight:400; margin-left:6px; }
+.bb-sgban.old { background:transparent; font-weight:600; }
+.bb-lgf { margin:4px 0 6px; display:flex; flex-wrap:wrap; gap:4px; }  /* 2026-10-23 bballexp league filter */
+.bb-lgf span { border:1px solid var(--muted); border-radius:10px; padding:1px 8px; font-size:.74rem; cursor:pointer; color:var(--muted); }
+.bb-lgf span.on { color:#fff; background:#2f6feb; border-color:#2f6feb; }
+.bb-lgf span.sg { border-color:#f85149; }
+details.bb-rules > summary { cursor:pointer; font-weight:700; }
+/* 2026-11-16 bbui: hide long note / rules / 逐場詳情 by default */
+details.bb-help { margin:8px 0 10px; font-size:.85rem; color:var(--muted); }
+details.bb-help > summary { cursor:pointer; font-weight:700; color:var(--text); padding:4px 0; }
+details.bb-help .street-banner { margin-top:8px; }
+details.bb-help .bb-rules-body { margin-top:8px; line-height:1.55; }
+[data-bbjump] { cursor:pointer; text-decoration:underline dotted; text-underline-offset:2px; }
+.h48, .stat .sub.h48sub { color:#4da3ff; font-weight:600; white-space:nowrap; overflow-wrap:normal; }  /* 2026-10-21 48h rolling stat: blue, distinct from 當日 + 同向/反向 colours */
+.disp-summary .ds-chip.dz-hit {
+  color:#ffb4b4; background:rgba(248,113,113,.12); border-color:rgba(248,113,113,.45);
+}
+.extras > details.more > summary { font-weight:700; }
+.corners-forward { font-size:.85rem; line-height:1.5; }
+.missing-alarm { display:none; margin:8px 0 4px; padding:6px 10px; border-radius:8px;
+  background:#3b0d0d; color:#ffb4b4; border:1px solid #ff5c5c; font-weight:700; font-size:.92rem; }
+.missing-alarm.show { display:inline-block; }
+/* 2026-10-09: 鹿鳴 user advice + 危險區 only on 馬會 tabs */
+body[data-tab="street"] .hkjc-only, body[data-tab="street_inplay"] .hkjc-only, body[data-tab="street_history"] .hkjc-only { display:none !important; }
+.tip-lg { color:var(--muted); font-size:.72rem; margin:0 4px; white-space:nowrap; }
+.missing-alarm b { color:#fff; }
+/* 2026-10-24 bbtabs: group row (⚽足球 / 🏀籃球 / 🎮電競) at very top, sub-tabs row below shows only selected group */
+/* 2026-10-26 bbui: basketball group hides football win-rate / ROI / 馬會·全莊家 header chrome */
+body[data-grp="bb"] .stats,
+body[data-grp="bb"] .fb-sigwr,
+body[data-grp="bb"] .counts,
+body[data-grp="bb"] header > .rule,
+body[data-grp="bb"] header > details.usage,
+body[data-grp="bb"] .fb-only,
+body[data-grp="bb"] #hkjcUpdWrap,
+body[data-grp="bb"] #streetUpdWrap,
+body[data-grp="bb"] .foot,
+body[data-grp="paper_bb"] .stats,
+body[data-grp="paper_bb"] .fb-sigwr,
+body[data-grp="paper_bb"] .counts,
+body[data-grp="paper_bb"] header > .rule,
+body[data-grp="paper_bb"] header > details.usage,
+body[data-grp="paper_bb"] .fb-only,
+body[data-grp="paper_bb"] #hkjcUpdWrap,
+body[data-grp="paper_bb"] #streetUpdWrap,
+body[data-grp="paper_bb"] .foot { display:none !important; }
+/* 2026-12-10: 測試版用自己導航；正式盤口連結唔出現喺測試頁 */
+body[data-page="paper_fb"] .nav-rest:not(.paper-bb-nav),
+body[data-page="paper_bb"] .nav-markets:not(.paper-fb-nav) { display:none !important; }
+/* 測試版足球／籃球：導航＋勝率＋快速一覽置頂（唔被使用建議推落） */
+/* 2026-12-12: 測試版頁跟馬會主方向同一套 DOM／間格（header→tabs→stats→board） */
+/* 2026-12-10: 測試版足球用獨立勝率卡，收埋正式 .stats */
+body[data-grp="paper_fb"] .stats,
+body[data-grp="paper_fb"] .fb-sigwr { display:none !important; }
+.paper-stats { display:none; grid-template-columns:1fr 1fr; gap:8px 12px; margin:8px 0; }
+body[data-grp="paper_fb"] .paper-stats { display:grid !important; }
+body[data-page="paper_bb"] .paper-stats { display:none !important; }
+.paper-stats .paper-stat-col { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.paper-stats .stat { min-width:0; }
+.paper-stats .stat .lab { font-size:.72rem; line-height:1.25; white-space:normal; }
+.paper-stats .stat b { font-size:1.05rem; white-space:nowrap; }
+@media (max-width:720px) {
+  .paper-stats { grid-template-columns:1fr 1fr; gap:6px 8px; }
+  .paper-stats .stat .lab { font-size:.68rem; }
+  .paper-stats .stat b { font-size:.95rem; }
+}
+.paper-banner { margin:8px 0 12px; padding:10px 12px; border-radius:10px; border:1px solid rgba(245,165,36,.55); background:rgba(245,165,36,.08); color:#fde68a; font-size:.84rem; line-height:1.45; }
+.paper-banner b { color:#fff; }
+.paper-pseudo .pp-row { margin:4px 0; font-size:.9rem; }
+.paper-pseudo .pp-lab { color:var(--muted); font-size:.72rem; font-weight:700; margin-right:6px; }
+.paper-pseudo .pp-main { color:var(--good); font-weight:800; }
+.paper-pseudo .pp-none { color:var(--skip); font-weight:600; }
+.paper-pseudo .pp-skip { display:none; }
+.tabs.grp { position:static; flex-wrap:nowrap; overflow:visible; gap:6px; margin:0 0 2px; padding:8px 0 4px; background:transparent; border-bottom:none; backdrop-filter:none; }
+.gtab { flex:1 1 0; min-width:0; border:1px solid var(--border); background:var(--chip); color:var(--muted); border-radius:999px; padding:8px 2px; font-size:.78rem; font-weight:700; min-height:38px; cursor:pointer; white-space:nowrap; text-decoration:none; display:flex; align-items:center; justify-content:center; }
+.gtab.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+@media (max-width:700px) {
+  .gtab { font-size:.68rem; padding:7px 1px; min-height:34px; }
+}
+.bb-rt td:nth-child(4) { font-weight:800; }
+.bb-rt td:nth-child(3) { white-space:normal; min-width:110px; }
+.bb-rt td:nth-child(5), .bb-rt td:nth-child(6) { white-space:nowrap; }
+.bb-rt .bb-strong { margin-left:3px; }
+
+.fresh-bar { position:sticky; top:0; z-index:50; margin:0 -14px 10px; padding:6px 14px;
+  background:rgba(15,20,25,.96); border-bottom:1px solid var(--border); font-size:.82rem;
+  display:flex; flex-wrap:wrap; gap:4px 10px; align-items:center; backdrop-filter:blur(4px); }
+.fresh-bar b { color:var(--text); }
+.fresh-bar .fb-age { color:var(--muted); }
+.fresh-bar .fb-chk { color:var(--muted); font-size:.74rem; }
+.fresh-bar.aging .fb-age { color:var(--warn); font-weight:700; }
+.fresh-bar button { background:var(--chip); color:var(--text); border:1px solid var(--border);
+  border-radius:6px; padding:2px 8px; font-size:.76rem; cursor:pointer; }
+.fresh-bar button.fb-req { background:#1f4d2b; border-color:#3fb950; font-weight:700; padding:4px 10px; font-size:.82rem; }
+.fresh-bar .fb-req-st { color:var(--muted); font-size:.74rem; flex-basis:100%; }
+.fresh-bar .fb-req-st.pend { color:var(--warn); font-weight:700; }
+.stale-banner { display:none; margin:0 0 10px; padding:9px 12px; border-radius:8px;
+  background:#4a0f12; color:#fff; border:2px solid #ff4d4f; font-weight:800; font-size:.95rem; }
+.stale-banner.show { display:block; }
+.flip-toast { display:none; position:fixed; left:10px; right:10px; bottom:12px; z-index:60; max-width:940px;
+  margin:0 auto; padding:10px 12px; border-radius:10px; background:#5c1a00; color:#fff; border:2px solid #ff7a45;
+  font-weight:800; font-size:.92rem; cursor:pointer; box-shadow:0 6px 24px rgba(0,0,0,.5); }
+.flip-toast.show { display:block; }
+.street-tips .tip-flip { display:inline-block; margin-left:8px; padding:1px 6px; border-radius:5px;
+  background:#5a1414; color:#fff; border:1px solid #ff4d4f; font-weight:800; font-size:.76rem; }
+.flip-alert { margin:6px 0; padding:6px 10px; border-radius:8px; background:#4a0f12; color:#fff;
+  border:2px solid #ff4d4f; font-weight:800; font-size:.9rem; }
+.flip-alert small { display:block; font-weight:600; color:#ffc9c9; font-size:.74rem; margin-top:2px; }
+@keyframes flipPulse { 0%,100% { box-shadow:0 0 0 0 rgba(255,77,79,.0); } 50% { box-shadow:0 0 0 4px rgba(255,77,79,.75); } }
+.flip-live { animation:flipPulse 1.2s ease-in-out 6; outline:2px solid #ff4d4f; outline-offset:2px; border-radius:8px; }
+li.flip-live { background:rgba(255,77,79,.10); }
+
+</style>
+
+<!-- BIGWR-CSS-START -->
+<style>
+
+/* HKJ-202 DISPLAY-ONLY 大勝率卡：五大介面；唔改鎖定顯示／主方向 */
+.stats.big-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+  align-items: stretch;
+  margin: 8px 0 10px;
+}
+.stats.big-stats .big-card {
+  background: var(--card2, #141c27);
+  border: 1px solid var(--line, #2a3646);
+  border-radius: 12px;
+  padding: 8px 10px 7px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.stats.big-stats .big-title {
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  color: #e2e8f0;
+  margin: 0 0 2px;
+}
+.stats.big-stats .big-card > .stat {
+  display: block;
+  padding: 3px 0 2px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  margin: 0;
+}
+.stats.big-stats .big-card > .stat .lab {
+  font-size: .66rem;
+  font-weight: 700;
+  color: var(--muted, #94a3b8);
+  display: inline;
+  margin-right: 6px;
+}
+.stats.big-stats .big-card > .stat b {
+  font-size: .86rem;
+  font-weight: 800;
+}
+.stats.big-stats .big-card > .stat .sgrows {
+  margin-top: 1px;
+}
+.stats.big-stats .big-card > .stat .sgrow {
+  font-size: .62rem;
+}
+.stats.big-stats .big-note {
+  font-size: .6rem;
+  color: var(--faint, #64748b);
+  line-height: 1.35;
+  margin-top: 2px;
+}
+.stats.big-stats .big-card > .stat.empty { opacity: .55; }
+@media (max-width: 520px) {
+  .stats.big-stats { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .stats.big-stats .big-card[data-big="kakashi"] { grid-column: 1 / -1; }
+}
+/* hide old paper-stats strip when big cards already carry those ids */
+.paper-stats { display: none !important; }
+/* fused model line on cards */
+[data-model-fuse] {
+  font-size: 12px;
+  line-height: 1.35;
+  margin: 2px 0;
+  color: #f6e7a8;
+  font-weight: 600;
+}
+[data-model-fuse] .fuse-sub {
+  color: #9ad0ff;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.univ-card{background:var(--card,#0f1720);border:1px solid var(--line,#2a3646);border-radius:12px;padding:10px 12px;margin:0 0 10px}
+.univ-card .teams{font-size:1.05rem;font-weight:800;margin:0 0 4px}
+.univ-card .meta{font-size:.74rem;color:var(--muted,#94a3b8);margin:0 0 6px}
+.univ-line{font-size:.78rem;line-height:1.45;margin:2px 0;color:#e2e8f0}
+.univ-line b{color:#f6e7a8}
+.univ-sec{font-size:.8rem;font-weight:800;margin:14px 0 8px;color:#cbd5e1}
+</style>
+<!-- BIGWR-CSS-END -->
+</head>
+<body data-tab="universal_ah" data-page="universal_ah" data-page-file="universal-ah.html" data-grp="fb">
+<div class="wrap">
+<div class="tabs grp" id="grpTabs" role="tablist" aria-label="分類">
+    <a class="gtab active" data-grp="fb" href="final_pick.html">⚽足球</a>
+    <a class="gtab" data-grp="paper_fb" href="paper_fb.html">測試版足球</a>
+    <a class="gtab" data-grp="bb" href="bb.html">🏀籃球</a>
+    <a class="gtab" data-grp="paper_bb" href="paper_bb.html">測試版籃球</a>
+    <a class="gtab" data-grp="es" id="gtabEs" style="display:none" href="#">🎮電競</a>
+  </div>
+  <div id="hkTopSlot"></div>
+  <div class="fresh-bar" id="freshBar"><span>資料時間 <b id="fbAt">17:26:57</b> HKT</span><span class="fb-age" id="fbAge"></span><span class="fb-chk" id="fbChk">每 60 秒自動檢查更新</span><button type="button" id="fbNow">立即更新</button><button type="button" id="fbReq" class="fb-req">即時更新票</button><span class="fb-req-st" id="fbReqSt"></span></div>
+  <div class="stale-banner" id="staleBanner"></div>
+  <div class="flip-toast" id="flipToast"></div>
+  <header>
+    <div class="topbar">
+      <h1>馬會讓球</h1>
+      <span class="upd"><span id="hkjcUpdWrap" title="馬會賠率（HKJC 盤口快照）實際抓取時間">馬會 賠率最後更新 <strong id="hkjcUpdAt">10:11 HKT</strong></span> · <span id="streetUpdWrap" title="全莊家街盤（titan007 亞指快照）實際抓取時間">全莊家 賠率最後更新 <strong id="streetUpdAt">10:14 HKT</strong></span> · <span title="最新重建／檢查時間（馬會＋全莊家共用）">最新檢查 <strong id="updatedAt">09:24</strong></span></span>
+    </div>
+  <div class="paper-stats" title="測試版勝率＝紙上：跟；按測試頁顯示邊結算；走水／跳過／無紙上不入分母。馬會同全莊分開計。獨立於正式勝率。">
+    <div class="paper-stat-col" aria-label="測試版馬會">
+      <div class="stat wr empty"><span class="lab">測試版馬會讓球當日勝率</span><b>—</b></div>
+      <div class="stat wr empty"><span class="lab">測試版馬會大小當日勝率</span><b>—</b></div>
+      <div class="stat wr empty"><span class="lab">測試版馬會角球當日勝率</span><b>—</b></div>
+    </div>
+    <div class="paper-stat-col" aria-label="測試版全莊">
+      <div class="stat wr empty"><span class="lab">測試版全莊讓球當日勝率</span><b>—</b></div>
+      <div class="stat wr empty"><span class="lab">測試版全莊大小當日勝率</span><b>—</b></div>
+      <div class="stat wr empty"><span class="lab">測試版全莊角球當日勝率</span><b>—</b></div>
+    </div>
+  </div>
+        <div class="stats big-stats" id="bigStats" aria-label="大勝率卡">
+      <div class="big-card" data-big="hkjc-ah" id="bigCardHkjcAh" title="馬會讓球大勝率卡：主方向＋同組模型／訊號（點細項可睇戰績）">
+        <div class="big-title">馬會讓球</div>
+        <div class="stat wr" id="hkjcWinRateWrap"><span class="lab">主方向</span><b id="hkjcWinRate">—</b></div>
+        <a class="stat wr fl-wr" id="finalLiveWinRateWrap" href="final.html" title="最終版當日勝率（走水／跳過不入分母）"><span class="lab">最終版</span><b id="finalLiveWinRate">—</b></a>
+        <div class="stat wr testver-wr empty" id="testVerWinRateWrap" title="木葉·甲勝率＝完場【木葉·甲】（T-15 鎖）勝／場；半贏算勝、半輸算負；走水不入分母。只供測試，獨立於馬會勝率。"><span class="lab">木葉·甲</span><b id="testVerWinRate">—</b></div>
+        <div class="stat wr testver-wr empty" id="testVer2N1Wrap" title="木葉·乙 #1：勝／場（半贏算勝、半輸算負；走水不入分母）＋ROI（每注1單位）。只供測試，唔影響主方向。"><span class="lab">木葉·乙 #1</span><b id="testVer2N1">—</b></div>
+        <div class="stat wr empty" id="paperAhWinRateWrap"><span class="lab">測試版馬會讓球</span><b id="paperAhWinRate">—</b></div>
+        <div class="big-note" id="bigNoteHkjcAh">副方向／正式規則已融喺模型入面顯示；點主方向或細項睇詳細數字</div>
+      </div>
+      <div class="big-card" data-big="kakashi" id="bigCardKakashi" title="卡卡西讓球大勝率卡（澳門 K-FIX；正式規則／副方向顯示融合）">
+        <div class="big-title">卡卡西讓球</div>
+        <div class="stat wr" id="kakashiWinRateWrap" title="卡卡西勝率＝卡卡西頁顯示方向（澳門 K-FIX）完場結算；半贏算勝、半輸算負；走水、無澳、死水、無向不入勝率分母。ROI 用澳門收盤水，缺水用 1.90。"><span class="lab">卡卡西</span><b id="kakashiWinRate">—</b></div>
+        <div class="big-note">主方向＋正式規則＋副方向融為一體顯示（唔另開三欄）</div>
+      </div>
+      <div class="big-card" data-big="street-ah" id="bigCardStreetAh" title="全莊家讓球大勝率卡（唔包卡卡西；卡卡西獨立）">
+        <div class="big-title">全莊家讓球</div>
+        <div class="stat wr" id="streetWinRateWrap"><span class="lab">主方向</span><b id="streetWinRate">—</b></div>
+        <div class="stat wr empty" id="paperStAhWinRateWrap"><span class="lab">測試版全莊</span><b id="paperStAhWinRate">—</b></div>
+        <div class="big-note">副方向／正式規則融喺全莊家模型；卡卡西唔計入呢張卡</div>
+      </div>
+      <div class="big-card" data-big="corner" id="bigCardCorner" title="全部角球：馬會＋全莊家">
+        <div class="big-title">全部角球</div>
+        <div class="stat wr corner-wr empty" id="cornerWinRateWrap" title="角球大小率＝完場馬會角球方向勝／場；走水、欠角球、無盤不入分母。"><span class="lab">馬會角球</span><b id="cornerWinRate">—</b></div>
+        <div class="stat wr" id="streetCrWinRateWrap" title="全莊家角球率＝完場【角球】真票勝／場；走水／均勢／欠角球不入分母。"><span class="lab">全莊家角球</span><b id="streetCrWinRate">—</b></div>
+        <div class="stat wr empty" id="paperCorWinRateWrap"><span class="lab">測試版馬會角球</span><b id="paperCorWinRate">—</b></div>
+        <div class="stat wr empty" id="paperStCorWinRateWrap"><span class="lab">測試版全莊角球</span><b id="paperStCorWinRate">—</b></div>
+        <div class="big-note">角球副方向融喺對應模型細字</div>
+      </div>
+      <div class="big-card" data-big="ou" id="bigCardOu" title="全部大小球：馬會＋全莊家">
+        <div class="big-title">全部大小球</div>
+        <div class="stat wr" id="hkjcOuWinRateWrap"><span class="lab">馬會大小</span><b id="hkjcOuWinRate">—</b></div>
+        <div class="stat wr" id="streetOuWinRateWrap" title="全莊家大小率＝完場【大小】（街外參考）勝／場；走水／無大小不入分母"><span class="lab">全莊家大小</span><b id="streetOuWinRate">—</b></div>
+        <div class="stat wr empty" id="paperOuWinRateWrap"><span class="lab">測試版馬會大小</span><b id="paperOuWinRate">—</b></div>
+        <div class="stat wr empty" id="paperStOuWinRateWrap"><span class="lab">測試版全莊大小</span><b id="paperStOuWinRate">—</b></div>
+        <div class="big-note">大小球副方向融喺對應模型細字</div>
+      </div>
+    </div>
+    <div class="fb-sigwr fb-only" id="fbSigWrNote" title="強＝AX 升級且無唔出票；弱＝有正式方向、通過唔出票、無⚡；唔出票不入分母。顯示向，唔改票／方向／注碼。跟開賽日（HKT）；48h＝滾動48小時。">⚽強／弱勝率 <span id="fbSigWrBody">計算中…</span></div>
+    <div class="counts">
+      <span id="missingAlarm" class="missing-alarm" title="3小時內開賽但尚無任何票據">漏場警告 <strong id="missingAlarmCount">0</strong></span>
+      <span>即將 <strong id="upcomingCount">0</strong></span>
+      <span>歷史 <strong id="historyCount">0</strong></span>
+      <span>全莊家 <strong id="streetCount">0</strong></span>
+      <span>開賽中 <strong id="streetInplayCount">0</strong></span>
+      <span>全莊家歷史 <strong id="streetHistoryCount">0</strong></span>
+      <span>已覆盤 <strong id="settledCount">0</strong></span>
+    </div>
+    <div class="fp-newbar fb-only" id="fpNewBar">已加 <b>最終揀·紙上</b> 分頁（對照條請入該頁；馬會／全莊卡片底不再重複「紙上」）＋<b>角同向／角反向</b> 標（顯示向·唔改跟盤）</div>
+    <p class="rule hkjc-only">跟盤建議：<b>鹿鳴唔同向 → 跟鹿丸</b>；<b>鳴人高於 58% → 跟鳴人</b>。無讓球場以大小／九尾為主軸。</p>
+    <details class="usage">
+      <summary>用戶使用建議（點開展開）</summary>
+      <div class="body">
+        <ol>
+          <li class="hkjc-only">睇<strong>鹿丸</strong>同<strong>鳴人</strong>兩條亞指對照嚟跟；唔好當獨贏／波膽建議。</li>
+          <li class="hkjc-only">跟盤建議：<b>鹿鳴唔同向 → 跟鹿丸</b>；<b>鳴人高於 58% → 跟鳴人</b>。</li>
+          <li>出票節奏：T-2h → T-45 → T-30 → <b>T-15（封盤附近最終票）</b>；覆盤跟 T-15 盤口，唔跟滾球線。</li>
+          <li>卡片上有 CHANGE 即較早窗口改過向。</li>
+          <li><b>旁註／研究／多市場</b>＝顯示向不進跟盤（卡片頂最多一行摘要；其餘收喺「更多」）。多市場：最接近比數 top-1、角球大細線＋傾向、CP值揀一行。支線·clean 同向摺入主線（conf +2.0pp 顯示）。</li>
+          <li><b>角球真票</b>（2026-10-09 起全部出真票）：馬會＝每場有馬會角球盤都出 C2 方向（大／細＠主盤）；全莊家＝街盤去水方向（回測無優勢）。完場用實際全場角球結算；馬會／全莊家角球率各自獨立，唔入 AH 勝率，唔改 AH 跟盤。</li>
+          <li><b>全莊家四參考</b>＝純佐助／純卡卡西／佐·卡法／卡·佐法（旁註；不進主方向）。</li>
+          <li><b>九尾／大小參考</b>＝大小球旁註（會標盤口，例如「大 2.5」「細 3.25」；欠 2.5 時列出僅有盤口）。LIVE：【九尾·高勝／高敗】優先（兩族同時命中則並排｜）；其次 rules≥65%（2.5），再其次 similar-history baseline（主線任意）；覆盤會顯示大小是否命中。</li>
+          <li><b>無讓球 · 大小主軸</b>＝馬會無亞讓（HDC）但有大小（HIL）嘅場；主方向由<strong>九尾</strong>驅動（大／細＋盤口）。有讓球場仍然跟鳴／鹿 LIVE lock，九尾只係旁註。</li>
+          <li><b>木葉·甲</b>＝只睇馬會初盤→尾盤（唔睇中途變化）嘅測試方向；T-15 鎖盤結算；只供測試，唔影響主方向、快速一覽同馬會勝率；頂部「木葉·甲勝率」獨立計（跟開賽日）。</li>
+          <li>「全莊家即將／未來48h」／「馬會即將／未來48h」可揀開賽日（HKT）篩選未開波（全部／今日／聽日／後日）；「全莊家／歷史」／「歷史／覆盤」可揀開賽日（HKT）睇完場結算（全贏／半贏／走水／半輸／全輸）；勝率跟所選日。</li>
+          <li>「全莊家即將／未來48h」＝街盤參考線，同馬會場次分開睇。</li>
+        </ol>
+        <div class="note">資訊參考、非投注建議。盤口與賽果只顯示來源實數，從不捏造。歷史已出 fade 票保留原樣，唔會事後改寫。</div>
+        <p class="disclaimer"><span class="hkjc-only">跟盤建議：<strong>鹿鳴唔同向跟鹿丸</strong>；<strong>鳴人高於 58% 跟鳴人</strong>。旁註／危險區／研究／多市場＝顯示向不進跟盤。例外：<strong>無讓球場以大小／九尾為主軸</strong>。</span>資訊參考、非投注建議。</p>
+        <p class="design">設計：T-2h／T-45／T-30／T-15 出票即推；覆盤隨重建；另有 2h 兜底</p>
+        <p class="design hkjc-only">跟盤建議：鹿鳴唔同向跟鹿；鳴人＞58%跟鳴</p>
+        <p class="design">全莊家：參考場次</p>
+      </div>
+    </details>
+    <details class="usage dfw hkjc-only">
+      <summary>⚠危險區覆盤（顯示向 · 點開）</summary>
+      <p class="danger-forward" id="dangerForward"></p>
+    </details>
+  </header>
+  <div class="tabs tabs-main" role="tablist">
+    <div class="nav-markets" aria-label="盤口"><div class="nav-cluster nav-hkjc" aria-label="馬會"><a class="tab" data-grp="fb" data-tab="upcoming" href="ah.html">馬會讓球</a>
+      <a class="tab" data-grp="fb" data-tab="upcoming" href="ou.html">馬會大小球</a>
+      <a class="tab" data-grp="fb" data-tab="upcoming" href="corner.html">馬會角球</a>
+      <a class="tab" data-grp="fb" data-tab="kakashi" href="kakashi.html">卡卡西</a>
+      <a class="tab" data-grp="fb" data-tab="sasuke" href="sasuke.html">佐助</a></div><div class="nav-cluster nav-street" aria-label="全莊家"><a class="tab" data-grp="fb" data-tab="street" href="street.html">全莊家讓球</a>
+      <a class="tab" data-grp="fb" data-tab="street" href="street-ou.html">全莊家大小</a>
+      <a class="tab" data-grp="fb" data-tab="street" href="street-corner.html">全莊家角球</a></div></div><div class="nav-rest" aria-label="其他"><a class="tab tab-fl" data-grp="fb" data-tab="final_live" href="final.html">最終版</a>
+      <a class="tab tab-fp" data-grp="fb" data-tab="final_pick" href="final_pick.html">最終揀·紙上</a>
+      <a class="tab" data-grp="fb" data-tab="history" href="ah-hist.html">馬會歷史</a>
+      <a class="tab" data-grp="fb" data-tab="street_inplay" href="street-ip.html">全莊家開賽中</a>
+      <a class="tab" data-grp="fb" data-tab="street_history" href="street-hist.html">全莊家歷史</a>
+      <a class="tab active" data-grp="fb" data-tab="universal_ah" href="universal-ah.html">通用讓球</a>
+      <a class="tab" data-grp="fb" data-tab="universal_oc" href="universal-oc.html">通用角球大小球</a>
+      <a class="tab" data-grp="fb" data-tab="rates" href="rates.html">勝率一覽</a>
+      <a class="tab" data-grp="bb" data-tab="bb_up" href="bb.html">籃球即將</a>
+      <a class="tab" data-grp="bb" data-tab="bb_ip" href="bb-ip.html">籃球開賽中</a>
+      <a class="tab" data-grp="bb" data-tab="bb_res" href="bb-res.html">籃球完結</a></div>
+<h1>通用讓球</h1>
+<p class="sj-note">全模型讓球對照（顯示向）。正式規則同副方向已融合喺所屬模型；卡卡西獨立列出，唔併入全莊家。唔改鎖定顯示／出票／主方向。 資料時間 2026-12-29 17:39:58 HKT。</p>
+<div class="univ-sec">即將／開賽中 · 23 場</div>
+<article class='univ-card'><div class='teams'>西悉尼流浪者女足 vs 坎培拉聯女足</div><div class='meta'>2026-12-28 14:00 HKT · 澳女聯</div><div class='univ-line'><b>馬會主讓球</b> 讓／坎培拉聯女足 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／西悉尼流浪者女足 +0.75（63.3%）</div><div class='univ-line'><b>鹿丸</b> 受／西悉尼流浪者女足 +0.75（55.3%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 西悉尼流浪者女足 +0.75（正式規則未形成方向，跟底）｜副 上盤 坎培拉聯女足 -0.75（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客-0.75 @2&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客-0.75 @2&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;0-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 西悉尼流浪者女足 +0.75（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 西悉尼流浪者女足 +0.75（正式規則·命中4117）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 西悉尼流浪者女足 +0.75（正式規則·命中275）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 西悉尼流浪者女足 +0.75（正式規則·命中558）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 西悉尼流浪者女足 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·西悉尼流浪者女足 +0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 西悉尼流浪者女足 +0.75（正式規則未形成方向，跟底）｜副 下盤 西悉尼流浪者女足 +0.75（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 西悉尼流浪者女足 +0.75（正式規則·命中270）</div></article><article class='univ-card'><div class='teams'>FC悉尼 vs FC麥克阿瑟</div><div class='meta'>2026-12-28 16:00 HKT · 澳超</div><div class='univ-line'><b>馬會主讓球</b> 受／FC麥克阿瑟 +0.75 · clean同向（62.0%）（鳴人）</div><div class='univ-line'><b>鳴人</b> 受／FC麥克阿瑟 +0.75（62.0%）</div><div class='univ-line'><b>鹿丸</b> 讓／FC悉尼 -0.75（51.0%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 FC麥克阿瑟 +0.75（正式規則·命中1）｜副 下盤 FC麥克阿瑟 +0.75（條件無方向，跟原本鳴人·弱）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大2.75 @1.83&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大2.75 @1.83&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 FC悉尼 -0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 FC悉尼 -0.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 FC麥克阿瑟 +0.5（正式規則·命中4281）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 FC悉尼 -0.5（正式規則·命中280）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 FC悉尼 -0.5（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 FC悉尼 -0.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 上·悉尼FC −0.5</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 FC悉尼 -0.5（正式規則未形成方向，跟底）｜副 上盤 FC悉尼 -0.5（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 上·FC悉尼｜卡卡西：下盤 FC麥克阿瑟 +0.5（正式規則·命中286）</div></article><article class='univ-card'><div class='teams'>艾古納 vs 加斯馬哈拉</div><div class='meta'>2026-12-28 23:00 HKT · 埃及超</div><div class='univ-line'><b>馬會主讓球</b> 受／艾古納 +0.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／加斯馬哈拉 +0（61.7%）</div><div class='univ-line'><b>鹿丸</b> 受／加斯馬哈拉 +0（52.7%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 艾古納 0（正式規則未形成方向，跟底）｜副 上盤 加斯馬哈拉 -0（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·加斯馬哈拉 0&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大1.75 @1.92&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大1.75 @1.92&#x27;}], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;2-2&#x27;, &#x27;0-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 加斯馬哈拉 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 加斯馬哈拉 0（正式規則·命中1463）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 加斯馬哈拉 0（正式規則·命中131）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 加斯馬哈拉 0（正式規則·命中378）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 艾古納 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 欠 TEAR</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 艾古納 0（正式規則未形成方向，跟底）｜副 下盤 艾古納 +0（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 加斯馬哈拉 0（正式規則·命中128）</div></article><article class='univ-card'><div class='teams'>阿拉伯建築 vs 阿布基爾化工</div><div class='meta'>2026-12-28 23:00 HKT · 埃及超</div><div class='univ-line'><b>馬會主讓球</b> 讓／阿拉伯建築 -0.25 · clean同向（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／阿拉伯建築 -0.25（62.5%）</div><div class='univ-line'><b>鹿丸</b> 受／阿布基爾化工 +0.25（51.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 阿拉伯建築 -0.25（正式規則未形成方向，跟底）｜副 上盤 阿拉伯建築 -0.25（條件無方向，跟原本鳴人·弱）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·阿布基爾化工 +0.25&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 全場主 @1.91&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;全場主 @1.91&#x27;}], &#x27;top3&#x27;: [&#x27;2-0&#x27;, &#x27;2-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 阿布基爾化工 +0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 阿拉伯建築 -0.25（正式規則·命中4）</div><div class='univ-line'><b>白</b> 白：下盤 阿布基爾化工 +0.25（正式規則·命中4222）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 阿拉伯建築 -0.25（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 阿拉伯建築 -0.25（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 阿布基爾化工 +0.25（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 欠 TEAR</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 阿布基爾化工 +0.25（正式規則·命中1）｜副 上盤 阿拉伯建築 -0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 阿布基爾化工 +0.25（正式規則·命中195）</div></article><article class='univ-card'><div class='teams'>馬里迪莫 vs 布拉加</div><div class='meta'>2026-12-29 02:00 HKT · 葡超</div><div class='univ-line'><b>馬會主讓球</b> 讓／布拉加 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／馬里迪莫 +0.75（50.4%）</div><div class='univ-line'><b>鹿丸</b> 讓／布拉加 -0.75（52.2%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 馬里迪莫 +0.75（正式規則未形成方向，跟底）｜副 上盤 布拉加 -0.75（條件無方向，跟原本鹿丸·弱）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·馬里迪莫 +0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 細2.5 @1.84 ｜ 讓球客-0.75 @1.82&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;細2.5 @1.84&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;讓球客-0.75 @1.82&#x27;}], &#x27;top3&#x27;: [&#x27;0-1&#x27;, &#x27;0-2&#x27;, &#x27;1-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 馬里迪莫 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 布拉加 -0.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：上盤 布拉加 -0.75（正式規則·命中4130）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 布拉加 -0.75（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 布拉加 -0.75（正式規則·命中568）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 布拉加 -0.75（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·布拉加 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 布拉加 -0.75（正式規則·命中1）｜副 下盤 馬里迪莫 +0.75（正式規則形成方向）</div><div class='univ-line'><b>卡卡西</b> 傾向（死水）｜卡卡西：下盤 馬里迪莫 +0.75（正式規則·命中192）</div></article><article class='univ-card'><div class='teams'>奧林比亞艾卡納 vs 佩特捷德</div><div class='meta'>2026-12-29 02:00 HKT · 埃及超</div><div class='univ-line'><b>馬會主讓球</b> 受／佩特捷德 +0（鳴人）</div><div class='univ-line'><b>鳴人</b> 受／佩特捷德 +0（61.7%）</div><div class='univ-line'><b>鹿丸</b> 受／佩特捷德 +0（52.7%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 奧林比亞艾卡納 0（正式規則未形成方向，跟底）｜副 下盤 佩特捷德 +0（平手盤跟底·弱）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·奧林比亞艾卡納 0&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;0-0&#x27;, &#x27;1-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 奧林比亞艾卡納 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 佩特捷德 0（正式規則·命中1048）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 佩特捷德 0（正式規則·命中127）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 佩特捷德 0（正式規則·命中378）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 佩特捷德 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·佩特捷德 0</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 佩特捷德 0（正式規則未形成方向，跟底）｜副 下盤 佩特捷德 0（正式規則形成方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 佩特捷德 0（正式規則·命中128）</div></article><article class='univ-card'><div class='teams'>艾阿里 vs 亞歷山大港聯</div><div class='meta'>2026-12-29 02:00 HKT · 埃及超</div><div class='univ-line'><b>馬會主讓球</b> 受／亞歷山大港聯 +1.25（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／艾阿里 -1.25（53.3%）</div><div class='univ-line'><b>鹿丸</b> 受／亞歷山大港聯 +1.25（57.1%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 亞歷山大港聯 +1.25（正式規則·命中4）｜副 下盤 亞歷山大港聯 +1.25（條件維持原本鹿丸·強）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·亞歷山大港聯 +1.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大2.5 @1.86 ｜ 讓球客+1.25 @1.88&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大2.5 @1.86&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;讓球客+1.25 @1.88&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-2&#x27;, &#x27;4-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 亞歷山大港聯 +1.25（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 亞歷山大港聯 +1.25（正式規則·命中3）</div><div class='univ-line'><b>白</b> 白：下盤 亞歷山大港聯 +1.25（正式規則·命中3985）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 亞歷山大港聯 +1.25（正式規則·命中276）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 亞歷山大港聯 +1.25（正式規則·命中552）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 艾阿里 -1.25（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 下·亞歷山大港聯 +1.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 艾阿里 -1.25（正式規則·命中2）｜副 下盤 亞歷山大港聯 +1.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 亞歷山大港聯 +1.25（正式規則·命中192）</div></article><article class='univ-card'><div class='teams'>基維辛迪 vs 阿洛卡</div><div class='meta'>2026-12-29 02:45 HKT · 葡超</div><div class='univ-line'><b>馬會主讓球</b> 讓／基維辛迪 -0.25（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／基維辛迪 -0.25（62.5%）</div><div class='univ-line'><b>鹿丸</b> 受／阿洛卡 +0.25（51.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 阿洛卡 +0.25（正式規則未形成方向，跟底）｜副 上盤 基維辛迪 -0.25（條件無方向，跟原本鳴人·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·阿洛卡 +0.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 全場主 @1.86&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;全場主 @1.86&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 阿洛卡 +0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 基維辛迪 -0.25（正式規則·命中4）</div><div class='univ-line'><b>白</b> 白：下盤 阿洛卡 +0.25（正式規則·命中4311）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 阿洛卡 +0.25（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 阿洛卡 +0.25（正式規則·命中570）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 基維辛迪 -0.25（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 下·阿洛卡 +0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 基維辛迪 -0.25（正式規則·命中2）｜副 下盤 阿洛卡 +0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 阿洛卡 +0.25（正式規則·命中284）</div></article><article class='univ-card'><div class='teams'>波圖 vs 國民隊</div><div class='meta'>2026-12-29 04:45 HKT · 葡超</div><div class='univ-line'><b>馬會主讓球</b> 受／國民隊 +2.25（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／國民隊 +2.25（56.0%）</div><div class='univ-line'><b>鹿丸</b> 受／國民隊 +2.25（56.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 國民隊 +2.25（正式規則·命中1）｜副 下盤 國民隊 +2.25（條件維持原本鹿丸·強）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·國民隊 +2.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大3.5 @1.95&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大3.5 @1.95&#x27;}], &#x27;top3&#x27;: [&#x27;3-1&#x27;, &#x27;3-2&#x27;, &#x27;4-2&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 國民隊 +2.25（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 國民隊 +2.25（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 國民隊 +2.25（正式規則·命中3756）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 國民隊 +2.25（正式規則·命中272）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 國民隊 +2.25（正式規則·命中544）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 國民隊 +2.25（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 下·國民隊 +2.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 國民隊 +2.25（正式規則·命中1）｜副 下盤 國民隊 +2.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 上·波尔图（K-FIX；澳Δ=-0.06）｜卡卡西：下盤 國民隊 +2.25（正式規則·命中264）</div></article><article class='univ-card'><div class='teams'>墨爾本勝利 vs 威靈頓鳳凰</div><div class='meta'>2026-12-29 16:45 HKT · 澳超</div><div class='univ-line'><b>馬會主讓球</b> 受／威靈頓鳳凰 +0.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／墨爾本勝利 -0.25（60.4%）</div><div class='univ-line'><b>鹿丸</b> 受／威靈頓鳳凰 +0.25（53.1%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 威靈頓鳳凰 +0.25（正式規則·命中1）｜副 下盤 威靈頓鳳凰 +0.25（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·威靈頓鳳凰 +0.25&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.25 @1.87&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.25 @1.87&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 墨爾本勝利 -0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 墨爾本勝利 -0.25（正式規則·命中4）</div><div class='univ-line'><b>白</b> 白：下盤 威靈頓鳳凰 +0.25（正式規則·命中4313）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 威靈頓鳳凰 +0.25（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 威靈頓鳳凰 +0.25（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 墨爾本勝利 -0.25（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 下·惠灵顿凤凰 +0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 墨爾本勝利 -0.25（正式規則·命中2）｜副 下盤 威靈頓鳳凰 +0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 威靈頓鳳凰 +0.25（正式規則·命中283）</div></article><article class='univ-card'><div class='teams'>華迪戴加 vs 佩特雷姆</div><div class='meta'>2026-12-29 23:00 HKT · 埃及超</div><div class='univ-line'><b>鳴人</b> 受／佩特雷姆 +0.75（48.9%）</div><div class='univ-line'><b>鹿丸</b> 讓／華迪戴加 -0.75（52.8%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 佩特雷姆 +0.75（正式規則·命中1）｜副 下盤 佩特雷姆 +0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客+0.75 @1.86&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客+0.75 @1.86&#x27;}], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;0-0&#x27;, &#x27;1-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 華迪戴加 -0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 佩特雷姆 +0.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：上盤 華迪戴加 -0.75（正式規則·命中4211）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 華迪戴加 -0.75（正式規則·命中284）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 華迪戴加 -0.75（正式規則·命中566）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 華迪戴加 -0.75（正式規則·命中4）</div><div class='univ-line'><b>全莊家讓球</b> 上·瓦迪戴加 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 華迪戴加 -0.75（正式規則·命中4）｜副 下盤 佩特雷姆 +0.75（副方向正式規則·命中2）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 佩特雷姆 +0.75（正式規則·命中193）</div></article><article class='univ-card'><div class='teams'>塔拉雅 vs 切拉米卡克里奧帕特拉</div><div class='meta'>2026-12-29 23:00 HKT · 埃及超</div><div class='univ-line'><b>鳴人</b> 讓／切拉米卡克里奧帕特拉 -0.25（51.2%）</div><div class='univ-line'><b>鹿丸</b> 受／塔拉雅 +0.25（61.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 塔拉雅 +0.25（正式規則·命中2）｜副 下盤 塔拉雅 +0.25（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·切拉米卡克里奧帕特拉 −0.25&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主+0.25 @1.8&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主+0.25 @1.8&#x27;}], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;2-2&#x27;, &#x27;3-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 塔拉雅 +0.25（正式規則·命中3）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 塔拉雅 +0.25（正式規則·命中3474）</div><div class='univ-line'><b>佐助</b> 佐助：未有方向（正式規則·命中200）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：未有方向（正式規則·命中400）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 塔拉雅 +0.25（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 上·切拉米卡克里奧帕特拉 −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 塔拉雅 +0.25（正式規則·命中2）｜副 未有方向</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 塔拉雅 +0.25（正式規則·命中199）</div></article><article class='univ-card'><div class='teams'>艾阿恩 vs 阿吉曼會</div><div class='meta'>2026-12-29 23:45 HKT · 阿聯酋超</div><div class='univ-line'><b>鳴人</b> 受／阿吉曼會 +1.75（48.8%）</div><div class='univ-line'><b>鹿丸</b> 讓／艾阿恩 -1.75（54.3%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 阿吉曼會 +1.75（正式規則未形成方向，跟底）｜副 上盤 艾阿恩 -1.75（條件維持原本鹿丸·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·阿吉曼會 +1.75&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-1.75 @1.98&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-1.75 @1.98&#x27;}], &#x27;top3&#x27;: [&#x27;3-1&#x27;, &#x27;4-0&#x27;, &#x27;4-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 阿吉曼會 +1.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 艾阿恩 -1.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 阿吉曼會 +1.5（正式規則·命中3212）</div><div class='univ-line'><b>佐助</b> 佐助：未有方向（正式規則·命中190）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：未有方向（正式規則·命中384）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：未有方向（未有方向）</div><div class='univ-line'><b>全莊家讓球</b> 欠佐助（六莊投票 3:2，未達 2/3）</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：未有方向（未有方向）｜副 下盤 阿吉曼會 +1.5（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 阿吉曼會 +1.5（正式規則·命中192）</div></article><article class='univ-card'><div class='teams'>現代體育 vs 馬斯里</div><div class='meta'>2026-12-30 02:00 HKT · 埃及超</div><div class='univ-line'><b>鳴人</b> 讓／馬斯里 -0.25（54.7%）</div><div class='univ-line'><b>鹿丸</b> 受／現代體育 +0.25（56.4%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 現代體育 +0.25（正式規則·命中1）｜副 下盤 現代體育 +0.25（條件無方向，跟原本鹿丸·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主+0.25 @1.92&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主+0.25 @1.92&#x27;}], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;0-0&#x27;, &#x27;0-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 現代體育 +0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 馬斯里 -0.25（正式規則·命中4）</div><div class='univ-line'><b>白</b> 白：下盤 現代體育 +0.25（正式規則·命中3474）</div><div class='univ-line'><b>佐助</b> 佐助：未有方向（正式規則·命中196）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：未有方向（正式規則·命中400）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 現代體育 +0.25（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 欠佐助（六莊投票 2:2，未達 2/3）</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 現代體育 +0.25（正式規則·命中2）｜副 未有方向</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 現代體育 +0.25（正式規則·命中199）</div></article><article class='univ-card'><div class='teams'>澤德FC vs 索莫哈</div><div class='meta'>2026-12-30 02:00 HKT · 埃及超</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：未有方向（未有方向）｜副 下盤 索莫哈 +0.25（條件無方向，跟原本鹿丸·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;2-2&#x27;, &#x27;3-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：未有方向（未有方向）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 澤德FC -0.25（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 索莫哈 +0.25（正式規則·命中4310）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 澤德FC -0.25（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 澤德FC -0.25（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 澤德FC -0.25（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·澤德FC −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 澤德FC -0.25（正式規則·命中1）｜副 上盤 澤德FC -0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 索莫哈 +0.25（正式規則·命中199）</div></article><article class='univ-card'><div class='teams'>AC卡薩比亞 vs 法馬利卡奧</div><div class='meta'>2026-12-30 02:45 HKT · 葡超</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：未有方向（未有方向）｜副 上盤 法馬利卡奧 -0.25（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 細2.25 @1.83&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;細2.25 @1.83&#x27;}], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;0-0&#x27;, &#x27;0-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：未有方向（未有方向）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 法馬利卡奧 0（正式規則·命中1052）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 法馬利卡奧 0（正式規則·命中130）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 法馬利卡奧 0（正式規則·命中376）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 法馬利卡奧 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·法馬利卡奧 −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 法馬利卡奧 0（正式規則未形成方向，跟底）｜副 下盤 AC卡薩比亞 +0（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 法馬利卡奧 0（正式規則·命中183）</div></article><article class='univ-card'><div class='teams'>侯城 vs 列斯聯</div><div class='meta'>2026-12-30 03:30 HKT · 英超</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：未有方向（未有方向）｜副 下盤 侯城 +0.75（條件維持原本鹿丸·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客-0.75 @1.98&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客-0.75 @1.98&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;0-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：未有方向（未有方向）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 侯城 +0.75（正式規則·命中4127）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 侯城 +0.75（正式規則·命中278）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 列斯聯 -0.75（正式規則·命中568）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 列斯聯 -0.75（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 下·侯城 +0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 列斯聯 -0.75（正式規則·命中2）｜副 上盤 列斯聯 -0.75（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·侯城（K-FIX；澳Δ=-0.05）｜卡卡西：下盤 侯城 +0.75（正式規則·命中272）</div></article><article class='univ-card'><div class='teams'>熱刺 vs 白禮頓</div><div class='meta'>2026-12-30 03:30 HKT · 英超</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：未有方向（未有方向）｜副 上盤 白禮頓 -0（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客-0 @1.83 ｜ 大2.75 @1.83&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客-0 @1.83&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.75 @1.83&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;2-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：未有方向（未有方向）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 熱刺 +0.25（正式規則·命中3879）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 白禮頓 -0.25（正式規則·命中275）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 白禮頓 -0.25（正式規則·命中550）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 熱刺 +0.25（正式規則·命中5）</div><div class='univ-line'><b>全莊家讓球</b> 上·白禮頓 −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 熱刺 +0.25（正式規則·命中5）｜副 上盤 白禮頓 -0.25（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 上·布莱顿（K-FIX；澳Δ=+0.03）｜卡卡西：下盤 熱刺 +0.25（正式規則·命中276）</div></article><article class='univ-card'><div class='teams'>愛華頓 vs 曼城</div><div class='meta'>2026-12-30 04:15 HKT · 英超</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：未有方向（未有方向）｜副 上盤 曼城 -0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;2-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：未有方向（未有方向）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 愛華頓 +1（正式規則·命中3958）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 愛華頓 +1（正式規則·命中275）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 愛華頓 +1（正式規則·命中550）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 曼城 -1（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·曼城 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 曼城 -1（正式規則·命中1）｜副 上盤 曼城 -1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 愛華頓 +1（正式規則·命中273）</div></article><article class='univ-card'><div class='teams'>賓菲加 vs 士砵亭</div><div class='meta'>2026-12-30 04:45 HKT · 葡超</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 士砵亭 +0.75（正式規則·命中1）｜副 上盤 賓菲加 -0.75（條件無方向，跟原本鹿丸·弱）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: False, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.75 @1.8&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.75 @1.8&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;2-0&#x27;, &#x27;1-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：未有方向（未有方向）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 賓菲加 -0.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 士砵亭 +0.75（正式規則·命中4132）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 賓菲加 -0.75（正式規則·命中282）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 賓菲加 -0.75（正式規則·命中566）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 賓菲加 -0.75（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·賓菲加 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 賓菲加 -0.75（正式規則·命中1）｜副 上盤 賓菲加 -0.75（副方向正式規則·命中2）</div><div class='univ-line'><b>卡卡西</b> 上·賓菲加｜卡卡西：下盤 士砵亭 +0.75（正式規則·命中269）</div></article><article class='univ-card'><div class='teams'>多哈艾阿拉比 vs 魯賽爾城</div><div class='meta'>2026-12-28 21:00 HKT · 卡塔杯</div><div class='univ-line'><b>馬會主讓球</b> 受／魯賽爾城 +0.75（鳴人）</div><div class='univ-line'><b>鳴人</b> 受／魯賽爾城 +0.75（62.1%）</div><div class='univ-line'><b>鹿丸</b> 讓／多哈艾阿拉比 -0.75（52.7%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 多哈艾阿拉比 -0.75（正式規則·命中1）｜副 上盤 多哈艾阿拉比 -0.75（條件翻原本鳴人·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·魯賽爾城 +0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 全場主 @1.91&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;全場主 @1.91&#x27;}], &#x27;top3&#x27;: [&#x27;2-0&#x27;, &#x27;2-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 多哈艾阿拉比 -0.75（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 多哈艾阿拉比 -0.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：上盤 多哈艾阿拉比 -0.75（正式規則·命中4）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 魯賽爾城 +1.25（正式規則·命中142）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 多哈艾阿拉比 -0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：未有方向（未有方向）</div><div class='univ-line'><b>全莊家讓球</b> 欠 TEAR</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：未有方向（未有方向）｜副 未有方向</div><div class='univ-line'><b>卡卡西</b> 卡卡西：上盤 多哈艾阿拉比 -0.75（正式規則·命中2）</div></article><article class='univ-card'><div class='teams'>庫拉提爾特 vs 阿爾比達SC</div><div class='meta'>2026-12-28 23:30 HKT · 卡塔杯</div><div class='univ-line'><b>馬會主讓球</b> 讓／庫拉提爾特 0 · clean同向（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／庫拉提爾特 0（63.9%）</div><div class='univ-line'><b>鹿丸</b> 讓／庫拉提爾特 0（50.3%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 庫拉提爾特 0（正式規則未形成方向，跟底）｜副 讓／庫拉提爾特 +0（跟底·鳴人·弱）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·庫拉提爾特 0&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 全場主 @1.91&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;全場主 @1.91&#x27;}], &#x27;top3&#x27;: [&#x27;2-0&#x27;, &#x27;2-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 阿爾比達SC 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 阿爾比達SC +0（正式規則·命中614）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 阿爾比達SC +0（正式規則·命中67）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 阿爾比達SC +0（正式規則·命中134）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：未有方向（未有方向）</div><div class='univ-line'><b>全莊家讓球</b> 未有正式方向，傾向下盤 阿爾比達SC +0</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：未有方向（未有方向）｜副 未有方向</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 阿爾比達SC +0（正式規則·命中63）</div></article><article class='univ-card'><div class='teams'>艾沙哈尼亞 vs 艾梅西美</div><div class='meta'>2026-12-28 23:30 HKT · 卡塔杯</div><div class='univ-line'><b>馬會主讓球</b> 讓／艾沙哈尼亞 -1.75 · clean同向（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／艾沙哈尼亞 -1.75（62.2%）</div><div class='univ-line'><b>鹿丸</b> 讓／艾沙哈尼亞 -1.75（64.7%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 艾沙哈尼亞 -1.75（正式規則未形成方向，跟底）｜副 下盤 艾梅西美 +1.75（條件翻原本鳴人·中）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·艾沙哈尼亞 −1.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 全場主 @1.91&#x27;, &#x27;locked&#x27;: False, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;未鎖（跟住盤口變）&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;全場主 @1.91&#x27;}], &#x27;top3&#x27;: [&#x27;2-0&#x27;, &#x27;2-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 艾沙哈尼亞 -1.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 艾沙哈尼亞 -1.75（正式規則·命中4）</div><div class='univ-line'><b>白</b> 白：下盤 艾梅西美 +1.5（正式規則·命中3022）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 艾梅西美 +1.0（正式規則·命中204）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 艾梅西美 +1.0（正式規則·命中408）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 艾梅西美 +1.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·艾梅西美 +1.0</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 艾梅西美 +1.75（正式規則未形成方向，跟底）｜副 下盤 艾梅西美 +1.0</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 艾梅西美 +1.25（正式規則·命中187）</div></article>
+<div class="univ-sec">近期完場（history_recent）· 31 場</div>
+<article class='univ-card'><div class='teams'>水晶宮 vs 阿仙奴</div><div class='meta'>2026-12-28 03:00 HKT · 英超 · 完場 1-1</div><div class='univ-line'><b>馬會主讓球</b> 受／水晶宮 +1.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／水晶宮 +1.25（52.3%）</div><div class='univ-line'><b>鹿丸</b> 受／水晶宮 +1.25（56.3%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 水晶宮 +1.25（正式規則未形成方向，跟底）｜副 下盤 水晶宮 +1.25（條件維持原本鹿丸·強） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·阿仙奴 −1.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主+1.25 @1.85&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主+1.25 @1.85&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;0-1&#x27;, &#x27;0-2&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 水晶宮 +1.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 水晶宮 +1.25（正式規則·命中3946）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 水晶宮 +1.25（正式規則·命中192）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 水晶宮 +1.25（正式規則·命中552）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 水晶宮 +1.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·水晶宮 +1.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 水晶宮 +1.25（正式規則未形成方向，跟底）｜副 上盤 阿仙奴 -1.25（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 水晶宮 +1.25（正式規則·命中191）</div></article><article class='univ-card'><div class='teams'>梅赫倫 vs 華雷根</div><div class='meta'>2026-12-28 02:15 HKT · 比甲 · 完場 2-1</div><div class='univ-line'><b>馬會主讓球</b> 受／梅赫倫 +0.25（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／華雷根 -0.25（57.9%）</div><div class='univ-line'><b>鹿丸</b> 受／梅赫倫 +0.25（64.4%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 梅赫倫 +0.25（正式規則·命中1）｜副 下盤 梅赫倫 +0.25（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·華雷根 −0.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客-0.25 @1.91 ｜ 大2.75 @1.92&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客-0.25 @1.91&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.75 @1.92&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;0-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 梅赫倫 +0.25（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 梅赫倫 +0.25（正式規則·命中4155）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 華雷根 -0.25（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 華雷根 -0.25（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 梅赫倫 +0.25（正式規則·命中3）</div><div class='univ-line'><b>全莊家讓球</b> 上·華雷根 −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 梅赫倫 +0.25（正式規則·命中3）｜副 上盤 華雷根 -0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 上·華雷根｜卡卡西：下盤 梅赫倫 +0.25（正式規則·命中283）</div></article><article class='univ-card'><div class='teams'>金字塔FC vs 扎馬雷克</div><div class='meta'>2026-12-28 02:00 HKT · 埃及超 · 完場 1-0</div><div class='univ-line'><b>馬會主讓球</b> 受／扎馬雷克 +1（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／扎馬雷克 +0.75（62.0%）</div><div class='univ-line'><b>鹿丸</b> 讓／金字塔FC -0.75（51.0%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 扎馬雷克 +1（正式規則·命中1）｜副 下盤 扎馬雷克 +1（條件維持原本鹿丸·強） · 走水</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·金字塔FC −1&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 細2.25 @1.95&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;細2.25 @1.95&#x27;}], &#x27;top3&#x27;: [&#x27;1-1&#x27;, &#x27;0-0&#x27;, &#x27;1-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 扎馬雷克 +1（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 扎馬雷克 +0.75（正式規則·命中4147）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 扎馬雷克 +0.75（正式規則·命中280）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 扎馬雷克 +0.75（正式規則·命中562）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 扎馬雷克 +0.75（正式規則·命中4）</div><div class='univ-line'><b>全莊家讓球</b> 下·扎馬雷克 +0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 扎馬雷克 +0.75（正式規則·命中4）｜副 下盤 扎馬雷克 +1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 扎馬雷克 +0.75（正式規則·命中191）</div></article><article class='univ-card'><div class='teams'>真特 vs 安特衛普</div><div class='meta'>2026-12-28 01:30 HKT · 比甲 · 完場 3-0</div><div class='univ-line'><b>馬會主讓球</b> 受／安特衛普 +1 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／安特衛普 +0.75（54.4%）</div><div class='univ-line'><b>鹿丸</b> 讓／真特 -0.75（55.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 安特衛普 +1（正式規則·命中1）｜副 下盤 安特衛普 +1（條件無方向，跟原本鹿丸·弱） · 全輸</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·安特衛普 +1&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-1 @1.96 ｜ 大2.75 @1.85&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-1 @1.96&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.75 @1.85&#x27;}], &#x27;top3&#x27;: [&#x27;3-1&#x27;, &#x27;3-0&#x27;, &#x27;4-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 安特衛普 +1（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 安特衛普 +1（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 安特衛普 +1（正式規則·命中3950）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 安特衛普 +1（正式規則·命中276）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 安特衛普 +1（正式規則·命中548）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 真特 -1（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·真特 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 真特 -1（正式規則·命中1）｜副 上盤 真特 -1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·安特衛普｜卡卡西：下盤 安特衛普 +1（正式規則·命中276）</div></article><article class='univ-card'><div class='teams'>曼聯 vs 諾定咸森林</div><div class='meta'>2026-12-28 00:30 HKT · 英超 · 完場 2-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／曼聯 -0.25（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／曼聯 -0.25（60.2%）</div><div class='univ-line'><b>鹿丸</b> 受／諾定咸森林 +0.25（53.6%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 諾定咸森林 +0.75（正式規則·命中1）｜副 下盤 諾定咸森林 +0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·曼聯 −0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;1-0&#x27;, &#x27;2-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 諾定咸森林 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 曼聯 -0.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 諾定咸森林 +0.5（正式規則·命中4269）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 諾定咸森林 +0.5（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 諾定咸森林 +0.5（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 曼聯 -0.5（正式規則·命中3）</div><div class='univ-line'><b>全莊家讓球</b> 上·曼聯 −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 曼聯 -0.5（正式規則·命中3）｜副 上盤 曼聯 -0.5（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 下·諾定咸森林｜卡卡西：下盤 諾定咸森林 +0.5（正式規則·命中286）</div></article><article class='univ-card'><div class='teams'>艾納斯 vs 艾華斯爾</div><div class='meta'>2026-12-28 00:00 HKT · 亞冠精英 · 完場 1-2</div><div class='univ-line'><b>馬會主讓球</b> 讓／艾華斯爾 -0.25 · clean同向（69.3%）（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／艾華斯爾 -0.25（63.6%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 艾納斯 +0.25（正式規則·命中2）｜副 下盤 艾納斯 +0.25（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·艾華斯爾 −0.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 細3.5 @1.9 ｜ 讓球客-0.25 @1.82&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;細3.5 @1.9&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;讓球客-0.25 @1.82&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;0-1&#x27;, &#x27;0-2&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 艾納斯 +0.25（正式規則·命中2）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 艾華斯爾 -0.25（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 艾納斯 +0.25（正式規則·命中3301）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 艾納斯 +0.25（正式規則·命中179）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 艾納斯 +0.25（正式規則·命中526）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 艾納斯 +0.25（正式規則·命中3）</div><div class='univ-line'><b>全莊家讓球</b> 上·艾納斯 0</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 艾納斯 +0.25（正式規則·命中3）｜副 上盤 艾華斯爾 -0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·艾納斯｜卡卡西：下盤 艾納斯 +0.25（正式規則·命中257）</div></article><article class='univ-card'><div class='teams'>卡塔爾SC vs 烏姆沙拉爾</div><div class='meta'>2026-12-27 23:30 HKT · 卡塔杯 · 完場 0-4</div><div class='univ-line'><b>馬會主讓球</b> 讓／烏姆沙拉爾 -1.25（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／卡塔爾SC +1.25（56.6%）</div><div class='univ-line'><b>鹿丸</b> 讓／烏姆沙拉爾 -1.25（51.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 烏姆沙拉爾 -1.25（正式規則·命中1）｜副 上盤 烏姆沙拉爾 -1.25（條件維持原本鹿丸·弱） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大3.75 @1.91&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大3.75 @1.91&#x27;}], &#x27;top3&#x27;: [&#x27;2-3&#x27;, &#x27;3-4&#x27;, &#x27;4-5&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 卡塔爾SC +1.25（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 卡塔爾SC +1.25（正式規則·命中1420）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 卡塔爾SC +1.25（正式規則·命中68）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 卡塔爾SC +1.25（正式規則·命中134）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：未有方向（未有方向）</div><div class='univ-line'><b>全莊家讓球</b> 方向未有</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：未有方向（未有方向）｜副 未有方向</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 卡塔爾SC +1.25（正式規則·命中60）</div></article><article class='univ-card'><div class='teams'>艾塞利亞 vs 穆艾塔羅</div><div class='meta'>2026-12-27 23:30 HKT · 卡塔杯 · 完場 1-4</div><div class='univ-line'><b>馬會主讓球</b> 受／穆艾塔羅 +0.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／艾塞利亞 +1（59.7%）</div><div class='univ-line'><b>鹿丸</b> 受／艾塞利亞 +1（55.8%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 穆艾塔羅 +0.25（正式規則未形成方向，跟底）｜副 下盤 穆艾塔羅 +0.25（條件無方向，跟原本鹿丸·弱） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·穆艾塔羅 +0.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.25 @1.93&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.25 @1.93&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;2-0&#x27;, &#x27;1-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 穆艾塔羅 +0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 穆艾塔羅 +0.25（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 穆艾塔羅 +0.25（正式規則·命中2723）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 穆艾塔羅 +0.25（正式規則·命中134）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 穆艾塔羅 +0.25（正式規則·命中270）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 穆艾塔羅 +0.25（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 方向未有</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 穆艾塔羅 +0.25（正式規則·命中1）｜副 上盤 艾塞利亞 -0.25（副方向正式規則·命中2）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 穆艾塔羅 +0.25（正式規則·命中182）</div></article><article class='univ-card'><div class='teams'>辛達卡拉 vs 艾馬多拉</div><div class='meta'>2026-12-27 23:30 HKT · 葡超 · 完場 4-0</div><div class='univ-line'><b>馬會主讓球</b> 受／艾馬多拉 +0.75 · clean同向（62.0%）（鳴人）</div><div class='univ-line'><b>鳴人</b> 受／艾馬多拉 +0.75（62.0%）</div><div class='univ-line'><b>鹿丸</b> 讓／辛達卡拉 -0.75（51.0%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 艾馬多拉 +0.75（正式規則未形成方向，跟底）｜副 上盤 辛達卡拉 -0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·艾馬多拉 +0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-0&#x27;, &#x27;3-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 艾馬多拉 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（未有方向）</div><div class='univ-line'><b>白</b> 白：下盤 艾馬多拉 +0.5（正式規則·命中4270）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 辛達卡拉 -0.5（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 辛達卡拉 -0.5（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 辛達卡拉 -0.5（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·辛達卡拉 −0.5</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 辛達卡拉 -0.5（正式規則·命中1）｜副 上盤 辛達卡拉 -0.5（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 上·辛達卡拉｜卡卡西：下盤 艾馬多拉 +0.5（正式規則·命中284）</div></article><article class='univ-card'><div class='teams'>亨克 vs 隆梅爾</div><div class='meta'>2026-12-27 23:00 HKT · 比甲 · 完場 0-1</div><div class='univ-line'><b>馬會主讓球</b> 讓／亨克 -1.25 · clean同向（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／亨克 -1.25（61.4%）</div><div class='univ-line'><b>鹿丸</b> 受／隆梅爾 +1.25（54.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 隆梅爾 +1.75（正式規則·命中1）｜副 下盤 隆梅爾 +1.75（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·隆梅爾 +1.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大3.5 @1.87&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大3.5 @1.87&#x27;}], &#x27;top3&#x27;: [&#x27;3-1&#x27;, &#x27;4-1&#x27;, &#x27;4-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 隆梅爾 +1.75（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 隆梅爾 +1.5（正式規則·命中3931）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 隆梅爾 +1.5（正式規則·命中275）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 隆梅爾 +1.5（正式規則·命中552）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 隆梅爾 +1.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·隆梅爾 +1.5</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 隆梅爾 +1.5（正式規則未形成方向，跟底）｜副 下盤 隆梅爾 +1.5（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 上·亨克｜卡卡西：下盤 隆梅爾 +1.5（正式規則·命中273）</div></article><article class='univ-card'><div class='teams'>埃及石油 vs 埃及國家銀行</div><div class='meta'>2026-12-27 23:00 HKT · 埃及超 · 完場 1-0</div><div class='univ-line'><b>馬會主讓球</b> 受／埃及石油 +0.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／埃及國家銀行 -0.25（54.3%）</div><div class='univ-line'><b>鹿丸</b> 受／埃及石油 +0.25（61.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 埃及石油 +0.25（正式規則未形成方向，跟底）｜副 下盤 埃及石油 +0.25（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;0-0&#x27;, &#x27;1-1&#x27;, &#x27;0-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 埃及國家銀行 -0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 埃及石油 +0.25（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 埃及石油 +0.25（正式規則·命中4306）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 埃及石油 +0.25（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 埃及石油 +0.25（正式規則·命中572）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 埃及石油 +0.25（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 下·埃及石油 +0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 埃及石油 +0.25（正式規則·命中2）｜副 下盤 埃及石油 +0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 埃及石油 +0.25（正式規則·命中196）</div></article><article class='univ-card'><div class='teams'>高雲地利 vs 車路士</div><div class='meta'>2026-12-27 22:00 HKT · 英超 · 完場 1-3</div><div class='univ-line'><b>馬會主讓球</b> 受／高雲地利 +1（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／高雲地利 +0.75（44.4%）</div><div class='univ-line'><b>鹿丸</b> 讓／車路士 -0.75（55.4%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 高雲地利 +1（正式規則未形成方向，跟底）｜副 上盤 車路士 -1（條件無方向，跟原本鹿丸·弱） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·高雲地利 +1&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;0-1&#x27;, &#x27;1-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 高雲地利 +1（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 車路士 -1（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 高雲地利 +1（正式規則·命中4016）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 高雲地利 +1（正式規則·命中188）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 高雲地利 +1（正式規則·命中552）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 車路士 -1（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·車路士 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 車路士 -1（正式規則·命中1）｜副 上盤 車路士 -1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·高雲地利｜卡卡西：下盤 高雲地利 +1（正式規則·命中276）</div></article><article class='univ-card'><div class='teams'>艾加拉法 vs 多哈艾阿里</div><div class='meta'>2026-12-27 21:00 HKT · 卡塔杯 · 完場 1-3</div><div class='univ-line'><b>馬會主讓球</b> 受／艾加拉法 +2（63.6%）（鳴人）</div><div class='univ-line'><b>鳴人</b> 受／艾加拉法 +1.25（53.7%）</div><div class='univ-line'><b>鹿丸</b> 受／艾加拉法 +1.25（61.4%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 艾加拉法 +2（正式規則未形成方向，跟底）｜副 上盤 多哈艾阿里 -2（條件翻原本鳴人·弱） · 走水</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·艾加拉法 +2&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主+2 @1.85 ｜ 大3.5 @1.8&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主+2 @1.85&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大3.5 @1.8&#x27;}], &#x27;top3&#x27;: [&#x27;2-3&#x27;, &#x27;3-4&#x27;, &#x27;4-5&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 艾加拉法 +2（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 艾加拉法 +2（正式規則·命中2862）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 艾加拉法 +2（正式規則·命中247）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 艾加拉法 +2（正式規則·命中344）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：未有方向（未有方向）</div><div class='univ-line'><b>全莊家讓球</b> 方向未有</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：未有方向（未有方向）｜副 未有方向</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 艾加拉法 +2（正式規則·命中246）</div></article><article class='univ-card'><div class='teams'>安德列治 vs 聖圖爾登</div><div class='meta'>2026-12-27 20:30 HKT · 比甲 · 完場 2-2</div><div class='univ-line'><b>馬會主讓球</b> 受／聖圖爾登 +0.75 · clean同向（61.9%）（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／安德列治 -0.25（62.5%）</div><div class='univ-line'><b>鹿丸</b> 受／聖圖爾登 +0.25（51.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 聖圖爾登 +0.75（正式規則未形成方向，跟底）｜副 下盤 聖圖爾登 +0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·安德列治 −0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;2-0&#x27;, &#x27;1-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 聖圖爾登 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 安德列治 -0.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 聖圖爾登 +0.5（正式規則·命中3458）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 聖圖爾登 +0.5（正式規則·命中286）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 聖圖爾登 +0.5（正式規則·命中400）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 安德列治 -0.5（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 傾向·上·安德列治 −0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 安德列治 -0.5（正式規則·命中1）｜副 上盤 安德列治 -0.5（副方向正式規則·命中3）</div><div class='univ-line'><b>卡卡西</b> 下·聖圖爾登｜卡卡西：下盤 聖圖爾登 +0.5（正式規則·命中280）</div></article><article class='univ-card'><div class='teams'>巴吞聯 vs 南奔勇士</div><div class='meta'>2026-12-27 20:00 HKT · 泰超 · 完場 0-2</div><div class='univ-line'><b>馬會主讓球</b> 讓／巴吞聯 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／南奔勇士 +0.75（49.2%）</div><div class='univ-line'><b>鹿丸</b> 讓／巴吞聯 -0.75（52.8%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 巴吞聯 -0.75（正式規則未形成方向，跟底）｜副 上盤 巴吞聯 -0.75（條件無方向，跟原本鹿丸·弱） · 全輸</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·巴吞聯 −0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大2.75 @1.88&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大2.75 @1.88&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 南奔勇士 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 南奔勇士 +0.75（正式規則·命中4114）</div><div class='univ-line'><b>佐助</b> 佐助：未有方向（正式規則·命中193）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 南奔勇士 +0.75（正式規則·命中566）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 巴吞聯 -0.75（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·巴吞聯 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 巴吞聯 -0.75（正式規則·命中1）｜副 上盤 巴吞聯 -0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 下·南奔勇士｜卡卡西：下盤 南奔勇士 +0.75（正式規則·命中273）</div></article><article class='univ-card'><div class='teams'>赫斯 vs 喜伯年</div><div class='meta'>2026-12-27 20:00 HKT · 蘇超 · 完場 1-0</div><div class='univ-line'><b>馬會主讓球</b> 受／喜伯年 +1 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／喜伯年 +1（45.5%）</div><div class='univ-line'><b>鹿丸</b> 受／喜伯年 +1（57.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 喜伯年 +1（正式規則·命中1）｜副 下盤 喜伯年 +1（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·赫斯 −1&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-1 @1.84&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-1 @1.84&#x27;}], &#x27;top3&#x27;: [&#x27;2-0&#x27;, &#x27;3-0&#x27;, &#x27;2-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 喜伯年 +1（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 喜伯年 +1（正式規則·命中3）</div><div class='univ-line'><b>白</b> 白：下盤 喜伯年 +1（正式規則·命中4015）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 喜伯年 +1（正式規則·命中280）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 喜伯年 +1（正式規則·命中564）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 赫斯 -1（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 下·喜伯年 +1</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 赫斯 -1（正式規則·命中1）｜副 下盤 喜伯年 +1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 上·赫斯｜卡卡西：下盤 喜伯年 +1（正式規則·命中276）</div></article><article class='univ-card'><div class='teams'>四色菊聯 vs 北大年</div><div class='meta'>2026-12-27 19:30 HKT · 泰超 · 完場 0-0</div><div class='univ-line'><b>馬會主讓球</b> 受／北大年 +1 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／北大年 +1（46.9%）</div><div class='univ-line'><b>鹿丸</b> 受／北大年 +1（57.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 北大年 +1（正式規則未形成方向，跟底）｜副 下盤 北大年 +1（條件維持原本鹿丸·中） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-1 @1.89&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-1 @1.89&#x27;}], &#x27;top3&#x27;: [&#x27;3-1&#x27;, &#x27;3-0&#x27;, &#x27;4-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 北大年 +1（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 北大年 +1（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 北大年 +1（正式規則·命中4046）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 北大年 +1（正式規則·命中280）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 北大年 +1（正式規則·命中560）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 北大年 +1（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 下·北大年 +1</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 北大年 +1（正式規則·命中1）｜副 下盤 北大年 +1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·北大年｜卡卡西：下盤 北大年 +1（正式規則·命中275）</div></article><article class='univ-card'><div class='teams'>拉查布里 vs 拉西薩萊聯</div><div class='meta'>2026-12-27 19:00 HKT · 泰超 · 完場 4-1</div><div class='univ-line'><b>馬會主讓球</b> 受／拉西薩萊聯 +2.75 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／拉西薩萊聯 +2.75（47.9%）</div><div class='univ-line'><b>鹿丸</b> 讓／拉查布里 -2.75（53.7%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 拉西薩萊聯 +2.75（正式規則未形成方向，跟底）｜副 上盤 拉查布里 -2.75（條件翻原本鹿丸·弱） · 半贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·拉西薩萊聯 +2.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客+2.75 @1.84 ｜ 細4.25 @1.83&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客+2.75 @1.84&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;細4.25 @1.83&#x27;}], &#x27;top3&#x27;: [&#x27;3-1&#x27;, &#x27;2-0&#x27;, &#x27;2-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 拉西薩萊聯 +2.75（正式規則·命中3）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 拉西薩萊聯 +2.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：上盤 拉查布里 -2.75（正式規則·命中3865）</div><div class='univ-line'><b>佐助</b> 佐助：上盤 拉查布里 -2.75（正式規則·命中279）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 拉查布里 -2.75（正式規則·命中562）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 拉查布里 -2.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 上·拉查布里 −2.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 拉查布里 -2.75（正式規則未形成方向，跟底）｜副 下盤 拉西薩萊聯 +2.75（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 上·拉查布里｜卡卡西：上盤 拉查布里 -2.75（正式規則·命中264）</div></article><article class='univ-card'><div class='teams'>春武里 vs 素可泰</div><div class='meta'>2026-12-27 19:00 HKT · 泰超 · 完場 2-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／春武里 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／素可泰 +0.75（48.4%）</div><div class='univ-line'><b>鹿丸</b> 讓／春武里 -0.75（52.8%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 春武里 -0.75（正式規則未形成方向，跟底）｜副 上盤 春武里 -0.75（條件無方向，跟原本鹿丸·弱） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·春武里 −0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.75 @1.83&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.75 @1.83&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 春武里 -0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 春武里 -0.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：上盤 春武里 -0.75（正式規則·命中4221）</div><div class='univ-line'><b>佐助</b> 佐助：未有方向（正式規則·命中194）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 春武里 -0.75（正式規則·命中566）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 春武里 -0.75（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 上·春武里 −0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 春武里 -0.75（正式規則·命中2）｜副 下盤 素可泰 +0.75（副方向正式規則·命中2）</div><div class='univ-line'><b>卡卡西</b> 上·春武里｜卡卡西：下盤 素可泰 +0.75（正式規則·命中271）</div></article><article class='univ-card'><div class='teams'>阿德萊德聯 vs 中岸水手</div><div class='meta'>2026-12-27 17:00 HKT · 澳超 · 完場 3-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／阿德萊德聯 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／中岸水手 +0.75（47.4%）</div><div class='univ-line'><b>鹿丸</b> 讓／阿德萊德聯 -0.75（52.8%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 阿德萊德聯 -0.75（正式規則未形成方向，跟底）｜副 上盤 阿德萊德聯 -0.75（條件無方向，跟原本鹿丸·弱） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·中岸水手 +0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 細3.25 @1.91 ｜ 讓球主-0.75 @1.89&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;細3.25 @1.91&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;讓球主-0.75 @1.89&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;1-0&#x27;, &#x27;2-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 阿德萊德聯 -0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 中岸水手 +0.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 中岸水手 +0.75（正式規則·命中4109）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 中岸水手 +0.75（正式規則·命中281）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 中岸水手 +0.75（正式規則·命中562）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 阿德萊德聯 -0.75（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 下·中岸水手 +0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 阿德萊德聯 -0.75（正式規則·命中1）｜副 下盤 中岸水手 +0.75（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·中岸水手｜卡卡西：下盤 中岸水手 +0.75（正式規則·命中270）</div></article><article class='univ-card'><div class='teams'>墨爾本城 vs 奧克蘭FC</div><div class='meta'>2026-12-27 15:00 HKT · 澳超 · 完場 3-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／墨爾本城 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／奧克蘭FC +0.75（62.0%）</div><div class='univ-line'><b>鹿丸</b> 讓／墨爾本城 -0.75（51.0%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 墨爾本城 -0.75（正式規則未形成方向，跟底）｜副 上盤 墨爾本城 -0.75（條件無方向，跟原本鹿丸·弱） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.75 @1.95 ｜ 大2.75 @1.81&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.75 @1.95&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.75 @1.81&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-0&#x27;, &#x27;3-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 墨爾本城 -0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 奧克蘭FC +0.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 奧克蘭FC +0.75（正式規則·命中4220）</div><div class='univ-line'><b>佐助</b> 佐助：未有方向（正式規則·命中191）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 奧克蘭FC +0.75（正式規則·命中558）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 墨爾本城 -0.75（正式規則·命中3）</div><div class='univ-line'><b>全莊家讓球</b> 下·奧克蘭FC +0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 墨爾本城 -0.75（正式規則·命中3）｜副 上盤 墨爾本城 -0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 上·墨爾本城｜卡卡西：下盤 奧克蘭FC +0.75（正式規則·命中272）</div></article><article class='univ-card'><div class='teams'>鹿島鹿角 vs FC橫濱</div><div class='meta'>2026-12-27 14:05 HKT · 日皇杯 · 完場 1-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／鹿島鹿角 -0.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／FC橫濱 +0.75（54.2%）</div><div class='univ-line'><b>鹿丸</b> 讓／鹿島鹿角 -0.75（55.6%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 鹿島鹿角 -0.75（正式規則·命中1）｜副 上盤 鹿島鹿角 -0.75（副方向正式規則·命中3）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·FC橫濱 +0.75&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.75 @1.88 ｜ 大2.75 @1.92&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.75 @1.88&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.75 @1.92&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-0&#x27;, &#x27;3-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 FC橫濱 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 FC橫濱 +0.75（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 FC橫濱 +0.75（正式規則·命中4120）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 FC橫濱 +0.75（正式規則·命中284）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 FC橫濱 +0.75（正式規則·命中568）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 FC橫濱 +0.75（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 下·FC橫濱 +0.75</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 FC橫濱 +0.75（正式規則·命中2）｜副 下盤 FC橫濱 +0.75（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·FC橫濱｜卡卡西：下盤 FC橫濱 +0.75（正式規則·命中278）</div></article><article class='univ-card'><div class='teams'>阿德萊德聯女足 vs 中岸水手女足</div><div class='meta'>2026-12-27 13:50 HKT · 澳女聯 · 完場 2-1</div><div class='univ-line'><b>馬會主讓球</b> 受／阿德萊德聯女足 +0.25（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／中岸水手女足 -0.25（51.2%）</div><div class='univ-line'><b>鹿丸</b> 受／阿德萊德聯女足 +0.25（61.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 阿德萊德聯女足 +0.25（正式規則未形成方向，跟底）｜副 下盤 阿德萊德聯女足 +0.25（條件無方向，跟原本鹿丸·中） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;上·中岸水手女足 −0.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客-0.25 @1.85 ｜ 大2.5 @1.83&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客-0.25 @1.85&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.5 @1.83&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;0-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 阿德萊德聯女足 +0.25（正式規則·命中2）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 中岸水手女足 0（正式規則·命中2152）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 中岸水手女足 0（正式規則·命中183）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 中岸水手女足 0（正式規則·命中378）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 中岸水手女足 0（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·阿德萊德聯女足 +0.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 中岸水手女足 0（正式規則未形成方向，跟底）｜副 下盤 阿德萊德聯女足 +0.25（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 下·阿德萊德聯女足｜卡卡西：下盤 中岸水手女足 0（正式規則·命中189）</div></article><article class='univ-card'><div class='teams'>墨爾本城女足 vs FC悉尼女足</div><div class='meta'>2026-12-27 12:15 HKT · 澳女聯 · 完場 5-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／墨爾本城女足 -1.25（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／墨爾本城女足 -1.25（60.1%）</div><div class='univ-line'><b>鹿丸</b> 受／FC悉尼女足 +1.25（54.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 FC悉尼女足 +1.25（正式規則未形成方向，跟底）｜副 下盤 FC悉尼女足 +1.25（條件翻原本鳴人·中） · 全輸</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球客+1.25 @1.91&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球客+1.25 @1.91&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;1-0&#x27;, &#x27;2-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 FC悉尼女足 +1.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 FC悉尼女足 +1.25（正式規則·命中3）</div><div class='univ-line'><b>白</b> 白：下盤 FC悉尼女足 +1.25（正式規則·命中3934）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 FC悉尼女足 +1.25（正式規則·命中276）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 FC悉尼女足 +1.25（正式規則·命中552）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 FC悉尼女足 +1.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·FC悉尼女足 +1.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 FC悉尼女足 +1.25（正式規則未形成方向，跟底）｜副 上盤 墨爾本城女足 -1.25（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 卡卡西：下盤 FC悉尼女足 +1.25（正式規則·命中192）</div></article><article class='univ-card'><div class='teams'>柏雷素爾 vs 大阪飛腳</div><div class='meta'>2026-12-27 12:10 HKT · 日皇杯 · 完場 1-3</div><div class='univ-line'><b>馬會主讓球</b> 受／大阪飛腳 +0.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／柏雷素爾 -0.25（62.5%）</div><div class='univ-line'><b>鹿丸</b> 受／大阪飛腳 +0.25（51.5%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 大阪飛腳 +0.25（正式規則未形成方向，跟底）｜副 下盤 大阪飛腳 +0.25（條件維持原本鹿丸·中） · 全贏</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·大阪飛腳 +0.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;away&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主-0.25 @1.9 ｜ 大2.75 @1.88&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主-0.25 @1.9&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;大2.75 @1.88&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;3-1&#x27;, &#x27;3-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 大阪飛腳 +0.25（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 柏雷素爾 -0.25（正式規則·命中4）</div><div class='univ-line'><b>白</b> 白：下盤 大阪飛腳 +0.25（正式規則·命中4216）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 大阪飛腳 +0.25（正式規則·命中283）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：上盤 柏雷素爾 -0.25（正式規則·命中566）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 柏雷素爾 -0.25（正式規則·命中1）</div><div class='univ-line'><b>全莊家讓球</b> 上·柏太阳神（佐助優先）</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 柏雷素爾 -0.25（正式規則·命中1）｜副 下盤 大阪飛腳 +0.25（副方向正式規則·命中1）</div><div class='univ-line'><b>卡卡西</b> 下·大阪飛腳｜卡卡西：下盤 大阪飛腳 +0.25（正式規則·命中280）</div></article><article class='univ-card'><div class='teams'>紐卡素 vs 曼城</div><div class='meta'>2026-12-27 04:00 HKT · 英超 · 完場 1-2</div><div class='univ-line'><b>馬會主讓球</b> 受／紐卡素 +0.75 · clean同向（鳴人）</div><div class='univ-line'><b>鳴人</b> 受／紐卡素 +0.75（67.1%）</div><div class='univ-line'><b>鹿丸</b> 受／紐卡素 +0.75（55.3%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 紐卡素 +0.75（正式規則·命中1）｜副 上盤 曼城 -0.75（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;0-1&#x27;, &#x27;0-2&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 紐卡素 +0.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 曼城 -0.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：上盤 曼城 -0.5（正式規則·命中4199）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 紐卡素 +0.5（正式規則·命中284）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 紐卡素 +0.5（正式規則·命中568）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 曼城 -0.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 上·曼城 −0.5</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 曼城 -0.5（正式規則未形成方向，跟底）｜副 上盤 曼城 -0.5（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 上·曼城｜卡卡西：下盤 紐卡素 +0.5（正式規則·命中280）</div></article><article class='univ-card'><div class='teams'>拉路維爾 vs 華斯蘭比華倫</div><div class='meta'>2026-12-27 03:45 HKT · 比甲 · 完場 0-1</div><div class='univ-line'><b>馬會主讓球</b> 受／拉路維爾 +0.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／華斯蘭比華倫 -0.25（53.3%）</div><div class='univ-line'><b>鹿丸</b> 受／拉路維爾 +0.25（61.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 拉路維爾 +0.25（正式規則·命中3）｜副 下盤 拉路維爾 +0.25（副方向正式規則·命中2）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 大2.75 @1.81&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;大2.75 @1.81&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;1-3&#x27;, &#x27;0-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 拉路維爾 +0.25（正式規則·命中1）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 拉路維爾 +0.25（正式規則·命中3382）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 拉路維爾 +0.25（正式規則·命中271）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 拉路維爾 +0.25（正式規則·命中538）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 華斯蘭比華倫 -0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 上·拉路維爾 0</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 華斯蘭比華倫 -0.25（正式規則未形成方向，跟底）｜副 上盤 華斯蘭比華倫 -0.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·拉路維爾｜卡卡西：下盤 拉路維爾 +0.25（正式規則·命中273）</div></article><article class='univ-card'><div class='teams'>標準列治 vs 聖基萊斯聯</div><div class='meta'>2026-12-27 03:45 HKT · 比甲 · 完場 0-3</div><div class='univ-line'><b>馬會主讓球</b> 受／標準列治 +1.25 · clean同向（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／聖基萊斯聯 -1（57.3%）</div><div class='univ-line'><b>鹿丸</b> 受／標準列治 +1（51.6%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 標準列治 +1.25（正式規則·命中1）｜副 下盤 標準列治 +1.25（條件維持原本鹿丸·強） · 全輸</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·標準列治 +1.25&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主+1.25 @1.8&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主+1.25 @1.8&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;2-3&#x27;, &#x27;3-4&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：下盤 標準列治 +1.25（正式規則·命中4）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：下盤 標準列治 +1.25（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 標準列治 +1.25（正式規則·命中3908）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 標準列治 +1.25（正式規則·命中278）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 標準列治 +1.25（正式規則·命中556）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 標準列治 +1.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·標準列治 +1.25</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 標準列治 +1.25（正式規則未形成方向，跟底）｜副 下盤 標準列治 +1.25（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·標準列治｜卡卡西：下盤 標準列治 +1.25（正式規則·命中271）</div></article><article class='univ-card'><div class='teams'>基爾馬諾克 vs 格拉斯哥流浪</div><div class='meta'>2026-12-27 01:45 HKT · 蘇超 · 完場 1-4</div><div class='univ-line'><b>馬會主讓球</b> 受／基爾馬諾克 +1.75（鹿丸）</div><div class='univ-line'><b>鳴人</b> 讓／格拉斯哥流浪 -1.75（53.9%）</div><div class='univ-line'><b>鹿丸</b> 受／基爾馬諾克 +1.75（55.9%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 基爾馬諾克 +1.75（正式規則未形成方向，跟底）｜副 下盤 基爾馬諾克 +1.75（條件無方向，跟原本鹿丸·弱） · 全輸</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 讓球主+1.75 @1.81 ｜ 細3.25 @1.89&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;讓球主+1.75 @1.81&#x27;}, {&#x27;rank&#x27;: 2, &#x27;label&#x27;: &#x27;細3.25 @1.89&#x27;}], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;0-1&#x27;, &#x27;1-3&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 格拉斯哥流浪 -1.75（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 格拉斯哥流浪 -1.75（正式規則·命中1）</div><div class='univ-line'><b>白</b> 白：下盤 基爾馬諾克 +1.5（正式規則·命中3964）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 基爾馬諾克 +1.5（正式規則·命中276）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 基爾馬諾克 +1.5（正式規則·命中552）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 格拉斯哥流浪 -1.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 上·格拉斯哥流浪 −1.5</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 格拉斯哥流浪 -1.5（正式規則未形成方向，跟底）｜副 上盤 格拉斯哥流浪 -1.5（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 上·格拉斯哥流浪｜卡卡西：下盤 基爾馬諾克 +1.5（正式規則·命中274）</div></article><article class='univ-card'><div class='teams'>侯城 vs 利物浦</div><div class='meta'>2026-12-27 01:30 HKT · 英超 · 完場 1-1</div><div class='univ-line'><b>馬會主讓球</b> 受／侯城 +1（鹿丸）</div><div class='univ-line'><b>鳴人</b> 受／侯城 +1（49.9%）</div><div class='univ-line'><b>鹿丸</b> 受／侯城 +1（55.8%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：下盤 侯城 +1（正式規則·命中1）｜副 上盤 利物浦 -1（副方向正式規則·命中1）</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;下·侯城 +1&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: &#x27;home&#x27;, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;無CP值選項&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: True, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [], &#x27;top3&#x27;: [&#x27;1-2&#x27;, &#x27;0-1&#x27;, &#x27;1-1&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 利物浦 -1（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：未有方向（正式規則·命中2）</div><div class='univ-line'><b>白</b> 白：下盤 侯城 +1（正式規則·命中4032）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 侯城 +1（正式規則·命中280）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 侯城 +1（正式規則·命中560）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：下盤 侯城 +1（正式規則未形成方向，跟底）</div><div class='univ-line'><b>全莊家讓球</b> 下·侯城 +1</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：下盤 侯城 +1（正式規則未形成方向，跟底）｜副 下盤 侯城 +1（跟原本全莊家方向）</div><div class='univ-line'><b>卡卡西</b> 下·侯城｜卡卡西：下盤 侯城 +1（正式規則·命中273）</div></article><article class='univ-card'><div class='teams'>奧特海維利 vs 韋斯達路</div><div class='meta'>2026-12-27 01:15 HKT · 比甲 · 完場 0-0</div><div class='univ-line'><b>馬會主讓球</b> 讓／奧特海維利 -0.25（鳴人）</div><div class='univ-line'><b>鳴人</b> 讓／奧特海維利 -0.25（62.0%）</div><div class='univ-line'><b>鹿丸</b> 受／韋斯達路 +0.25（53.6%）</div><div class='univ-line'><b>馬會（正式／副融合）</b> 測試版馬會讓球：上盤 奧特海維利 -0.25（正式規則未形成方向，跟底）｜副 上盤 奧特海維利 -0.25（條件無方向，跟原本鳴人·中） · 半輸</div><div class='univ-line'><b>木葉·甲</b> {&#x27;label&#x27;: &#x27;無（死水）&#x27;, &#x27;locked&#x27;: True, &#x27;side&#x27;: None, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;}</div><div class='univ-line'><b>木葉·乙</b> {&#x27;label&#x27;: &#x27;#1 全場主 @1.85&#x27;, &#x27;locked&#x27;: True, &#x27;none&#x27;: False, &#x27;title&#x27;: &#x27;T-15 已鎖&#x27;, &#x27;ver&#x27;: &#x27;top3_v1&#x27;, &#x27;bets&#x27;: [{&#x27;rank&#x27;: 1, &#x27;label&#x27;: &#x27;全場主 @1.85&#x27;}], &#x27;top3&#x27;: [&#x27;2-1&#x27;, &#x27;1-0&#x27;, &#x27;2-0&#x27;]}</div><div class='univ-line'><b>加權版分數版</b> 加權版分數版：上盤 奧特海維利 -0.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>最終讓球版</b> 最終版讓球揀選：上盤 奧特海維利 -0.25（正式規則·命中3）</div><div class='univ-line'><b>白</b> 白：下盤 韋斯達路 +0.5（正式規則·命中4179）</div><div class='univ-line'><b>佐助</b> 佐助：下盤 韋斯達路 +0.5（正式規則·命中284）</div><div class='univ-line'><b>共識六莊</b> 共識六莊：下盤 韋斯達路 +0.5（正式規則·命中562）</div><div class='univ-line'><b>測試版全莊家讓球</b> 測試版全莊家讓球：上盤 奧特海維利 -0.5（正式規則·命中2）</div><div class='univ-line'><b>全莊家讓球</b> 上·奧特海維利 −0.5</div><div class='univ-line'><b>全莊家（正式／副融合）</b> 測試版全莊家讓球：上盤 奧特海維利 -0.5（正式規則·命中2）｜副 上盤 奧特海維利 -0.5（副方向正式規則·命中2）</div><div class='univ-line'><b>卡卡西</b> 下·韋斯達路｜卡卡西：下盤 韋斯達路 +0.5（正式規則·命中277）</div></article>
+</div>
+</body>
+</html>
