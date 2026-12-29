@@ -900,6 +900,9 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 </style>
 
+<script>/* BIGWR-DISABLE-LEGACY */window.__hkjBigWrFuseWatch=window.__hkjBigWrFuseWatch||1;(function(){var s=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){if(n==='data-formal-paper'||n==='data-streetsub'||n==='data-hkjcsub'||n==='data-ocsubdir'||n==='data-subdir'){if(window.__hkjBigWrFuseWatch) return;}return s.call(this,n,v);};})();</script>
+
+
 <!-- BIGWR-CSS-START -->
 <style>
 
@@ -965,6 +968,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
   .stats.big-stats .big-card[data-big="kakashi"] { grid-column: 1 / -1; }
 }
 /* hide leftover paper-stats strip; basketball tabs stay in nav */
+#subdirWinRateWrap, .hkjc-subdir, [data-subdir] { display: none !important; }
 .paper-stats, #paperTestStats { display: none !important; height: 0 !important; overflow: hidden !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }
 body[data-grp="paper_fb"] .paper-stats,
 body[data-grp="paper_fb"] #paperTestStats { display: none !important; }
@@ -1004,31 +1008,43 @@ body[data-grp="paper_fb"] #paperTestStats { display: none !important; }
       <h1>馬會讓球</h1>
       <span class="upd"><span id="hkjcUpdWrap" title="馬會賠率（HKJC 盤口快照）實際抓取時間">馬會 賠率最後更新 <strong id="hkjcUpdAt">10:11 HKT</strong></span> · <span id="streetUpdWrap" title="全莊家街盤（titan007 亞指快照）實際抓取時間">全莊家 賠率最後更新 <strong id="streetUpdAt">10:14 HKT</strong></span> · <span title="最新重建／檢查時間（馬會＋全莊家共用）">最新檢查 <strong id="updatedAt">09:24</strong></span></span>
     </div>
-  <div class="paper-stats" id="paperTestStats" title="測試版勝率＝紙上：跟；按測試頁顯示邊結算；走水／跳過／無紙上不入分母。馬會同全莊分開計。獨立於正式勝率。">
-    <div class="paper-stat-col" aria-label="測試版馬會">
-      <div class="stat wr empty" id="paperAhWinRateWrap"><span class="lab">測試版馬會讓球當日勝率</span><b id="paperAhWinRate">—</b></div>
-      <div class="stat wr empty" id="paperOuWinRateWrap"><span class="lab">測試版馬會大小當日勝率</span><b id="paperOuWinRate">—</b></div>
-      <div class="stat wr empty" id="paperCorWinRateWrap"><span class="lab">測試版馬會角球當日勝率</span><b id="paperCorWinRate">—</b></div>
-    </div>
-    <div class="paper-stat-col" aria-label="測試版全莊">
-      <div class="stat wr empty" id="paperStAhWinRateWrap"><span class="lab">測試版全莊讓球當日勝率</span><b id="paperStAhWinRate">—</b></div>
-      <div class="stat wr empty" id="paperStOuWinRateWrap"><span class="lab">測試版全莊大小當日勝率</span><b id="paperStOuWinRate">—</b></div>
-      <div class="stat wr empty" id="paperStCorWinRateWrap"><span class="lab">測試版全莊角球當日勝率</span><b id="paperStCorWinRate">—</b></div>
-    </div>
-  </div>
-    <div class="stats">
-      <div class="stat wr" id="hkjcWinRateWrap"><span class="lab">馬會當日勝率</span><b id="hkjcWinRate">—</b></div>
-      <a class="stat wr fl-wr" id="finalLiveWinRateWrap" href="final.html" title="最終版當日勝率（走水／跳過不入分母）"><span class="lab">最終版</span><b id="finalLiveWinRate">—</b></a>
-      <div class="stat wr" id="hkjcOuWinRateWrap"><span class="lab">馬會當日大小率</span><b id="hkjcOuWinRate">—</b></div>
-      <div class="stat wr" id="streetWinRateWrap"><span class="lab">全莊家當日勝率</span><b id="streetWinRate">—</b></div>
-      <div class="stat wr" id="kakashiWinRateWrap" title="卡卡西勝率＝卡卡西頁顯示方向（澳門 K-FIX）完場結算；半贏算勝、半輸算負；走水、無澳、死水、無向不入勝率分母。ROI 用澳門收盤水，缺水用 1.90；走水計入 ROI 注數。當日開賽日 2026-12-29（HKT）。"><span class="lab">卡卡西當日勝率</span><b id="kakashiWinRate">1/2（50%）·ROI-0%</b><span class="sub h48sub" title="滾動48小時：開賽時間喺過去48小時內、已完場結算（走水不入勝率分母）">48h 7/18 39%·ROI-24%</span></div>
-      <div class="stat wr" id="streetOuWinRateWrap" title="全莊家大小率＝完場【大小】（街外參考）勝／場；半贏算勝、半輸算負；走水／無大小不入分母"><span class="lab">全莊家當日大小率</span><b id="streetOuWinRate">—</b></div>
-      <div class="stat wr" id="streetCrWinRateWrap" title="全莊家角球率＝完場【角球】真票（市場去水方向，最平衡 .5 線）勝／場；實際全場角球結算；走水／均勢／欠角球不入分母。獨立於馬會角球大小率及任何勝率。"><span class="lab">全莊家當日角球率</span><b id="streetCrWinRate">—</b></div>
-      <!-- 2026-11-06: 同向／反向 removed from top stats; listed inline under 馬會／全莊家 sections via agreeBar -->
-      <div class="stat wr testver-wr empty" id="testVerWinRateWrap" title="木葉·甲勝率＝完場【木葉·甲】（T-15 鎖）勝／場；半贏算勝、半輸算負；走水不入分母。只供測試，獨立於馬會勝率。"><span class="lab">木葉·甲勝率</span><b id="testVerWinRate">—</b></div>
-      <!-- 2026-12-14: 木葉·乙·舊頂欄卡已移除（規則止於 2026-10-22；#1 保留；歷史數據保留） -->
-      <div class="stat wr testver-wr empty" id="testVer2N1Wrap" title="木葉·乙 #1：勝／場（半贏算勝、半輸算負；走水不入分母）＋ROI（每注1單位）。只供測試，唔影響主方向。三注內容請入卡片「三注詳情」或本卡戰績頁「查看三注」。"><span class="lab">木葉·乙 #1</span><b id="testVer2N1">—</b></div>
-      <div class="stat wr corner-wr empty" id="cornerWinRateWrap" title="角球大小率＝每場完場（有馬會角球主盤＋實際角球）嘅賽前 C2 角球方向（大／細，喺主盤線）勝／場；走水、欠角球、無盤不入分母。真票＝【角球】真票（2026-10-09 起每場有馬會角球盤都出；之前 C2 edge≥+2%；獨立計數）。"><span class="lab">角球大小率</span><b id="cornerWinRate">—</b><span class="sub" id="cornerWinRateCum">累計 —</span></div>
+              <div class="stats big-stats" id="bigStats" aria-label="大勝率卡">
+      <div class="big-card" data-big="hkjc-ah" id="bigCardHkjcAh" title="馬會讓球大勝率卡：主方向＋同組模型／訊號（點細項可睇戰績）">
+        <div class="big-title">馬會讓球</div>
+        <div class="stat wr" id="hkjcWinRateWrap"><span class="lab">主方向</span><b id="hkjcWinRate" data-seed="2/4（50%）">2/4（50%）</b></div>
+        <a class="stat wr fl-wr" id="finalLiveWinRateWrap" href="final.html" title="最終版當日勝率（走水／跳過不入分母）"><span class="lab">最終版</span><b id="finalLiveWinRate" data-seed="0/2（0%）">0/2（0%）</b></a>
+        <div class="stat wr testver-wr empty" id="testVerWinRateWrap" title="木葉·甲勝率＝完場【木葉·甲】（T-15 鎖）勝／場；半贏算勝、半輸算負；走水不入分母。只供測試，獨立於馬會勝率。"><span class="lab">木葉·甲</span><b id="testVerWinRate" data-seed="2/5（40%）">2/5（40%）</b></div>
+        <div class="stat wr testver-wr empty" id="testVer2N1Wrap" title="木葉·乙 #1：勝／場（半贏算勝、半輸算負；走水不入分母）＋ROI（每注1單位）。只供測試，唔影響主方向。"><span class="lab">木葉·乙 #1</span><b id="testVer2N1" data-seed="4/5 80%·ROI+53%">4/5 80%·ROI+53%</b></div>
+        <div class="stat wr empty" id="paperAhWinRateWrap"><span class="lab">測試版馬會讓球</span><b id="paperAhWinRate">—</b></div>
+        <div class="big-note" id="bigNoteHkjcAh">正式規則／副方向已融為一體；點細項睇詳細數字</div>
+      </div>
+      <div class="big-card" data-big="kakashi" id="bigCardKakashi" title="卡卡西讓球大勝率卡（澳門 K-FIX；正式規則／副方向顯示融合）">
+        <div class="big-title">卡卡西讓球</div>
+        <div class="stat wr" id="kakashiWinRateWrap" title="卡卡西勝率＝卡卡西頁顯示方向（澳門 K-FIX）完場結算；半贏算勝、半輸算負；走水、無澳、死水、無向不入勝率分母。ROI 用澳門收盤水，缺水用 1.90。"><span class="lab">卡卡西</span><b id="kakashiWinRate" data-seed="1/2（50%）·ROI-0%">1/2（50%）·ROI-0%</b></div>
+        <div class="big-note">主方向＋正式規則＋副方向融為一體（唔另開三欄）</div>
+      </div>
+      <div class="big-card" data-big="street-ah" id="bigCardStreetAh" title="全莊家讓球大勝率卡（唔包卡卡西；卡卡西獨立）">
+        <div class="big-title">全莊家讓球</div>
+        <div class="stat wr" id="streetWinRateWrap"><span class="lab">主方向</span><b id="streetWinRate" data-seed="2/5（40%）">2/5（40%）</b></div>
+        <div class="stat wr empty" id="paperStAhWinRateWrap"><span class="lab">測試版全莊</span><b id="paperStAhWinRate">—</b></div>
+        <div class="big-note">正式規則／副方向融為一體；卡卡西唔計入呢張卡</div>
+      </div>
+      <div class="big-card" data-big="corner" id="bigCardCorner" title="全部角球：馬會＋全莊家">
+        <div class="big-title">全部角球</div>
+        <div class="stat wr corner-wr empty" id="cornerWinRateWrap" title="角球大小率＝完場馬會角球方向勝／場；走水、欠角球、無盤不入分母。"><span class="lab">馬會角球</span><b id="cornerWinRate" data-seed="5/6（83%）">5/6（83%）</b></div>
+        <div class="stat wr" id="streetCrWinRateWrap" title="全莊家角球率＝完場【角球】真票勝／場；走水／均勢／欠角球不入分母。"><span class="lab">全莊家角球</span><b id="streetCrWinRate" data-seed="6/13（46%）">6/13（46%）</b></div>
+        <div class="stat wr empty" id="paperCorWinRateWrap"><span class="lab">測試版馬會角球</span><b id="paperCorWinRate">—</b></div>
+        <div class="stat wr empty" id="paperStCorWinRateWrap"><span class="lab">測試版全莊角球</span><b id="paperStCorWinRate">—</b></div>
+        <div class="big-note">角球正式規則／副方向融為一體</div>
+      </div>
+      <div class="big-card" data-big="ou" id="bigCardOu" title="全部大小球：馬會＋全莊家">
+        <div class="big-title">全部大小球</div>
+        <div class="stat wr" id="hkjcOuWinRateWrap"><span class="lab">馬會大小</span><b id="hkjcOuWinRate" data-seed="1/5（20%）">1/5（20%）</b></div>
+        <div class="stat wr" id="streetOuWinRateWrap" title="全莊家大小率＝完場【大小】（街外參考）勝／場；走水／無大小不入分母"><span class="lab">全莊家大小</span><b id="streetOuWinRate" data-seed="1/4（25%）">1/4（25%）</b></div>
+        <div class="stat wr empty" id="paperOuWinRateWrap"><span class="lab">測試版馬會大小</span><b id="paperOuWinRate">—</b></div>
+        <div class="stat wr empty" id="paperStOuWinRateWrap"><span class="lab">測試版全莊大小</span><b id="paperStOuWinRate">—</b></div>
+        <div class="big-note">大小球正式規則／副方向融為一體</div>
+      </div>
     </div>
     <div class="fb-sigwr fb-only" id="fbSigWrNote" title="強＝AX 升級且無唔出票；弱＝有正式方向、通過唔出票、無⚡；唔出票不入分母。顯示向，唔改票／方向／注碼。跟開賽日（HKT）；48h＝滾動48小時。">⚽強／弱勝率 <span id="fbSigWrBody">計算中…</span></div>
     <div class="counts">
@@ -1090,7 +1106,7 @@ body[data-grp="paper_fb"] #paperTestStats { display: none !important; }
       <a class="tab" data-grp="bb" data-tab="bb_ip" href="bb-ip.html">籃球開賽中</a>
       <a class="tab" data-grp="bb" data-tab="bb_res" href="bb-res.html">籃球完結</a></div>
 <h1>通用角球大小球</h1>
-<p class="sj-note">大小球同角球全模型對照（顯示向）。正式規則同副方向已融為一體。唔改鎖定顯示／出票／主方向。 資料時間 2026-12-29 18:29:00 HKT。</p>
+<p class="sj-note">大小球同角球全模型對照（顯示向）。正式規則同副方向已融為一體。唔改鎖定顯示／出票／主方向。 資料時間 2026-12-29 18:33:01 HKT。</p>
 <div class="univ-sec">即將／開賽中 · 11 場</div>
 <article class='univ-card'><div class='teams'>墨爾本勝利 vs 威靈頓鳳凰</div><div class='meta'>2026-12-29 16:45 HKT · 澳超</div><div class='univ-line'><b>馬會角球</b> 細</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：大 2.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：大 10.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>華迪戴加 vs 佩特雷姆</div><div class='meta'>2026-12-29 23:00 HKT · 埃及超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：細 2.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>塔拉雅 vs 切拉米卡克里奧帕特拉</div><div class='meta'>2026-12-29 23:00 HKT · 埃及超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：大 1.5（正式規則未形成方向，跟底）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>艾阿恩 vs 阿吉曼會</div><div class='meta'>2026-12-29 23:45 HKT · 阿聯酋超</div><div class='univ-line'><b>馬會角球</b> 細</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：細 3.5（正式規則·命中1）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：大 10.5（正式規則·命中2）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>現代體育 vs 馬斯里</div><div class='meta'>2026-12-30 02:00 HKT · 埃及超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：大 2.25（正式規則未形成方向，跟底）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>澤德FC vs 索莫哈</div><div class='meta'>2026-12-30 02:00 HKT · 埃及超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：細 1.5（正式規則·命中2）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>AC卡薩比亞 vs 法馬利卡奧</div><div class='meta'>2026-12-30 02:45 HKT · 葡超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：大（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>侯城 vs 列斯聯</div><div class='meta'>2026-12-30 03:30 HKT · 英超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：細 2.25（正式規則·命中2）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>熱刺 vs 白禮頓</div><div class='meta'>2026-12-30 03:30 HKT · 英超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：大 2.75（正式規則·命中2）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>愛華頓 vs 曼城</div><div class='meta'>2026-12-30 04:15 HKT · 英超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article><article class='univ-card'><div class='teams'>賓菲加 vs 士砵亭</div><div class='meta'>2026-12-30 04:45 HKT · 葡超</div><div class='univ-line'><b>測試版馬會大小</b> 測試版馬會大小：細 3.25（正式規則·命中2）</div><div class='univ-line'><b>測試版馬會角球</b> 測試版馬會角球：細（正式規則·命中1）</div><div class='univ-line'><b>測試版全莊家大小</b> 測試版全莊家大小：未有方向（未有方向）</div><div class='univ-line'><b>測試版全莊家角球</b> 測試版全莊家角球：未有方向（未有方向）</div></article>
 <div class="univ-sec">近期完場（history_recent）· 19 場</div>
