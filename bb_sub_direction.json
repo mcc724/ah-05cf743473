@@ -2,46 +2,12 @@
  "label": "籃球讓分副方向",
  "display_only": true,
  "research": false,
- "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
+ "rule": "現行籃球 live 讓分做底；有加分則疊加調整，否則跟現行；現行無方向則副方向無方向；強弱＝分數差距試算分檔",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-29T10:06:48+08:00",
- "computed_at_hkt": "2026-12-29 02:07:34 HKT",
+ "board_updated_at": "2026-12-29T11:28:52+08:00",
+ "computed_at_hkt": "2026-12-29 03:29:30 HKT",
  "rows": [
-  {
-   "id": "728474",
-   "kickoff_hkt": "2026-12-29 08:30",
-   "league": "NBA",
-   "home": "多倫多猛龍",
-   "away": "新奧爾良鵜鶘",
-   "model": "現行籃球讓分支線",
-   "line": 4.5,
-   "book": "crown",
-   "base_ud": "下盤",
-   "base_side": -1,
-   "features": {
-    "讓受": "主讓",
-    "盤深": "≤6",
-    "升降盤": "DN1",
-    "初水讓": "0.90",
-    "初水受": "0.95",
-    "尾水讓": "0.85",
-    "尾水受": "1.00",
-    "水位變動": "flat",
-    "聯賽": "NBA"
-   },
-   "net_up": 0.0,
-   "net_dn": 0.0,
-   "hit_add_n": 0,
-   "status": "觸發",
-   "pick": "下盤 新奧爾良鵜鶘 +4.5",
-   "pick_ud": "下盤",
-   "action": "未命中加分，跟現行方向",
-   "strength": "弱",
-   "strength_margin": 0.0,
-   "text": "籃球讓分副方向：下盤 新奧爾良鵜鶘 +4.5（未命中加分，跟現行方向·弱）",
-   "why": "未命中加分，跟現行方向"
-  },
   {
    "id": "728475",
    "kickoff_hkt": "2026-12-29 09:00",
@@ -87,12 +53,11 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "pick_ud": "下盤"
+   "action": "無底"
   },
   {
    "id": "729067",
@@ -153,15 +118,14 @@
    "away": "昌原LG獵隼",
    "model": "現行籃球讓分支線",
    "line": 1.5,
-   "book": "macau",
+   "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 昌原LG獵隼 +1.5",
-   "text": "籃球讓分副方向：下盤 昌原LG獵隼 +1.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底"
   },
   {
    "id": "743810",
@@ -344,12 +308,11 @@
    "book": "?",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 俄克拉荷馬城雷霆 -12.5",
-   "text": "籃球讓分副方向：上盤 俄克拉荷馬城雷霆 -12.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底"
   },
   {
    "id": "729071",
@@ -358,8 +321,8 @@
    "home": "波特蘭開拓者",
    "away": "布魯克林籃網",
    "model": "現行籃球讓分支線",
-   "line": null,
-   "book": null,
+   "line": 6.5,
+   "book": "?",
    "base_ud": null,
    "base_side": null,
    "status": "未有方向",
@@ -375,8 +338,8 @@
    "home": "薩克拉門託國王",
    "away": "費城76人",
    "model": "現行籃球讓分支線",
-   "line": null,
-   "book": null,
+   "line": -8.5,
+   "book": "?",
    "base_ud": null,
    "base_side": null,
    "status": "未有方向",
@@ -879,6 +842,64 @@
    "action": "無底"
   },
   {
+   "id": "729076",
+   "kickoff_hkt": "2026-12-31 11:00",
+   "league": "NBA",
+   "home": "金州勇士",
+   "away": "休斯頓火箭",
+   "model": "現行籃球讓分支線",
+   "line": null,
+   "book": null,
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底"
+  },
+  {
+   "id": "728474",
+   "kickoff_hkt": "2026-12-29 08:30",
+   "league": "NBA",
+   "home": "多倫多猛龍",
+   "away": "新奧爾良鵜鶘",
+   "model": "現行籃球讓分支線",
+   "line": 4.5,
+   "book": "crown",
+   "base_ud": "下盤",
+   "base_side": -1,
+   "features": {
+    "讓受": "主讓",
+    "盤深": "≤6",
+    "升降盤": "DN1",
+    "初水讓": "0.90",
+    "初水受": "0.95",
+    "尾水讓": "0.85",
+    "尾水受": "1.00",
+    "水位變動": "flat",
+    "聯賽": "NBA"
+   },
+   "net_up": 0.0,
+   "net_dn": 0.0,
+   "hit_add_n": 0,
+   "status": "觸發",
+   "pick": "下盤 新奧爾良鵜鶘 +4.5",
+   "pick_ud": "下盤",
+   "action": "未命中加分，跟現行方向",
+   "strength": "弱",
+   "strength_margin": 0.0,
+   "text": "籃球讓分副方向：下盤 新奧爾良鵜鶘 +4.5（未命中加分，跟現行方向·弱） · 全輸",
+   "why": "未命中加分，跟現行方向",
+   "finished": true,
+   "settle": {
+    "result": "loss",
+    "result_zh": "全輸",
+    "profit": -1.0,
+    "score": "108-95"
+   }
+  },
+  {
    "id": "733803",
    "kickoff_hkt": "2026-12-29 03:00",
    "league": "BBL",
@@ -925,13 +946,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 學生中心 +1",
-   "text": "籃球讓分副方向：下盤 學生中心 +1（無底跨聯賽補方向·命中2）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "726845",
@@ -998,13 +1018,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743806",
@@ -1702,13 +1721,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 保羅沙 -3",
-   "text": "籃球讓分副方向：上盤 保羅沙 -3（無底跨聯賽補方向·命中2）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "739934",
@@ -1811,13 +1829,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "729664",
@@ -1992,13 +2009,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 巴奧夫斯 -2.5",
-   "text": "籃球讓分副方向：上盤 巴奧夫斯 -2.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "739561",
@@ -2029,13 +2045,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "733800",
@@ -2048,13 +2063,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "726848",
@@ -2388,13 +2402,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 橫濱海盜 +19.5",
-   "text": "籃球讓分副方向：下盤 橫濱海盜 +19.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732018",
@@ -2407,13 +2420,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 宇都宮皇者 -4.5",
-   "text": "籃球讓分副方向：上盤 宇都宮皇者 -4.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732017",
@@ -2462,13 +2474,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732013",
@@ -2553,13 +2564,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 羣馬雷鶴 -4.5",
-   "text": "籃球讓分副方向：上盤 羣馬雷鶴 -4.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732010",
@@ -2572,13 +2582,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 名古屋鑽石海豚 -22.5",
-   "text": "籃球讓分副方向：上盤 名古屋鑽石海豚 -22.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732009",
@@ -2627,13 +2636,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 首爾SK騎士 -4.5",
-   "text": "籃球讓分副方向：上盤 首爾SK騎士 -4.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730689",
@@ -2646,13 +2654,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 大邱飛馬 -6.5",
-   "text": "籃球讓分副方向：上盤 大邱飛馬 -6.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732007",
@@ -2706,13 +2713,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "729058",
@@ -2889,13 +2895,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 布魯克林籃網 -2.5",
-   "text": "籃球讓分副方向：上盤 布魯克林籃網 -2.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "729056",
@@ -3360,13 +3365,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743798",
@@ -3397,13 +3401,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 北京控股 -4.5",
-   "text": "籃球讓分副方向：上盤 北京控股 -4.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "726849",
@@ -3416,13 +3419,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 費內巴切 -14.5",
-   "text": "籃球讓分副方向：上盤 費內巴切 -14.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "722314",
@@ -3453,13 +3455,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732005",
@@ -3544,13 +3545,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 橫濱海盜 +15.5",
-   "text": "籃球讓分副方向：下盤 橫濱海盜 +15.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "732000",
@@ -3599,13 +3599,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 千葉阿爾提裏 +18.5",
-   "text": "籃球讓分副方向：下盤 千葉阿爾提裏 +18.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "731997",
@@ -3618,13 +3617,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 秋田北部喜悦 +7.5",
-   "text": "籃球讓分副方向：下盤 秋田北部喜悦 +7.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730687",
@@ -4014,13 +4012,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 浙江浙商證券 +7.5",
-   "text": "籃球讓分副方向：下盤 浙江浙商證券 +7.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743793",
@@ -4092,13 +4089,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 江蘇肯帝亞 -4.5",
-   "text": "籃球讓分副方向：上盤 江蘇肯帝亞 -4.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743790",
@@ -4234,13 +4230,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730686",
@@ -4253,13 +4248,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730685",
@@ -4272,13 +4266,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730684",
@@ -4609,13 +4602,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "728461",
@@ -4669,13 +4661,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：下盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "728459",
@@ -4788,13 +4779,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 聖安東尼奧馬刺 -11.5",
-   "text": "籃球讓分副方向：上盤 聖安東尼奧馬刺 -11.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "728455",
@@ -4930,13 +4920,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 第戎 -2",
-   "text": "籃球讓分副方向：上盤 第戎 -2（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "739556",
@@ -4967,13 +4956,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743787",
@@ -5045,13 +5033,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 深圳馬可波羅 +1.5",
-   "text": "籃球讓分副方向：下盤 深圳馬可波羅 +1.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743784",
@@ -5064,13 +5051,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "上盤 遼寧本鋼 -10.5",
-   "text": "籃球讓分副方向：上盤 遼寧本鋼 -10.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743783",
@@ -5101,13 +5087,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
-   "pick": "下盤 浙江浙商證券 +7.5",
-   "text": "籃球讓分副方向：下盤 浙江浙商證券 +7.5（無底跨聯賽補方向·命中1）",
-   "why": "無底而跨聯賽加分形成方向",
-   "action": "無底跨聯賽補方向",
-   "finished": true,
-   "pick_ud": "下盤"
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730681",
@@ -5338,13 +5323,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中2）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "730680",
@@ -5757,13 +5741,12 @@
    "book": "crown",
    "base_ud": null,
    "base_side": null,
-   "status": "觸發",
+   "status": "未有方向",
    "pick": "",
-   "text": "籃球讓分副方向：上盤（無底跨聯賽正式規則·命中1）",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
    "why": "現行規則未出方向",
-   "action": "無底跨聯賽正式規則補方向",
-   "finished": true,
-   "pick_ud": "上盤"
+   "action": "無底",
+   "finished": true
   },
   {
    "id": "743779",
@@ -5877,35 +5860,6 @@
     "profit": -1.0,
     "score": "98-87"
    }
-  },
-  {
-   "id": "730679",
-   "kickoff_hkt": "2026-12-21 18:00",
-   "league": "KBL",
-   "home": "釜山宙斯盾",
-   "away": "昌原LG獵隼",
-   "model": "現行籃球讓分支線",
-   "line": -4.5,
-   "book": "crown",
-   "base_ud": null,
-   "base_side": null,
-   "status": "未有方向",
-   "pick": "",
-   "text": "籃球讓分副方向：未有方向（現行無方向）",
-   "why": "現行規則未出方向",
-   "action": "無底",
-   "finished": true
   }
- ],
- "crossleague_overlay": {
-  "filled": 24,
-  "kept_base": 64,
-  "still_none": 159,
-  "rules": 24,
-  "rule_batch": "籃球無底跨聯賽補方向"
- },
- "formal_overlay": {
-  "old_crossleague_filled_no_base": 17,
-  "old_crossleague_rules": 27
- }
+ ]
 }
