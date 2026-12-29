@@ -1,1 +1,77 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: system-ui, sans-serif; background:#111; color:#eee; margin:20px; }
+h1 { color:#0f0; }
+.section { margin:20px 0; }
+.card { background:#222; border:1px solid #444; border-radius:8px; padding:12px; margin:8px 0; }
+.fb { color:#ff0; font-weight:bold; }
+.naruto { color:#0ff; font-weight:bold; }
+.follow { color:#fa0; }
+.trend { color:#0f0; }
+.updated { color:#888; font-size:0.9em; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 賽程／動向 Live</h1>
+<div class="updated">更新時間：2026-12-29 14:07 HKT | 即將 25 場 | 已開 0 | 已完 0</div>
+<div id="content"></div>
+<script>
+const data = {
+  "updated": "2026-12-29 14:07 HKT",
+  "upcoming": [
+    {"fb":"FB0990","ko":"29/12 16:45","home":"墨爾本勝利","away":"威靈頓鳳凰","line":"[0/-0.5]","water":"1.99","trend":"KEEP","naruto":"出受 威靈頓鳳凰","conf":40,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.25 1.89-2.00 U-0.060"},
+    {"fb":"FB0989","ko":"29/12 20:55","home":"FC沙伽","away":"阿爾納沙","line":"[0/-0.5]","water":"1.72","trend":"KEEP","naruto":"出讓 FC沙伽","conf":46,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.25 1.71-1.80 U0.071"},
+    {"fb":"FB0987","ko":"29/12 20:55","home":"杜拜聯FC","away":"科爾法簡","line":"[0]","water":"1.83","trend":"KEEP","naruto":"出主 杜拜聯FC","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"平手薄出主"},
+    {"fb":"FB0985","ko":"29/12 23:00","home":"塔拉雅","away":"基利奧帕達陶瓷","line":"[0/+0.5]","water":"1.80","trend":"KEEP","naruto":"出受 塔拉雅","conf":38,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.25 1.71-1.80 U-0.082"},
+    {"fb":"FB0986","ko":"29/12 23:00","home":"華迪戴加","away":"艾斯尤特石油","line":"[-0.5/-1]","water":"1.83","trend":"KEEP","naruto":"出受 艾斯尤特石油","conf":56,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.75 1.81-1.88 U-0.010 薄"},
+    {"fb":"FB0988","ko":"29/12 23:45","home":"艾阿恩","away":"阿吉曼會","line":"[-1.5/-2]","water":"1.98","trend":"新上板","naruto":"出受 阿吉曼會","conf":54,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 1.75 1.89-2.00 U-0.033"},
+    {"fb":"FB1036","ko":"30/12 02:00","home":"域斯咸","away":"布力般流浪","line":"[-0.5/-1]","water":"2.00","trend":"新上板","naruto":"出受 布力般流浪","conf":53,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.75 1.89-2.00 U-0.070"},
+    {"fb":"FB0983","ko":"30/12 02:00","home":"現代體育","away":"馬斯里","line":"[0/+0.5]","water":"1.85","trend":"新上板","naruto":"出讓 馬斯里","conf":43,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.25 1.81-1.88 U0.012 薄"},
+    {"fb":"FB0984","ko":"30/12 02:00","home":"ZED FC","away":"索莫哈","line":"[0/-0.5]","water":"1.93","trend":"新上板","naruto":"出受 索莫哈","conf":40,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.25 1.89-2.00 U-0.060"},
+    {"fb":"FB0979","ko":"30/12 02:45","home":"AC卡薩比亞","away":"法馬利卡奧","line":"[0/+0.5]","water":"1.77","trend":"新上板","naruto":"出受 AC卡薩比亞","conf":38,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.25 1.71-1.80 U-0.082"},
+    {"fb":"FB0998","ko":"30/12 03:30","home":"熱刺","away":"白禮頓","line":"[0/+0.5]","water":"1.84","trend":"新上板","naruto":"出讓 白禮頓","conf":43,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.25 1.81-1.88 U0.012 薄"},
+    {"fb":"FB0997","ko":"30/12 03:30","home":"侯城","away":"列斯聯","line":"[+0.5/+1]","water":"1.73","trend":"新上板","naruto":"出受 侯城","conf":52,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.75 1.71-1.80 U-0.071"},
+    {"fb":"FB1028","ko":"30/12 03:45","home":"米杜士堡","away":"保頓","line":"[-1/-1.5]","water":"1.78","trend":"新上板","naruto":"出讓 米杜士堡","conf":46,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 1.25 1.71-1.80 U0.075"},
+    {"fb":"FB1029","ko":"30/12 03:45","home":"屈福特","away":"狼隊","line":"[+1/+1.5]","water":"1.69","trend":"新上板","naruto":"出受 屈福特","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 1.25 ≤1.70 U-0.250"},
+    {"fb":"FB1025","ko":"30/12 04:00","home":"伯明翰","away":"卡迪夫城","line":"[-0.5/-1]","water":"2.09","trend":"新上板","naruto":"出受 卡迪夫城","conf":51,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.75 ≥2.01 U-0.115"},
+    {"fb":"FB0996","ko":"30/12 04:15","home":"愛華頓","away":"曼城","line":"[+1]","water":"1.85","trend":"新上板","naruto":"出受 愛華頓","conf":33,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 1.0 1.81-1.88 U-0.222"},
+    {"fb":"FB1034","ko":"30/12 04:15","home":"修咸頓","away":"韋斯咸","line":"[0]","water":"1.87","trend":"新上板","naruto":"出主 修咸頓","conf":50,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"平手薄出主"},
+    {"fb":"FB0980","ko":"30/12 04:45","home":"賓菲加","away":"士砱亭","line":"[-0.5/-1]","water":"1.80","trend":"新上板","naruto":"出受 士砱亭","conf":56,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.75 1.71-1.80 U-0.024 薄"},
+    {"fb":"FB1018","ko":"30/12 13:50","home":"布里斯班獅吼女足","away":"珀斯光輝女足","line":"[0/+0.5]","water":"1.91","trend":"新上板","naruto":"出讓 珀斯光輝女足","conf":44,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.25 1.89-2.00 U0.008 薄"},
+    {"fb":"FB0991","ko":"30/12 16:40","home":"布里斯班獅吼","away":"珀斯光輝","line":"[-0.5/-1]","water":"2.03","trend":"新上板","naruto":"出受 珀斯光輝","conf":51,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 0.75 ≥2.01 U-0.115"},
+    {"fb":"FB1017","ko":"30/12 19:00","home":"武里南聯","away":"巴吞聯","line":"[-1/-1.5]","water":"1.75","trend":"新上板","naruto":"出讓 武里南聯","conf":46,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 1.25 1.71-1.80 U0.075"},
+    {"fb":"FB1016","ko":"30/12 19:00","home":"清萊聯","away":"泰港","line":"[0/+0.5]","water":"1.99","trend":"新上板","naruto":"出讓 泰港","conf":44,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主受KEEP 0.25 1.89-2.00 U0.008 薄"},
+    {"fb":"FB1012","ko":"30/12 20:55","home":"沙比阿爾阿里","away":"卡爾巴FC","line":"[-1]","water":"1.77","trend":"新上板","naruto":"出讓 沙比阿爾阿里","conf":54,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 1.0 1.71-1.80 U0.053"},
+    {"fb":"FB1014","ko":"30/12 20:55","home":"阿爾華達","away":"哈塔會","line":"[-1/-1.5]","water":"1.73","trend":"新上板","naruto":"出讓 阿爾華達","conf":46,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 1.25 1.71-1.80 U0.075"},
+    {"fb":"FB1013","ko":"30/12 23:45","home":"艾查捷拉","away":"賓尼耶斯","line":"[-1/-1.5]","water":"1.80","trend":"新上板","naruto":"出讓 艾查捷拉","conf":46,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓KEEP 1.25 1.71-1.80 U0.075"}
+  ],
+  "live": [],
+  "finished": []
+};
+function renderSection(title, arr) {
+  if (!arr || arr.length===0) return `<div class="section"><h2>${title} (0)</h2><p>無</p></div>`;
+  let html = `<div class="section"><h2>${title} (${arr.length})</h2>`;
+  arr.forEach(m => {
+    html += `<div class="card">
+      <span class="fb">${m.fb}</span> ${m.ko} ${m.home} vs ${m.away}<br>
+      盤口 ${m.line} 主水 ${m.water} <span class="trend">動向：${m.trend}</span><br>
+      <span class="naruto">【鳴人】${m.naruto} (${m.conf}%)</span><br>
+      【鹿丸】${m.deer}<br>
+      <span class="follow">【跟盤建議】${m.follow}</span><br>
+      <small>${m.note||''}</small>
+    </div>`;
+  });
+  html += '</div>';
+  return html;
+}
+document.getElementById('content').innerHTML =
+  renderSection('即將', data.upcoming) +
+  renderSection('已開賽', data.live) +
+  renderSection('已完結', data.finished);
+</script>
+</body>
+</html>
