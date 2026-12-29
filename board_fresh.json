@@ -106684,12 +106684,6 @@
           }
         },
         "status": "locked",
-        "paper_note": {
-          "ah": {
-            "follow": true,
-            "text": "紙上：跟"
-          }
-        },
         "paper_bb_ah": {
           "side": -1,
           "ok": true,
