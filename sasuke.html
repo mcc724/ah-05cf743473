@@ -899,6 +899,91 @@ body[data-page="paper_bb"] .paper-stats { display:none !important; }
 li.flip-live { background:rgba(255,77,79,.10); }
 
 </style>
+
+
+
+
+<!-- BIGWR-CSS-START -->
+<style>
+
+/* HKJ-202 DISPLAY-ONLY 大勝率卡：五大介面；唔改鎖定顯示／主方向 */
+.stats.big-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+  align-items: stretch;
+  margin: 8px 0 10px;
+}
+.stats.big-stats .big-card {
+  background: var(--card2, #141c27);
+  border: 1px solid var(--line, #2a3646);
+  border-radius: 12px;
+  padding: 8px 10px 7px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.stats.big-stats .big-title {
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+  color: #e2e8f0;
+  margin: 0 0 2px;
+}
+.stats.big-stats .big-card > .stat {
+  display: block;
+  padding: 3px 0 2px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  margin: 0;
+}
+.stats.big-stats .big-card > .stat .lab {
+  font-size: .66rem;
+  font-weight: 700;
+  color: var(--muted, #94a3b8);
+  display: inline;
+  margin-right: 6px;
+}
+.stats.big-stats .big-card > .stat b {
+  font-size: .86rem;
+  font-weight: 800;
+}
+.stats.big-stats .big-card > .stat .sgrows {
+  margin-top: 1px;
+}
+.stats.big-stats .big-card > .stat .sgrow {
+  font-size: .62rem;
+}
+.stats.big-stats .big-note {
+  font-size: .6rem;
+  color: var(--faint, #64748b);
+  line-height: 1.35;
+  margin-top: 2px;
+}
+.stats.big-stats .big-card > .stat.empty { opacity: .55; }
+@media (max-width: 520px) {
+  .stats.big-stats { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .stats.big-stats .big-card[data-big="kakashi"] { grid-column: 1 / -1; }
+}
+/* hide leftover paper-stats strip; basketball tabs stay in nav */
+#subdirWinRateWrap, .hkjc-subdir, [data-subdir] { display: none !important; }
+.paper-stats, #paperTestStats { display: none !important; height: 0 !important; overflow: hidden !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }
+body[data-grp="paper_fb"] .paper-stats,
+body[data-grp="paper_fb"] #paperTestStats { display: none !important; }
+/* fused model line on cards */
+[data-model-fuse] {
+  font-size: 12px;
+  line-height: 1.35;
+  margin: 2px 0;
+  color: #f6e7a8;
+  font-weight: 600;
+}
+
+</style>
+<!-- BIGWR-CSS-END -->
+<script>/* BIGWR-DISABLE-LEGACY */window.__hkjBigWrFuseWatch=window.__hkjBigWrFuseWatch||1;(function(){function legacyOverlay(el){ if(!el||el.nodeType!==1) return false; if(el.getAttribute&&(el.getAttribute('data-model-fuse')||el.getAttribute('data-big'))) return false; var a=el.getAttribute&& (el.getAttribute('data-formal-paper')||el.getAttribute('data-streetsub')||el.getAttribute('data-hkjcsub')||el.getAttribute('data-ocsubdir')||el.getAttribute('data-subdir')); if(a) return true; if(el.classList&&(el.classList.contains('hkjc-subdir')||el.classList.contains('street-subdir'))) return true; var tx=String(el.textContent||'').replace(/\s+/g,' ').trim(); if(!tx||tx.length>220) return false; if(el.children&&el.children.length>2) return false; return /(正式規則|副方向|鹿鳴支線)/.test(tx);}var sa=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){ if(window.__hkjBigWrFuseWatch&&(n==='data-formal-paper'||n==='data-streetsub'||n==='data-hkjcsub'||n==='data-ocsubdir'||n==='data-subdir')) return; return sa.call(this,n,v);};var ap=Node.prototype.appendChild;Node.prototype.appendChild=function(ch){ if(window.__hkjBigWrFuseWatch&&legacyOverlay(ch)) return ch; return ap.call(this,ch);};var iae=Element.prototype.insertAdjacentElement;Element.prototype.insertAdjacentElement=function(pos,ch){ if(window.__hkjBigWrFuseWatch&&legacyOverlay(ch)) return ch; return iae.call(this,pos,ch);};function sweepLegacy(){ if(!window.__hkjBigWrFuseWatch) return; document.querySelectorAll('article.card div, .street-tips div, .tips div, li.match div, ol div').forEach(function(el){  if(!el||el.getAttribute('data-model-fuse')) return;  if(legacyOverlay(el)) el.remove(); });}if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){sweepLegacy();setInterval(sweepLegacy,1500);});else {sweepLegacy();setInterval(sweepLegacy,1500);}})();</script>
 </head>
 <body data-tab="sasuke" data-page="sasuke" data-page-file="sasuke.html" data-grp="fb">
 <!-- SASUKE-PAGE -->
@@ -915,6 +1000,8 @@ li.flip-live { background:rgba(255,77,79,.10); }
       <a class="tab" data-grp="fb" data-tab="history" href="ah-hist.html">馬會歷史</a>
       <a class="tab" data-grp="fb" data-tab="street_inplay" href="street-ip.html">全莊家開賽中</a>
       <a class="tab" data-grp="fb" data-tab="street_history" href="street-hist.html">全莊家歷史</a>
+      <a class="tab" data-grp="fb" data-tab="universal_ah" href="universal-ah.html">通用讓球</a>
+      <a class="tab" data-grp="fb" data-tab="universal_oc" href="universal-oc.html">通用角球大小球</a>
       <a class="tab" data-grp="fb" data-tab="rates" href="rates.html">勝率一覽</a>
       <a class="tab" data-grp="bb" data-tab="bb_up" href="bb.html">籃球即將</a>
       <a class="tab" data-grp="bb" data-tab="bb_ip" href="bb-ip.html">籃球開賽中</a>
@@ -923,7 +1010,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
   
 <h1>佐助</h1>
 <p class="sj-note">佐助獨立頁。方向只讀純佐助（TEAR：平博、Crown、利記），唔用卡卡西代替。呢頁自成一體，唔只係全莊家入面一欄。佐助冇大小球或角球定義，所以冇另開大小／角球頁。</p>
-<p class="sj-note">有方向顯示 147 場（不含欠、死水、無向）。資料時間 2026-12-29 20:54:59 HKT。</p>
+<p class="sj-note">有方向顯示 147 場（不含欠、死水、無向）。資料時間 2026-12-29 21:02:00 HKT。</p>
 <h2>即將／開賽中 · 103 場</h2><article class="card"><div class="teams"><span class="home">蒙特歌湾联</span> vs <span class="away">竞技联队</span></div><div class="meta">2026-12-28 08:00 HKT · 牙買超 · 讓球 −1.75</div><div class="main-row"><span class="chip"><b>佐助</b> 下·竞技联队</span></div></article>
 <article class="card"><div class="teams"><span class="home">西悉尼流浪者女足</span> vs <span class="away">坎培拉聯女足</span></div><div class="meta">2026-12-28 14:00 HKT · 澳女聯 · 讓球 +0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 下·西悉尼流浪者女足</span></div></article>
 <article class="card"><div class="teams"><span class="home">FC悉尼</span> vs <span class="away">FC麥克阿瑟</span></div><div class="meta">2026-12-28 16:00 HKT · 澳超 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
@@ -987,7 +1074,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">熱刺</span> vs <span class="away">白禮頓</span></div><div class="meta">2026-12-30 03:30 HKT · 英超 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 下·熱刺</span></div></article>
 <article class="card"><div class="teams"><span class="home">AFC温布尔登</span> vs <span class="away">卢顿</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 +1</div><div class="main-row"><span class="chip"><b>佐助</b> 下·AFC温布尔登</span></div></article>
 <article class="card"><div class="teams"><span class="home">伯恩利</span> vs <span class="away">林肯城</span></div><div class="meta">2026-12-30 03:45 HKT · 英冠 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 下·林肯城</span></div></article>
-<article class="card"><div class="teams"><span class="home">克鲁</span> vs <span class="away">特兰米尔流浪</span></div><div class="meta">2026-12-30 03:45 HKT · 英乙 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 上·特兰米尔流浪</span></div></article>
+<article class="card"><div class="teams"><span class="home">克鲁</span> vs <span class="away">特兰米尔流浪</span></div><div class="meta">2026-12-30 03:45 HKT · 英乙 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 下·特兰米尔流浪</span></div></article>
 <article class="card"><div class="teams"><span class="home">剑桥联</span> vs <span class="away">唐卡斯特</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 下·唐卡斯特</span></div></article>
 <article class="card"><div class="teams"><span class="home">北安普敦</span> vs <span class="away">切尔滕汉姆</span></div><div class="meta">2026-12-30 03:45 HKT · 英乙 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 下·車頓咸</span></div></article>
 <article class="card"><div class="teams"><span class="home">吉林汉姆</span> vs <span class="away">巴尼特</span></div><div class="meta">2026-12-30 03:45 HKT · 英乙 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 下·吉林汉姆</span></div></article>
@@ -1106,6 +1193,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">阿维利诺</span> vs <span class="away">史泰比亚</span></div><div class="meta">2026-12-27 00:15 HKT · 意乙 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 上·阿维利诺</span></div></article>
 <article class="card"><div class="teams"><span class="home">UTS拉巴特</span> vs <span class="away">泽马拉</span></div><div class="meta">2026-12-27 00:00 HKT · 摩洛超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
 </div>
+
 <!-- FORMAL-RULES-START -->
 <script>
 (function(){
@@ -1144,7 +1232,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
     });
     return out;
   }
-  function apply(){
+  function apply(){ if(window.__hkjBigWrFuseWatch) return;
     if(!DATA || busy) return;
     busy=true;
     try{
@@ -1203,5 +1291,420 @@ li.flip-live { background:rgba(255,77,79,.10); }
 })();
 </script>
 <!-- FORMAL-RULES-END -->
+<!-- BIGWR-FUSE-START -->
+<script>
+
+(function(){
+  // HKJ-202 DISPLAY-ONLY: fuse 正式規則 + 副方向 into ONE model line.
+  // No "｜副", no separate 副方向 / 正式規則 rows. Does not change tips/engines/lock.
+  window.__hkjBigWrFuseWatch = 1;
+  var formal = null, subs = [];
+  function norm(s){ return String(s||'').replace(/\s+/g,''); }
+  function loadJson(url){
+    return fetch(url + (url.indexOf('?')>=0 ? '&' : '?') + 't=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .catch(function(){ return null; });
+  }
+  function modelFamily(name){
+    var n = String(name||'');
+    n = n.replace(/正式規則/g,'').replace(/副方向/g,'').replace(/（副方向）/g,'').trim();
+    if(/^鹿鳴支線/.test(n)) n = '馬會讓球';
+    if(/^全莊家.*支線/.test(n) || n === '全莊家副') n = '全莊家讓球';
+    return n;
+  }
+  function cleanDirText(t, fam){
+    t = String(t||'');
+    if(fam){
+      t = t.replace(fam + '正式規則', fam).replace(fam + '副方向', fam);
+    }
+    t = t.replace(/副方向正式規則/g, '規則').replace(/正式規則：/g, '：').replace(/副方向：/g, '：').replace(/馬會讓球副方向/g, '馬會讓球').replace(/全莊家讓球副方向/g, '全莊家讓球').replace(/正式規則/g, '').replace(/（規則·命中\d+）/g, '').replace(/（·命中\d+）/g, '').replace(/·命中\d+/g, '');
+    t = t.replace(/\|\s*副\s*/g, ' ').replace(/（副方向）/g, '');
+    return t.replace(/\s+/g, ' ').trim();
+  }
+  function collectFormalRows(){
+    var out = [];
+    if(!formal || !formal.models) return out;
+    Object.keys(formal.models).forEach(function(k){
+      var block = formal.models[k] || {};
+      (block.rows || []).forEach(function(r){
+        var row = Object.assign({}, r);
+        row.model = row.model || k;
+        row.family = modelFamily(row.model);
+        row.kind = 'formal';
+        out.push(row);
+      });
+    });
+    return out;
+  }
+  function collectSubRows(){
+    var out = [];
+    (subs || []).forEach(function(pack){
+      if(!pack) return;
+      var rows = pack.rows || [];
+      if(!rows.length && pack.markets){
+        Object.keys(pack.markets).forEach(function(mk){
+          var b = pack.markets[mk] || {};
+          (b.rows || []).forEach(function(r){
+            var row = Object.assign({}, r);
+            row.model = row.model || b.label || mk;
+            row.family = modelFamily(row.model);
+            row.kind = 'sub';
+            out.push(row);
+          });
+        });
+        return;
+      }
+      rows.forEach(function(r){
+        var row = Object.assign({}, r);
+        row.model = row.model || pack.label || '副方向';
+        row.family = modelFamily(row.model);
+        row.kind = 'sub';
+        out.push(row);
+      });
+    });
+    return out;
+  }
+  function fuseText(formalRow, subRow){
+    var fam = modelFamily((formalRow && formalRow.model) || (subRow && subRow.model) || '');
+    // Prefer formal as the single displayed direction; else sub. Never emit "｜副".
+    if(formalRow){
+      var t = formalRow.text ? cleanDirText(formalRow.text, fam) : '';
+      if(!t && formalRow.pick) t = fam + '：' + formalRow.pick;
+      return t;
+    }
+    if(subRow){
+      var s = subRow.text ? cleanDirText(subRow.text, fam) : '';
+      if(!s && subRow.pick) s = fam + '：' + subRow.pick;
+      return s;
+    }
+    return '';
+  }
+  function stripLegacy(card){
+    var sel = '[data-formal-paper],[data-streetsub],[data-hkjcsub],[data-ocsubdir],[data-subdir],[data-model-fuse],.hkjc-subdir,.street-subdir';
+    var old = card.querySelectorAll(sel);
+    for(var i=0;i<old.length;i++) old[i].remove();
+    // Also hide leftover plain text rows that still say 正式規則 / 副方向 as separate chips
+    var nodes = card.querySelectorAll('div, small, span, li, p');
+    for(var j=0;j<nodes.length;j++){
+      var el = nodes[j];
+      if(el.getAttribute && el.getAttribute('data-model-fuse')) continue;
+      var tx = (el.childNodes && el.childNodes.length===1 && el.childNodes[0].nodeType===3) ? (el.textContent||'') : '';
+      if(!tx) continue;
+      if(/正式規則|副方向|鹿鳴支線|\|\s*副/.test(tx) && !/已鎖定/.test(tx)){
+        // only remove dedicated overlay-like short lines
+        if(tx.length < 160) el.remove();
+      }
+    }
+  }
+  var fuseBusy=false;
+  function apply(){
+    if(fuseBusy) return;
+    fuseBusy=true;
+    try{
+    var fRows = collectFormalRows();
+    var sRows = collectSubRows();
+    document.querySelectorAll('article.card, .street-tips li, .tips li, li.match').forEach(function(card){
+      stripLegacy(card);
+      var txt = norm(card.textContent);
+      if(!txt) return;
+      var byFam = {};
+      function hit(r){
+        if(!r || !r.home || !r.away) return false;
+        return txt.indexOf(norm(r.home))>=0 && txt.indexOf(norm(r.away))>=0;
+      }
+      fRows.forEach(function(r){
+        if(!hit(r)) return;
+        var fam = r.family || modelFamily(r.model);
+        byFam[fam] = byFam[fam] || {formal:null, sub:null};
+        if(!byFam[fam].formal) byFam[fam].formal = r;
+      });
+      sRows.forEach(function(r){
+        if(!hit(r)) return;
+        var labelFam = modelFamily(r.model);
+        byFam[labelFam] = byFam[labelFam] || {formal:null, sub:null};
+        if(!byFam[labelFam].sub) byFam[labelFam].sub = r;
+      });
+      var anchor = card.querySelector('.teams') || card;
+      // 卡卡西：只留一條
+      var kakFormal = byFam['卡卡西'] && byFam['卡卡西'].formal;
+      var kakSub = byFam['卡卡西'] && byFam['卡卡西'].sub;
+      Object.keys(byFam).forEach(function(fam){
+        var pair = byFam[fam];
+        var text = fuseText(pair.formal, pair.sub);
+        if(!text) return;
+        // Skip dumping a second 卡卡西 line if card already shows a 卡卡西 chip/text
+        if(fam.indexOf('卡卡西')>=0){
+          var hasMain = /卡卡西/.test(card.textContent||'');
+          // still add one fused line only
+        }
+        var el = document.createElement('div');
+        el.setAttribute('data-model-fuse','1');
+        el.setAttribute('data-family', fam);
+        el.textContent = text;
+        if(anchor && anchor.insertAdjacentElement){
+          anchor.insertAdjacentElement('afterend', el);
+        } else {
+          card.appendChild(el);
+        }
+      });
+    });
+    } finally { fuseBusy=false; }
+  }
+  function boot(){
+    Promise.all([
+      loadJson('formal_rules_directions.json'),
+      loadJson('street_sub_direction.json'),
+      loadJson('ou_corner_subdir.json'),
+      loadJson('bb_sub_direction.json'),
+      loadJson('hkjc_sub_direction.json')
+    ]).then(function(arr){
+      formal = arr[0];
+      subs = arr.slice(1).filter(Boolean);
+      apply();
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  setInterval(boot, 60000);
+  var scheduled=false;
+  function schedule(){
+    if(scheduled) return;
+    scheduled=true;
+    setTimeout(function(){ scheduled=false; apply(); }, 40);
+  }
+  if(!window.__hkjBigWrFuseObs){
+    window.__hkjBigWrFuseObs=1;
+    var obs=new MutationObserver(function(muts){
+      for(var i=0;i<muts.length;i++){
+        var added=muts[i].addedNodes;
+        for(var j=0;j<added.length;j++){
+          var n=added[j];
+          if(!n || n.nodeType!==1) continue;
+          if(n.getAttribute && n.getAttribute('data-model-fuse')) continue;
+          if((n.matches && n.matches('article.card')) || (n.querySelector && n.querySelector('article.card'))) schedule();
+          if(n.getAttribute && (n.getAttribute('data-formal-paper')||n.getAttribute('data-streetsub')||n.getAttribute('data-hkjcsub')||n.getAttribute('data-ocsubdir'))) schedule();
+        }
+      }
+    });
+    if(document.body) obs.observe(document.body,{childList:true,subtree:true});
+  }
+})();
+
+</script>
+<script>
+
+(function(){
+  // HKJ-202: paint big titles + backfill empty win-rate cells + sync 卡卡西 from kakashi.html
+  function paintBigTitles(){
+    try {
+      var daySel = document.getElementById('histDateSelect') || document.getElementById('ratesDateSelect') || document.getElementById('streetDateSelect');
+      var day = (daySel && daySel.value) || '';
+      document.querySelectorAll('.big-card .big-title').forEach(function(el){
+        var base = el.getAttribute('data-base') || el.textContent.replace(/\s*·.*$/,'').trim();
+        el.setAttribute('data-base', base);
+        el.textContent = day ? (base + ' · ' + String(day).slice(5)) : base;
+      });
+    } catch (e) {}
+  }
+  function shortOf(wr){
+    if(!wr) return '';
+    return wr.label_short || wr.label || '';
+  }
+  function isEmptyVal(el){
+    if(!el) return true;
+    var t = (el.textContent || '').trim();
+    return !t || t === '—' || t === '-' || t === '–';
+  }
+  function setIfEmpty(wrapId, valId, wr, labBase){
+    var wrap = document.getElementById(wrapId);
+    var val = document.getElementById(valId);
+    if(!wrap || !val) return;
+    if(!isEmptyVal(val)) return;
+    var s = shortOf(wr);
+    if(!s || s === '—') return;
+    val.textContent = s;
+    wrap.classList.toggle('empty', !(wr && wr.settled));
+    var lab = wrap.querySelector('.lab');
+    if(lab && labBase){
+      var day = (wr && wr.date) ? String(wr.date) : '';
+      if(day){
+        var today = (window.todayHktYmd && window.todayHktYmd()) || '';
+        lab.textContent = (!today || day === today) ? labBase : (labBase + ' · ' + day.slice(5));
+      }
+    }
+  }
+  function fillFromBoardData(){
+    try {
+      var data = window.BOARD_DATA || window.data || null;
+      if(!data){
+        var el = document.getElementById('board-data');
+        if(el && el.textContent){
+          try { data = JSON.parse(el.textContent); } catch (e) { data = null; }
+        }
+      }
+      if(!data) return;
+      setIfEmpty('hkjcWinRateWrap','hkjcWinRate', data.hkjc_daily_win_rate, '主方向');
+      setIfEmpty('hkjcOuWinRateWrap','hkjcOuWinRate', data.hkjc_daily_ou_win_rate, '馬會大小');
+      setIfEmpty('streetWinRateWrap','streetWinRate', data.street_daily_win_rate, '主方向');
+      setIfEmpty('streetOuWinRateWrap','streetOuWinRate', data.street_daily_ou_win_rate, '全莊家大小');
+      setIfEmpty('streetCrWinRateWrap','streetCrWinRate', data.street_daily_corner_win_rate, '全莊家角球');
+      setIfEmpty('finalLiveWinRateWrap','finalLiveWinRate', data.final_live_daily_win_rate, '最終版');
+      var pt = data.paper_test_daily_win_rate || {};
+      setIfEmpty('paperAhWinRateWrap','paperAhWinRate', pt.ah, '測試版馬會讓球');
+      setIfEmpty('paperOuWinRateWrap','paperOuWinRate', pt.ou, '測試版馬會大小');
+      setIfEmpty('paperCorWinRateWrap','paperCorWinRate', pt.cor, '測試版馬會角球');
+      setIfEmpty('paperStAhWinRateWrap','paperStAhWinRate', pt.street_ah, '測試版全莊');
+      setIfEmpty('paperStOuWinRateWrap','paperStOuWinRate', pt.street_ou, '測試版全莊大小');
+      setIfEmpty('paperStCorWinRateWrap','paperStCorWinRate', pt.street_cor, '測試版全莊角球');
+      // corners lean day
+      var cl = data.corners_lean || {};
+      if(cl.day && cl.day.settled){
+        var cw = {
+          date: cl.today || cl.day_date,
+          settled: cl.day.settled,
+          wins: cl.day.wins,
+          label_short: (cl.day.wins + '/' + cl.day.settled + '（' + Math.round(cl.day.rate || 0) + '%）')
+        };
+        setIfEmpty('cornerWinRateWrap','cornerWinRate', cw, '馬會角球');
+      }
+    } catch (e) {}
+  }
+  function syncKakashi(){
+    var val = document.getElementById('kakashiWinRate');
+    var wrap = document.getElementById('kakashiWinRateWrap');
+    if(!val || !wrap) return;
+    if(!isEmptyVal(val) && val.textContent.indexOf('/') >= 0) return;
+    fetch('kakashi.html?t=' + Date.now(), {cache:'no-store'}).then(function(r){ return r.text(); }).then(function(html){
+      var m = html.match(/id="kakashiWinRate"[^>]*>([^<]+)</);
+      if(!m) m = html.match(/<b id="kakashiWinRate">([^<]+)<\/b>/);
+      if(!m) return;
+      var txt = (m[1] || '').trim();
+      if(!txt || txt === '—') return;
+      val.textContent = txt;
+      wrap.classList.remove('empty');
+      var h48 = html.match(/class="sub h48sub"[^>]*>([^<]+)</);
+      if(h48){
+        var sub = wrap.querySelector('.h48sub');
+        if(!sub){
+          sub = document.createElement('span');
+          sub.className = 'sub h48sub';
+          wrap.appendChild(sub);
+        }
+        sub.textContent = h48[1];
+      }
+    }).catch(function(){});
+  }
+  function patchRefreshFallback(){
+    // After board refreshTopCards, re-apply server fallbacks for empty cells.
+    fillFromBoardData();
+    syncKakashi();
+    // Direct 木葉 / paper backfill from embedded board-data (history may not be global)
+    try {
+      var raw = document.getElementById('board-data');
+      var bd = raw && raw.textContent ? JSON.parse(raw.textContent) : (window.BOARD_DATA || null);
+      if(bd){
+        var hist = bd.history_recent || [];
+        function dayOf(m){ return String((m && m.kickoff_hkt) || '').slice(0,10); }
+        var days = {};
+        hist.forEach(function(m){ var d=dayOf(m); if(d) days[d]=1; });
+        var sorted = Object.keys(days).sort().reverse();
+        for(var i=0;i<sorted.length;i++){
+          var wins=0, settled=0;
+          hist.filter(function(m){ return dayOf(m)===sorted[i]; }).forEach(function(m){
+            var fp=m['覆盤']||{}; var tv=fp['測試版']||{}; var r=tv.result;
+            if(!r || r==='push') return; settled++; if(r==='win'||r==='half_win') wins++;
+          });
+          if(settled){
+            setIfEmpty('testVerWinRateWrap','testVerWinRate',{date:sorted[i],wins:wins,settled:settled,label_short:wins+'/'+settled+'（'+Math.round(wins*100/settled)+'%）'},'木葉·甲');
+            break;
+          }
+        }
+        for(var j=0;j<sorted.length;j++){
+          var w2=0,s2=0,n2=0,pnl=0;
+          hist.filter(function(m){ return dayOf(m)===sorted[j]; }).forEach(function(m){
+            var fp=m['覆盤']||{}; var tv2=fp['測試版二']||{};
+            if(tv2.ver!=='top3_v1'||!tv2.count||!tv2.result) return;
+            n2++; if(typeof tv2.profit==='number') pnl+=tv2.profit;
+            if(tv2.result==='push') return; s2++; if(tv2.result==='win'||tv2.result==='half_win') w2++;
+          });
+          if(n2 && s2){
+            var roi=Math.round(pnl*100/n2); var pct=Math.round(w2*100/s2);
+            setIfEmpty('testVer2N1Wrap','testVer2N1',{date:sorted[j],wins:w2,settled:s2,label_short:w2+'/'+s2+' '+pct+'%·ROI'+(roi>=0?'+':'')+roi+'%'},'木葉·乙 #1');
+            break;
+          }
+        }
+        var pt=bd.paper_test_daily_win_rate||{};
+        setIfEmpty('paperAhWinRateWrap','paperAhWinRate', pt.ah, '測試版馬會讓球');
+        setIfEmpty('paperOuWinRateWrap','paperOuWinRate', pt.ou, '測試版馬會大小');
+        setIfEmpty('paperCorWinRateWrap','paperCorWinRate', pt.cor, '測試版馬會角球');
+        setIfEmpty('paperStAhWinRateWrap','paperStAhWinRate', pt.street_ah, '測試版全莊');
+        setIfEmpty('paperStOuWinRateWrap','paperStOuWinRate', pt.street_ou, '測試版全莊大小');
+        setIfEmpty('paperStCorWinRateWrap','paperStCorWinRate', pt.street_cor, '測試版全莊角球');
+      }
+    } catch(e) {}
+
+    // Recompute 木葉 from history if empty: try latest day that has 測試版 results
+    try {
+      if(typeof clientWinRate === 'function' && typeof history !== 'undefined'){
+        var val = document.getElementById('testVerWinRate');
+        if(val && isEmptyVal(val) && history && history.length){
+          var days = {};
+          history.forEach(function(m){
+            var d = String((m && m.kickoff_hkt) || '').slice(0,10);
+            if(d) days[d]=1;
+          });
+          var sorted = Object.keys(days).sort().reverse();
+          for(var i=0;i<sorted.length;i++){
+            var wr = clientWinRate(history.filter(function(m){ return String(m.kickoff_hkt||'').slice(0,10)===sorted[i]; }), 'testver');
+            if(wr && wr.settled){
+              wr.date = sorted[i];
+              setIfEmpty('testVerWinRateWrap','testVerWinRate', wr, '木葉·甲');
+              break;
+            }
+          }
+        }
+        var val2 = document.getElementById('testVer2N1');
+        if(val2 && isEmptyVal(val2) && typeof tv2NewRate === 'function'){
+          var days2 = {};
+          history.forEach(function(m){
+            var d = String((m && m.kickoff_hkt) || '').slice(0,10);
+            if(d) days2[d]=1;
+          });
+          var sorted2 = Object.keys(days2).sort().reverse();
+          for(var j=0;j<sorted2.length;j++){
+            var wr2 = tv2NewRate(history.filter(function(m){ return String(m.kickoff_hkt||'').slice(0,10)===sorted2[j]; }), 'n1');
+            if(wr2 && wr2.settled){
+              wr2.date = sorted2[j];
+              setIfEmpty('testVer2N1Wrap','testVer2N1', wr2, '木葉·乙 #1');
+              break;
+            }
+          }
+        }
+      }
+    } catch (e) {}
+  }
+  function restoreFromSeed(){
+    document.querySelectorAll('b[data-seed]').forEach(function(el){
+      var seed = el.getAttribute('data-seed') || '';
+      if(!seed || seed === '—') return;
+      if(isEmptyVal(el)) el.textContent = seed;
+      var wrap = el.parentElement;
+      if(wrap) wrap.classList.remove('empty');
+    });
+  }
+  function boot(){
+    paintBigTitles();
+    fillFromBoardData();
+    syncKakashi();
+    restoreFromSeed();
+    setTimeout(function(){ patchRefreshFallback(); restoreFromSeed(); }, 800);
+    setTimeout(function(){ patchRefreshFallback(); restoreFromSeed(); }, 2500);
+    setTimeout(restoreFromSeed, 5000);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  setInterval(function(){ paintBigTitles(); patchRefreshFallback(); restoreFromSeed(); }, 8000);
+})();
+
+</script>
+<!-- BIGWR-FUSE-END -->
 </body>
 </html>
