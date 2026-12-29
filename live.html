@@ -32,7 +32,7 @@ fetch('board_live.json?t=' + Date.now()).then(r => r.json()).then(data => {
         <span class="naruto">【鳴人】${m.naruto} (${m.conf}%)</span><br>
         【鹿丸】${m.deer}<br>
         <span class="follow">【跟盤建議】${m.follow}</span><br>
-        <small>${m.note||''}</small>
+        <small>${m.note||''}${m.score ? ' | 比分 ' + m.score : ''}</small>
       </div>`;
     });
     html += '</div>';
