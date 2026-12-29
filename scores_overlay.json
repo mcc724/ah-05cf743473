@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:10 HKT",
+  "updated_at": "2026-12-29 12:10 HKT",
   "updates": [
     {"fb": "FB0883", "match": "盧沙爾SC vs 艾加拉法", "ft": "6-2", "status": "finished"},
     {"fb": "FB0884", "match": "梅沙美 vs 多哈艾阿拉比", "ft": "2-3", "status": "finished"},
@@ -68,7 +68,11 @@
     {"fb": "FB0956", "match": "辛達卡拉 vs 艾馬多拉", "ft": "4-0", "status": "finished"},
     {"fb": "FB1105", "match": "曼聯 vs 諾定咸森林", "ft": "2-0", "status": "finished"},
     {"fb": "FB0954", "match": "艾納斯 vs 艾華斯尔", "ft": "1-2", "status": "finished"},
-    {"fb": "FB0973", "match": "金字塔FC vs 扎馬雷克", "ft": "1-0", "status": "finished"}
+    {"fb": "FB0973", "match": "金字塔FC vs 扎馬雷克", "ft": "1-0", "status": "finished"},
+    {"fb": "FB0957", "match": "馬里迪莫 vs 布拉加", "ft": "0-2", "status": "finished"},
+    {"fb": "FB0981", "match": "艾阿里 vs 亞歷山大港聯", "ft": "3-0", "status": "finished"},
+    {"fb": "FB0955", "match": "基維辛迪 vs 阿洛卡", "ft": "1-1", "status": "finished"},
+    {"fb": "FB0958", "match": "波圖 vs 國民隊", "ft": "3-1", "status": "finished"}
   ],
-  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-28 12:10 更新 8 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
+  "note": "只更新尚未入 tickets 的完場分；禁止改票向或規則。2026-12-29 12:10 更新 4 場 FT（tickets.json 不存在，用 overlay）。90分大分唔計點球。順延未確認場。"
 }
