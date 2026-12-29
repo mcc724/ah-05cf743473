@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-29 20:54:59 HKT",
-  "updated_at_iso": "2026-12-29T20:54:59+08:00",
+  "updated_at_hkt": "2026-12-29 21:04:24 HKT",
+  "updated_at_iso": "2026-12-29T21:04:24+08:00",
   "update_stamps": {
     "hkjc_data_at_iso": "2026-12-28T10:11:01+08:00",
     "hkjc_data_at_hm": "10:11",
@@ -96587,7 +96587,7 @@
       "hkjc_line": null,
       "direction_source": "street",
       "universe": "street",
-      "主方向": "上·沙迦 −0.25",
+      "主方向": "下·迪拜胜利 -0.75",
       "skip": false,
       "has_main_ticket": true,
       "source": "upcoming_street",
@@ -96711,7 +96711,8 @@
           "rule": "ah_street_weight_20261213",
           "src": "全莊家讓球"
         }
-      }
+      },
+      "t15_locked": true
     },
     {
       "matchId": "3059541",
@@ -211863,10 +211864,10 @@
     }
   ],
   "_ver": {
-    "fresh": "ca324bcfc0b51b2b",
+    "fresh": "2df6d171b043ac3f",
     "hist": "cb1683175f4e113a",
-    "updated_at_iso": "2026-12-29T20:54:59+08:00",
-    "updated_at_hkt": "2026-12-29 20:54:59 HKT",
+    "updated_at_iso": "2026-12-29T21:04:24+08:00",
+    "updated_at_hkt": "2026-12-29 21:04:24 HKT",
     "code": "f1f1e9b64563"
   }
 }
