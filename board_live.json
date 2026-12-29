@@ -1,1 +1,9 @@
-PLACEHOLDER_BOARD
+{
+  "updated": "2026-12-29 13:10 HKT",
+  "upcoming": [
+    {"fb":"FB0990","ko":"29/12 16:45","home":"墨爾本勝利","away":"威靈頓鳳凰","line":"[0/-0.5]","water":"1.99","trend":"新上板","naruto":"出受 威靈頓鳳凰","conf":40,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓0.25 1.89-2.00 U-0.060"},
+    {"fb":"FB0989","ko":"29/12 20:55","home":"FC沙迦","away":"阿爾納沙","line":"[0/-0.5]","water":"1.72","trend":"新上板","naruto":"出讓 FC沙迦","conf":46,"deer":"缺","follow":"暫跟鳴人（鹿丸缺）","note":"主讓0.25 1.71-1.80 U0.071"}
+  ],
+  "live": [],
+  "finished": []
+}
