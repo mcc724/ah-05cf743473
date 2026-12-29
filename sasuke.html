@@ -903,6 +903,11 @@ li.flip-live { background:rgba(255,77,79,.10); }
 
 
 
+
+
+
+
+
 <!-- BIGWR-CSS-START -->
 <style>
 
@@ -967,8 +972,10 @@ li.flip-live { background:rgba(255,77,79,.10); }
   .stats.big-stats { grid-template-columns: 1fr 1fr; gap: 6px; }
   .stats.big-stats .big-card[data-big="kakashi"] { grid-column: 1 / -1; }
 }
-/* hide old paper-stats strip when big cards already carry those ids */
-.paper-stats { display: none !important; }
+/* hide leftover paper-stats strip; basketball tabs stay in nav */
+.paper-stats, #paperTestStats { display: none !important; height: 0 !important; overflow: hidden !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }
+body[data-grp="paper_fb"] .paper-stats,
+body[data-grp="paper_fb"] #paperTestStats { display: none !important; }
 /* fused model line on cards */
 [data-model-fuse] {
   font-size: 12px;
@@ -976,11 +983,6 @@ li.flip-live { background:rgba(255,77,79,.10); }
   margin: 2px 0;
   color: #f6e7a8;
   font-weight: 600;
-}
-[data-model-fuse] .fuse-sub {
-  color: #9ad0ff;
-  font-weight: 600;
-  margin-left: 4px;
 }
 
 </style>
@@ -1011,7 +1013,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
   
 <h1>佐助</h1>
 <p class="sj-note">佐助獨立頁。方向只讀純佐助（TEAR：平博、Crown、利記），唔用卡卡西代替。呢頁自成一體，唔只係全莊家入面一欄。佐助冇大小球或角球定義，所以冇另開大小／角球頁。</p>
-<p class="sj-note">有方向顯示 143 場（不含欠、死水、無向）。資料時間 2026-12-29 18:13:00 HKT。</p>
+<p class="sj-note">有方向顯示 145 場（不含欠、死水、無向）。資料時間 2026-12-29 18:27:00 HKT。</p>
 <h2>即將／開賽中 · 103 場</h2><article class="card"><div class="teams"><span class="home">蒙特歌湾联</span> vs <span class="away">竞技联队</span></div><div class="meta">2026-12-28 08:00 HKT · 牙買超 · 讓球 −1.75</div><div class="main-row"><span class="chip"><b>佐助</b> 下·竞技联队</span></div></article>
 <article class="card"><div class="teams"><span class="home">西悉尼流浪者女足</span> vs <span class="away">坎培拉聯女足</span></div><div class="meta">2026-12-28 14:00 HKT · 澳女聯 · 讓球 +0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 下·西悉尼流浪者女足</span></div></article>
 <article class="card"><div class="teams"><span class="home">FC悉尼</span> vs <span class="away">FC麥克阿瑟</span></div><div class="meta">2026-12-28 16:00 HKT · 澳超 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
@@ -1065,11 +1067,11 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">塔拉雅</span> vs <span class="away">切拉米卡克里奧帕特拉</span></div><div class="meta">2026-12-29 23:00 HKT · 埃及超 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 上·切拉米卡克里奧帕特拉</span></div></article>
 <article class="card"><div class="teams"><span class="home">華迪戴加</span> vs <span class="away">佩特雷姆</span></div><div class="meta">2026-12-29 23:00 HKT · 埃及超 · 讓球 −0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 上·瓦迪格拉</span></div></article>
 <article class="card"><div class="teams"><span class="home">艾阿恩</span> vs <span class="away">阿吉曼會</span></div><div class="meta">2026-12-29 23:45 HKT · 阿聯酋超 · 讓球 −1.5</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
-<article class="card"><div class="teams"><span class="home">域斯咸</span> vs <span class="away">布力般流浪</span></div><div class="meta">2026-12-30 02:00 HKT · 英冠 · 讓球 −0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
+<article class="card"><div class="teams"><span class="home">域斯咸</span> vs <span class="away">布力般流浪</span></div><div class="meta">2026-12-30 02:00 HKT · 英冠 · 讓球 −0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 上·雷克瑟姆</span></div></article>
 <article class="card"><div class="teams"><span class="home">彭拿費爾</span> vs <span class="away">阿馬蘭特</span></div><div class="meta">2026-12-30 02:00 HKT · 葡甲 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
 <article class="card"><div class="teams"><span class="home">澤德FC</span> vs <span class="away">索莫哈</span></div><div class="meta">2026-12-30 02:00 HKT · 埃及超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 上·澤德FC</span></div></article>
 <article class="card"><div class="teams"><span class="home">現代體育</span> vs <span class="away">馬斯里</span></div><div class="meta">2026-12-30 02:00 HKT · 埃及超 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
-<article class="card"><div class="teams"><span class="home">AC卡薩比亞</span> vs <span class="away">法馬利卡奧</span></div><div class="meta">2026-12-30 02:45 HKT · 葡超 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 下·法馬利卡奧</span></div></article>
+<article class="card"><div class="teams"><span class="home">AC卡薩比亞</span> vs <span class="away">法馬利卡奧</span></div><div class="meta">2026-12-30 02:45 HKT · 葡超 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
 <article class="card"><div class="teams"><span class="home">格蘭森林流浪</span> vs <span class="away">索利赫爾</span></div><div class="meta">2026-12-30 03:00 HKT · 英議聯 · 讓球 −0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 下·索利赫爾</span></div></article>
 <article class="card"><div class="teams"><span class="home">侯城</span> vs <span class="away">列斯聯</span></div><div class="meta">2026-12-30 03:30 HKT · 英超 · 讓球 +0.75</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
 <article class="card"><div class="teams"><span class="home">熱刺</span> vs <span class="away">白禮頓</span></div><div class="meta">2026-12-30 03:30 HKT · 英超 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 上·布莱顿</span></div></article>
@@ -1084,7 +1086,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">布莱克浦</span> vs <span class="away">布拉德福德</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 +0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 上·布拉德福德</span></div></article>
 <article class="card"><div class="teams"><span class="home">布里斯托城</span> vs <span class="away">斯托克城</span></div><div class="meta">2026-12-30 03:45 HKT · 英冠 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 上·斯托克城</span></div></article>
 <article class="card"><div class="teams"><span class="home">德比郡</span> vs <span class="away">谢菲尔德联</span></div><div class="meta">2026-12-30 03:45 HKT · 英冠 · 讓球 +0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 上·谢菲尔德联</span></div></article>
-<article class="card"><div class="teams"><span class="home">斯托克港</span> vs <span class="away">哈德斯菲尔德</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
+<article class="card"><div class="teams"><span class="home">斯托克港</span> vs <span class="away">哈德斯菲尔德</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 上·斯托克港</span></div></article>
 <article class="card"><div class="teams"><span class="home">斯文登</span> vs <span class="away">埃克塞特城</span></div><div class="meta">2026-12-30 03:45 HKT · 英乙 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 下·埃克塞特城</span></div></article>
 <article class="card"><div class="teams"><span class="home">斯旺西</span> vs <span class="away">女王公园巡游者</span></div><div class="meta">2026-12-30 03:45 HKT · 英冠 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 下·女王公园巡游者</span></div></article>
 <article class="card"><div class="teams"><span class="home">普利茅斯</span> vs <span class="away">米尔顿凯恩斯</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 上·普利茅斯</span></div></article>
@@ -1106,7 +1108,7 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">诺维奇</span> vs <span class="away">查尔顿</span></div><div class="meta">2026-12-30 03:45 HKT · 英冠 · 讓球 −1</div><div class="main-row"><span class="chip"><b>佐助</b> 下·查尔顿</span></div></article>
 <article class="card"><div class="teams"><span class="home">谢周三</span> vs <span class="away">曼斯菲尔德</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 下·曼斯菲尔德</span></div></article>
 <article class="card"><div class="teams"><span class="home">阿克灵顿</span> vs <span class="away">罗瑟汉姆</span></div><div class="meta">2026-12-30 03:45 HKT · 英乙 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 下·罗瑟汉姆</span></div></article>
-<article class="card"><div class="teams"><span class="home">韦康比流浪者</span> vs <span class="away">斯蒂文尼奇</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
+<article class="card"><div class="teams"><span class="home">韦康比流浪者</span> vs <span class="away">斯蒂文尼奇</span></div><div class="meta">2026-12-30 03:45 HKT · 英甲 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 上·韦康比流浪者</span></div></article>
 <article class="card"><div class="teams"><span class="home">伯明翰</span> vs <span class="away">卡迪夫城</span></div><div class="meta">2026-12-30 04:00 HKT · 英冠 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 上·伯明翰</span></div></article>
 <article class="card"><div class="teams"><span class="home">雷丁</span> vs <span class="away">彼得堡联</span></div><div class="meta">2026-12-30 04:00 HKT · 英甲 · 讓球 −1</div><div class="main-row"><span class="chip"><b>佐助</b> 上·雷丁</span></div></article>
 <article class="card"><div class="teams"><span class="home">南安普敦</span> vs <span class="away">西汉姆联</span></div><div class="meta">2026-12-30 04:15 HKT · 英冠 · 讓球 0</div><div class="main-row"><span class="chip"><b>佐助</b> 下·西汉姆联</span></div></article>
@@ -1194,6 +1196,358 @@ li.flip-live { background:rgba(255,77,79,.10); }
 <article class="card"><div class="teams"><span class="home">阿维利诺</span> vs <span class="away">史泰比亚</span></div><div class="meta">2026-12-27 00:15 HKT · 意乙 · 讓球 −0.5</div><div class="main-row"><span class="chip"><b>佐助</b> 上·阿维利诺</span></div></article>
 <article class="card"><div class="teams"><span class="home">UTS拉巴特</span> vs <span class="away">泽马拉</span></div><div class="meta">2026-12-27 00:00 HKT · 摩洛超 · 讓球 −0.25</div><div class="main-row"><span class="chip"><b>佐助</b> 欠佐助</span></div></article>
 </div>
+<!-- BIGWR-FUSE-START -->
+<script>
+
+(function(){
+  // HKJ-202 DISPLAY-ONLY: fuse 正式規則 + 副方向 into ONE model line.
+  // No "｜副", no separate 副方向 / 正式規則 rows. Does not change tips/engines/lock.
+  window.__hkjBigWrFuseWatch = 1;
+  var formal = null, subs = [];
+  function norm(s){ return String(s||'').replace(/\s+/g,''); }
+  function loadJson(url){
+    return fetch(url + (url.indexOf('?')>=0 ? '&' : '?') + 't=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .catch(function(){ return null; });
+  }
+  function modelFamily(name){
+    var n = String(name||'');
+    n = n.replace(/正式規則/g,'').replace(/副方向/g,'').replace(/（副方向）/g,'').trim();
+    return n;
+  }
+  function cleanDirText(t, fam){
+    t = String(t||'');
+    if(fam){
+      t = t.replace(fam + '正式規則', fam).replace(fam + '副方向', fam);
+    }
+    t = t.replace(/正式規則：/g, '：').replace(/副方向：/g, '：');
+    t = t.replace(/\|\s*副\s*/g, ' ').replace(/（副方向）/g, '');
+    return t.replace(/\s+/g, ' ').trim();
+  }
+  function collectFormalRows(){
+    var out = [];
+    if(!formal || !formal.models) return out;
+    Object.keys(formal.models).forEach(function(k){
+      var block = formal.models[k] || {};
+      (block.rows || []).forEach(function(r){
+        var row = Object.assign({}, r);
+        row.model = row.model || k;
+        row.family = modelFamily(row.model);
+        row.kind = 'formal';
+        out.push(row);
+      });
+    });
+    return out;
+  }
+  function collectSubRows(){
+    var out = [];
+    (subs || []).forEach(function(pack){
+      if(!pack) return;
+      var rows = pack.rows || [];
+      if(!rows.length && pack.markets){
+        Object.keys(pack.markets).forEach(function(mk){
+          var b = pack.markets[mk] || {};
+          (b.rows || []).forEach(function(r){
+            var row = Object.assign({}, r);
+            row.model = row.model || b.label || mk;
+            row.family = modelFamily(row.model);
+            row.kind = 'sub';
+            out.push(row);
+          });
+        });
+        return;
+      }
+      rows.forEach(function(r){
+        var row = Object.assign({}, r);
+        row.model = row.model || pack.label || '副方向';
+        row.family = modelFamily(row.model);
+        row.kind = 'sub';
+        out.push(row);
+      });
+    });
+    return out;
+  }
+  function fuseText(formalRow, subRow){
+    var fam = modelFamily((formalRow && formalRow.model) || (subRow && subRow.model) || '');
+    // Prefer formal as the single displayed direction; else sub. Never emit "｜副".
+    if(formalRow){
+      var t = formalRow.text ? cleanDirText(formalRow.text, fam) : '';
+      if(!t && formalRow.pick) t = fam + '：' + formalRow.pick;
+      return t;
+    }
+    if(subRow){
+      var s = subRow.text ? cleanDirText(subRow.text, fam) : '';
+      if(!s && subRow.pick) s = fam + '：' + subRow.pick;
+      return s;
+    }
+    return '';
+  }
+  function stripLegacy(card){
+    var sel = '[data-formal-paper],[data-streetsub],[data-hkjcsub],[data-ocsubdir],[data-model-fuse]';
+    var old = card.querySelectorAll(sel);
+    for(var i=0;i<old.length;i++) old[i].remove();
+    // Also hide leftover plain text rows that still say 正式規則 / 副方向 as separate chips
+    var nodes = card.querySelectorAll('div, small, span, li, p');
+    for(var j=0;j<nodes.length;j++){
+      var el = nodes[j];
+      if(el.getAttribute && el.getAttribute('data-model-fuse')) continue;
+      var tx = (el.childNodes && el.childNodes.length===1 && el.childNodes[0].nodeType===3) ? (el.textContent||'') : '';
+      if(!tx) continue;
+      if(/正式規則|副方向|鹿鳴支線|\|\s*副/.test(tx) && !/已鎖定/.test(tx)){
+        // only remove dedicated overlay-like short lines
+        if(tx.length < 160) el.remove();
+      }
+    }
+  }
+  function apply(){
+    var fRows = collectFormalRows();
+    var sRows = collectSubRows();
+    document.querySelectorAll('article.card, .street-tips li, .tips li, li.match').forEach(function(card){
+      stripLegacy(card);
+      var txt = norm(card.textContent);
+      if(!txt) return;
+      var byFam = {};
+      function hit(r){
+        if(!r || !r.home || !r.away) return false;
+        return txt.indexOf(norm(r.home))>=0 && txt.indexOf(norm(r.away))>=0;
+      }
+      fRows.forEach(function(r){
+        if(!hit(r)) return;
+        var fam = r.family || modelFamily(r.model);
+        byFam[fam] = byFam[fam] || {formal:null, sub:null};
+        if(!byFam[fam].formal) byFam[fam].formal = r;
+      });
+      sRows.forEach(function(r){
+        if(!hit(r)) return;
+        var labelFam = modelFamily(r.model);
+        byFam[labelFam] = byFam[labelFam] || {formal:null, sub:null};
+        if(!byFam[labelFam].sub) byFam[labelFam].sub = r;
+      });
+      var anchor = card.querySelector('.teams') || card;
+      // 卡卡西：只留一條
+      var kakFormal = byFam['卡卡西'] && byFam['卡卡西'].formal;
+      var kakSub = byFam['卡卡西'] && byFam['卡卡西'].sub;
+      Object.keys(byFam).forEach(function(fam){
+        var pair = byFam[fam];
+        var text = fuseText(pair.formal, pair.sub);
+        if(!text) return;
+        // Skip dumping a second 卡卡西 line if card already shows a 卡卡西 chip/text
+        if(fam.indexOf('卡卡西')>=0){
+          var hasMain = /卡卡西/.test(card.textContent||'');
+          // still add one fused line only
+        }
+        var el = document.createElement('div');
+        el.setAttribute('data-model-fuse','1');
+        el.setAttribute('data-family', fam);
+        el.textContent = text;
+        if(anchor && anchor.insertAdjacentElement){
+          anchor.insertAdjacentElement('afterend', el);
+        } else {
+          card.appendChild(el);
+        }
+      });
+    });
+  }
+  function boot(){
+    Promise.all([
+      loadJson('formal_rules_directions.json'),
+      loadJson('street_sub_direction.json'),
+      loadJson('ou_corner_subdir.json'),
+      loadJson('bb_sub_direction.json'),
+      loadJson('hkjc_sub_direction.json')
+    ]).then(function(arr){
+      formal = arr[0];
+      subs = arr.slice(1).filter(Boolean);
+      apply();
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  setInterval(boot, 60000);
+  var scheduled=false;
+  function schedule(){
+    if(scheduled) return;
+    scheduled=true;
+    setTimeout(function(){ scheduled=false; apply(); }, 40);
+  }
+  if(!window.__hkjBigWrFuseObs){
+    window.__hkjBigWrFuseObs=1;
+    var obs=new MutationObserver(function(muts){
+      for(var i=0;i<muts.length;i++){
+        var added=muts[i].addedNodes;
+        for(var j=0;j<added.length;j++){
+          var n=added[j];
+          if(!n || n.nodeType!==1) continue;
+          if(n.getAttribute && n.getAttribute('data-model-fuse')) continue;
+          if((n.matches && n.matches('article.card')) || (n.querySelector && n.querySelector('article.card'))) schedule();
+          if(n.getAttribute && (n.getAttribute('data-formal-paper')||n.getAttribute('data-streetsub')||n.getAttribute('data-hkjcsub')||n.getAttribute('data-ocsubdir'))) schedule();
+        }
+      }
+    });
+    if(document.body) obs.observe(document.body,{childList:true,subtree:true});
+  }
+})();
+
+</script>
+<script>
+
+(function(){
+  // HKJ-202: paint big titles + backfill empty win-rate cells + sync 卡卡西 from kakashi.html
+  function paintBigTitles(){
+    try {
+      var daySel = document.getElementById('histDateSelect') || document.getElementById('ratesDateSelect') || document.getElementById('streetDateSelect');
+      var day = (daySel && daySel.value) || '';
+      document.querySelectorAll('.big-card .big-title').forEach(function(el){
+        var base = el.getAttribute('data-base') || el.textContent.replace(/\s*·.*$/,'').trim();
+        el.setAttribute('data-base', base);
+        el.textContent = day ? (base + ' · ' + String(day).slice(5)) : base;
+      });
+    } catch (e) {}
+  }
+  function shortOf(wr){
+    if(!wr) return '';
+    return wr.label_short || wr.label || '';
+  }
+  function isEmptyVal(el){
+    if(!el) return true;
+    var t = (el.textContent || '').trim();
+    return !t || t === '—' || t === '-' || t === '–';
+  }
+  function setIfEmpty(wrapId, valId, wr, labBase){
+    var wrap = document.getElementById(wrapId);
+    var val = document.getElementById(valId);
+    if(!wrap || !val) return;
+    if(!isEmptyVal(val)) return;
+    var s = shortOf(wr);
+    if(!s || s === '—') return;
+    val.textContent = s;
+    wrap.classList.toggle('empty', !(wr && wr.settled));
+    var lab = wrap.querySelector('.lab');
+    if(lab && labBase){
+      var day = (wr && wr.date) ? String(wr.date) : '';
+      if(day){
+        var today = (window.todayHktYmd && window.todayHktYmd()) || '';
+        lab.textContent = (!today || day === today) ? labBase : (labBase + ' · ' + day.slice(5));
+      }
+    }
+  }
+  function fillFromBoardData(){
+    try {
+      var data = window.BOARD_DATA || window.data || null;
+      if(!data){
+        var el = document.getElementById('board-data');
+        if(el && el.textContent){
+          try { data = JSON.parse(el.textContent); } catch (e) { data = null; }
+        }
+      }
+      if(!data) return;
+      setIfEmpty('hkjcWinRateWrap','hkjcWinRate', data.hkjc_daily_win_rate, '主方向');
+      setIfEmpty('hkjcOuWinRateWrap','hkjcOuWinRate', data.hkjc_daily_ou_win_rate, '馬會大小');
+      setIfEmpty('streetWinRateWrap','streetWinRate', data.street_daily_win_rate, '主方向');
+      setIfEmpty('streetOuWinRateWrap','streetOuWinRate', data.street_daily_ou_win_rate, '全莊家大小');
+      setIfEmpty('streetCrWinRateWrap','streetCrWinRate', data.street_daily_corner_win_rate, '全莊家角球');
+      setIfEmpty('finalLiveWinRateWrap','finalLiveWinRate', data.final_live_daily_win_rate, '最終版');
+      var pt = data.paper_test_daily_win_rate || {};
+      setIfEmpty('paperAhWinRateWrap','paperAhWinRate', pt.ah, '測試版馬會讓球');
+      setIfEmpty('paperOuWinRateWrap','paperOuWinRate', pt.ou, '測試版馬會大小');
+      setIfEmpty('paperCorWinRateWrap','paperCorWinRate', pt.cor, '測試版馬會角球');
+      setIfEmpty('paperStAhWinRateWrap','paperStAhWinRate', pt.street_ah, '測試版全莊');
+      setIfEmpty('paperStOuWinRateWrap','paperStOuWinRate', pt.street_ou, '測試版全莊大小');
+      setIfEmpty('paperStCorWinRateWrap','paperStCorWinRate', pt.street_cor, '測試版全莊角球');
+      // corners lean day
+      var cl = data.corners_lean || {};
+      if(cl.day && cl.day.settled){
+        var cw = {
+          date: cl.today || cl.day_date,
+          settled: cl.day.settled,
+          wins: cl.day.wins,
+          label_short: (cl.day.wins + '/' + cl.day.settled + '（' + Math.round(cl.day.rate || 0) + '%）')
+        };
+        setIfEmpty('cornerWinRateWrap','cornerWinRate', cw, '馬會角球');
+      }
+    } catch (e) {}
+  }
+  function syncKakashi(){
+    var val = document.getElementById('kakashiWinRate');
+    var wrap = document.getElementById('kakashiWinRateWrap');
+    if(!val || !wrap) return;
+    if(!isEmptyVal(val) && val.textContent.indexOf('/') >= 0) return;
+    fetch('kakashi.html?t=' + Date.now(), {cache:'no-store'}).then(function(r){ return r.text(); }).then(function(html){
+      var m = html.match(/id="kakashiWinRate"[^>]*>([^<]+)</);
+      if(!m) m = html.match(/<b id="kakashiWinRate">([^<]+)<\/b>/);
+      if(!m) return;
+      var txt = (m[1] || '').trim();
+      if(!txt || txt === '—') return;
+      val.textContent = txt;
+      wrap.classList.remove('empty');
+      var h48 = html.match(/class="sub h48sub"[^>]*>([^<]+)</);
+      if(h48){
+        var sub = wrap.querySelector('.h48sub');
+        if(!sub){
+          sub = document.createElement('span');
+          sub.className = 'sub h48sub';
+          wrap.appendChild(sub);
+        }
+        sub.textContent = h48[1];
+      }
+    }).catch(function(){});
+  }
+  function patchRefreshFallback(){
+    // After board refreshTopCards, re-apply server fallbacks for empty cells.
+    fillFromBoardData();
+    syncKakashi();
+    // Recompute 木葉 from history if empty: try latest day that has 測試版 results
+    try {
+      if(typeof clientWinRate === 'function' && typeof history !== 'undefined'){
+        var val = document.getElementById('testVerWinRate');
+        if(val && isEmptyVal(val) && history && history.length){
+          var days = {};
+          history.forEach(function(m){
+            var d = String((m && m.kickoff_hkt) || '').slice(0,10);
+            if(d) days[d]=1;
+          });
+          var sorted = Object.keys(days).sort().reverse();
+          for(var i=0;i<sorted.length;i++){
+            var wr = clientWinRate(history.filter(function(m){ return String(m.kickoff_hkt||'').slice(0,10)===sorted[i]; }), 'testver');
+            if(wr && wr.settled){
+              wr.date = sorted[i];
+              setIfEmpty('testVerWinRateWrap','testVerWinRate', wr, '木葉·甲');
+              break;
+            }
+          }
+        }
+        var val2 = document.getElementById('testVer2N1');
+        if(val2 && isEmptyVal(val2) && typeof tv2NewRate === 'function'){
+          var days2 = {};
+          history.forEach(function(m){
+            var d = String((m && m.kickoff_hkt) || '').slice(0,10);
+            if(d) days2[d]=1;
+          });
+          var sorted2 = Object.keys(days2).sort().reverse();
+          for(var j=0;j<sorted2.length;j++){
+            var wr2 = tv2NewRate(history.filter(function(m){ return String(m.kickoff_hkt||'').slice(0,10)===sorted2[j]; }), 'n1');
+            if(wr2 && wr2.settled){
+              wr2.date = sorted2[j];
+              setIfEmpty('testVer2N1Wrap','testVer2N1', wr2, '木葉·乙 #1');
+              break;
+            }
+          }
+        }
+      }
+    } catch (e) {}
+  }
+  function boot(){
+    paintBigTitles();
+    fillFromBoardData();
+    syncKakashi();
+    setTimeout(patchRefreshFallback, 800);
+    setTimeout(patchRefreshFallback, 2500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  setInterval(function(){ paintBigTitles(); patchRefreshFallback(); }, 8000);
+})();
+
+</script>
+<!-- BIGWR-FUSE-END -->
 <!-- FORMAL-RULES-START -->
 <script>
 (function(){
