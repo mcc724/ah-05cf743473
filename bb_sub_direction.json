@@ -5,8 +5,8 @@
  "rule": "現行籃球 live 讓分做底；有底就維持現行副方向；無底而 24 條跨聯賽條件形成方向先補；無底又未命中就仍然未有方向",
  "hist": "支線研究：有底 10,272；勝率 51.5%；ROI −2.54%",
  "strength_def": "試算分檔：強>0.20；中 0.05–0.20；弱≤0.05。唔係用戶已批准門檻。",
- "board_updated_at": "2026-12-29T19:46:47+08:00",
- "computed_at_hkt": "2026-12-29 11:47:36 HKT",
+ "board_updated_at": "2026-12-29T19:51:34+08:00",
+ "computed_at_hkt": "2026-12-29 11:52:28 HKT",
  "rows": [
   {
    "id": "730693",
@@ -815,6 +815,23 @@
    "league": "KBL",
    "home": "水原音速彈",
    "away": "高陽索諾天槍",
+   "model": "現行籃球讓分支線",
+   "line": null,
+   "book": null,
+   "base_ud": null,
+   "base_side": null,
+   "status": "未有方向",
+   "pick": "",
+   "text": "籃球讓分副方向：未有方向（現行無方向）",
+   "why": "現行規則未出方向",
+   "action": "無底"
+  },
+  {
+   "id": "743818",
+   "kickoff_hkt": "2026-12-31 19:35",
+   "league": "CBA",
+   "home": "浙江稠州金租",
+   "away": "福建晉江文旅",
    "model": "現行籃球讓分支線",
    "line": null,
    "book": null,
@@ -5896,7 +5913,7 @@
  "crossleague_overlay": {
   "filled": 24,
   "kept_base": 64,
-  "still_none": 158,
+  "still_none": 159,
   "rules": 24,
   "rule_batch": "籃球無底跨聯賽補方向"
  },
