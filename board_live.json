@@ -1,1 +1,21 @@
-PLACEHOLDER_JSON
+{
+  "updated": "2026-12-30 16:09 HKT",
+  "upcoming": [
+    {
+      "fb": "FB1056",
+      "ko": "30/12 16:30",
+      "home": "約旦U20",
+      "away": "黎巴嫩U20",
+      "line": "[-0.5/-1] 1.72 / [+0.5/+1] 2.02",
+      "water": "1.72",
+      "trend": "KEEP",
+      "naruto": "出受 黎巴嫩U20 薄",
+      "conf": 56,
+      "deer": "缺",
+      "follow": "暫跟鳴人（鹿丸缺）",
+      "note": "主讓 0.75 1.71-1.80 U-0.024 薄"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
