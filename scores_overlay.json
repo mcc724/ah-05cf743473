@@ -1,1 +1,21 @@
-FULL_CONTENT_FROM_FILE_HERE_BUT_IN_PRACTICE_LOADED
+{
+  "updated": "2026-12-31 12:05 HKT",
+  "scores": [
+    {
+      "fb": "FB1013",
+      "home": "艾查捷拉",
+      "away": "賓尼耶斯",
+      "ko": "30/12 23:45",
+      "score": "4-1",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1039",
+      "home": "曼聯",
+      "away": "新特蘭",
+      "ko": "31/12 03:30",
+      "score": "2-0",
+      "status": "finished"
+    }
+  ]
+}
