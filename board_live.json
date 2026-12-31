@@ -1,1 +1,21 @@
-PLACEHOLDER_JSON
+{
+  "updated": "2026-12-31 15:10 HKT",
+  "upcoming": [
+    {
+      "fb": "FB1015",
+      "ko": "31/12 16:00",
+      "home": "中岸水手",
+      "away": "墨爾本城",
+      "line": "[+0.5/+1]",
+      "water": "2.02",
+      "trend": "升水+0.03",
+      "naruto": "出受 中岸水手",
+      "conf": 52,
+      "note": "主受KEEP 0.75 1.89-2.00 U-0.082",
+      "deer": "缺",
+      "follow": "暫跟鳴人（鹿丸缺）"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
