@@ -1,1 +1,9 @@
-PLACEHOLDER
+{
+  "updated": "2027-01-01 16:10 HKT",
+  "upcoming": [
+    {"fb":"FB1076","ko":"01/01 20:30","home":"米禾爾","away":"狼隊","line":"[0/+0.5]","water":"主1.99 / 客1.80","trend":"升水+0.05","naruto":"主受平半高水出讓","conf":55,"note":"薄","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB1051","ko":"01/01 20:50","home":"艾伯哈FC","away":"艾法特","line":"[0/-0.5]","water":"主1.93 / 客1.83","trend":"降水-0.06","naruto":"主讓平半高水出受","conf":58,"note":"","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"}
+  ],
+  "live": [],
+  "finished": []
+}
