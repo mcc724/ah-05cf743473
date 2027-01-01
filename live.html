@@ -1,1 +1,46 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向</title>
+<style>
+body { font-family: Arial, sans-serif; background:#111; color:#eee; padding:10px; }
+h1 { color:#0f0; }
+.section { margin:20px 0; }
+.card { background:#222; border:1px solid #444; margin:8px 0; padding:10px; border-radius:6px; }
+.fb { color:#ff0; font-weight:bold; }
+.naruto { color:#0f0; font-weight:bold; }
+.deer { color:#fa0; }
+.follow { color:#0af; }
+.trend { color:#aaa; font-size:0.9em; }
+.score { color:#f66; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 賽程／動向 live</h1>
+<p>更新：<span id="upd"></span> | <a href="https://mcc724.github.io/ah-05cf743473/live.html">公開版</a></p>
+<div id="content"></div>
+<script>
+fetch('board_live.json').then(r=>r.json()).then(data=>{
+  document.getElementById('upd').textContent = data.updated;
+  const c = document.getElementById('content');
+  function render(title, arr) {
+    let h = `<div class="section"><h2>${title} (${arr.length})</h2>`;
+    arr.forEach(m => {
+      h += `<div class="card">
+        <span class="fb">${m.fb}</span> ${m.ko} ${m.home} vs ${m.away}<br>
+        盤口 ${m.line} 水位 ${m.water} <span class="trend">${m.trend}</span><br>
+        【鳴人】 <span class="naruto">${m.naruto}</span> conf${m.conf}% ${m.note||''}<br>
+        【鹿丸】 <span class="deer">${m.deer}</span><br>
+        【跟盤建議】 <span class="follow">${m.follow}</span>
+        ${m.score ? `<br><span class="score">${m.score}</span>` : ''}
+      </div>`;
+    });
+    h += '</div>';
+    return h;
+  }
+  c.innerHTML = render('即將', data.upcoming) + render('已開賽', data.live) + render('已完結', data.finished);
+});
+</script>
+</body>
+</html>
