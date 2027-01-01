@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 12:05 HKT",
+  "updated": "2027-01-01 12:05 HKT",
   "scores": [
     {
       "fb": "FB1013",
@@ -15,6 +15,54 @@
       "away": "新特蘭",
       "ko": "31/12 03:30",
       "score": "2-0",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1054",
+      "home": "金字塔FC",
+      "away": "埃及國家銀行",
+      "ko": "31/12 21:00",
+      "score": "1-0",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1055",
+      "home": "扎馬雷克",
+      "away": "埃及石油",
+      "ko": "31/12 21:00",
+      "score": "0-1",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1022",
+      "home": "艾科魯特",
+      "away": "艾哈森",
+      "ko": "31/12 23:10",
+      "score": "1-3",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1023",
+      "home": "伊蒂法克",
+      "away": "艾費哈",
+      "ko": "31/12 21:10",
+      "score": "2-1",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1024",
+      "home": "伊蒂哈德",
+      "away": "艾塔亞文",
+      "ko": "01/01 01:00",
+      "score": "2-2",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1060",
+      "home": "仙台邁那比女足",
+      "away": "新潟天鵝女足",
+      "ko": "01/01 09:05",
+      "score": "2-1",
       "status": "finished"
     }
   ]
