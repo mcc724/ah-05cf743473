@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 12:10 HKT",
+  "updated": "2027-01-02 12:15 HKT",
   "scores": [
     {
       "fb": "FB1013",
@@ -135,6 +135,30 @@
       "away": "史篤城",
       "ko": "01/01 23:00",
       "score": "1-0",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1052",
+      "home": "艾納斯",
+      "away": "希拉爾",
+      "ko": "02/01 00:30",
+      "score": "0-1",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1077",
+      "home": "般尼",
+      "away": "錫菲聯",
+      "ko": "02/01 01:30",
+      "score": "4-2",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1063",
+      "home": "列斯聯",
+      "away": "愛華頓",
+      "ko": "02/01 04:00",
+      "score": "3-1",
       "status": "finished"
     }
   ]
