@@ -1,1 +1,9 @@
-PLACEHOLDER_JSON
+{
+  "updated": "2027-01-02 15:09 HKT",
+  "upcoming": [
+    {"fb":"FB1126","ko":"02/01 16:40","home":"FC悉尼","away":"布里斯班獅吼","line":"[-0.5/-1]","water":"主1.77 / 客2.00","trend":"降水-0.09","naruto":"主讓半一低水出讓","conf":62,"note":"","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"},
+    {"fb":"FB1105","ko":"02/01 19:30","home":"卡利亞里","away":"熱拿亞","line":"[0]","water":"主1.85 / 客1.95","trend":"KEEP","naruto":"平手中水出讓","conf":54,"note":"薄","deer":"缺","follow":"暫跟鳴人（鹿丸缺）"}
+  ],
+  "live": [],
+  "finished": []
+}
