@@ -1,1 +1,50 @@
-PLACEHOLDER_HTML
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<title>鳴人專案 賽程／動向 Live</title>
+<style>
+body { font-family: Arial, sans-serif; background:#111; color:#eee; padding:10px; }
+h1 { color:#0f0; }
+.section { margin:20px 0; }
+.card { border:1px solid #444; margin:8px 0; padding:10px; background:#222; border-radius:6px; }
+.fb { color:#ff0; font-weight:bold; }
+.naruto { color:#0f0; }
+.deer { color:#f80; }
+.follow { color:#0ff; }
+.trend { color:#aaa; font-size:0.9em; }
+</style>
+</head>
+<body>
+<h1>鳴人專案 暫代 Live 板</h1>
+<p>更新時間載入中... | <a href="board_live.json" style="color:#0ff">board_live.json</a> | 公開 https://mcc724.github.io/ah-05cf743473/live.html</p>
+<div id="content">載入中...</div>
+<script>
+fetch('board_live.json?t=' + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    let html = '<p>最後更新: ' + (data.updated || '') + '</p>';
+    function renderSection(title, arr) {
+      if (!arr || !arr.length) return '<h2>' + title + ' (0)</h2><p>無</p>';
+      let s = '<h2>' + title + ' (' + arr.length + ')</h2>';
+      arr.forEach(m => {
+        s += '<div class="card">';
+        s += '<div class="fb">' + (m.fb||'') + ' ' + (m.ko||'') + '</div>';
+        s += '<div>' + (m.home||'') + ' vs ' + (m.away||'') + '</div>';
+        s += '<div>盤: ' + (m.line||'') + ' 水: ' + (m.water||'') + ' <span class="trend">動向: ' + (m.trend||'') + '</span></div>';
+        s += '<div class="naruto">【鳴人】 ' + (m.naruto||'') + (m.conf ? ' (' + m.conf + '%)' : '') + (m.note ? ' ' + m.note : '') + '</div>';
+        s += '<div class="deer">【鹿丸】 ' + (m.deer||'缺') + '</div>';
+        s += '<div class="follow">【跟盤建議】 ' + (m.follow||'') + '</div>';
+        s += '</div>';
+      });
+      return s;
+    }
+    html += renderSection('即將', data.upcoming);
+    html += renderSection('已開賽', data.live);
+    html += renderSection('已完結', data.finished);
+    document.getElementById('content').innerHTML = html;
+  })
+  .catch(e => document.getElementById('content').innerText = '載入失敗: ' + e);
+</script>
+</body>
+</html>
