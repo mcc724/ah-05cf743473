@@ -1,1 +1,21 @@
-PLACEHOLDER_REPLACE_WITH_ACTUAL
+{
+  "updated": "2027-01-02 23:10 HKT",
+  "upcoming": [
+    {
+      "fb": "FB1116",
+      "ko": "02/01 23:15",
+      "home": "利雲特",
+      "away": "華倫西亞",
+      "line": "[0]",
+      "water": "主1.88 / 客1.92",
+      "trend": "降水-0.05",
+      "naruto": "平手中水出讓",
+      "conf": 54,
+      "note": "薄",
+      "deer": "缺",
+      "follow": "暫跟鳴人（鹿丸缺）"
+    }
+  ],
+  "live": [],
+  "finished": []
+}
