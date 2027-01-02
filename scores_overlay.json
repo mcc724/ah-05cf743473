@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 12:05 HKT",
+  "updated": "2027-01-02 12:10 HKT",
   "scores": [
     {
       "fb": "FB1013",
@@ -63,6 +63,78 @@
       "away": "新潟天鵝女足",
       "ko": "01/01 09:05",
       "score": "2-1",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1076",
+      "home": "米禾爾",
+      "away": "狼隊",
+      "ko": "01/01 20:30",
+      "score": "2-0",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1051",
+      "home": "艾伯哈FC",
+      "away": "艾法特",
+      "ko": "01/01 20:50",
+      "score": "2-0",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1092",
+      "home": "穆阿伊瑟SC",
+      "away": "梅沙美",
+      "ko": "01/01 21:15",
+      "score": "1-4",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1050",
+      "home": "尼奧姆SC",
+      "away": "吉達艾阿里",
+      "ko": "01/01 22:00",
+      "score": "2-2",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1065",
+      "home": "艾阿里",
+      "away": "彼特捷德FC",
+      "ko": "01/01 23:00",
+      "score": "0-0",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1080",
+      "home": "域斯咸",
+      "away": "保頓",
+      "ko": "01/01 23:00",
+      "score": "1-2",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1072",
+      "home": "布里斯托城",
+      "away": "韋斯咸",
+      "ko": "01/01 23:00",
+      "score": "1-2",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1079",
+      "home": "米杜士堡",
+      "away": "普雷斯頓",
+      "ko": "01/01 23:00",
+      "score": "7-1",
+      "status": "finished"
+    },
+    {
+      "fb": "FB1081",
+      "home": "西布朗",
+      "away": "史篤城",
+      "ko": "01/01 23:00",
+      "score": "1-0",
       "status": "finished"
     }
   ]
